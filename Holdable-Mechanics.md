@@ -134,6 +134,7 @@ https://github.com/user-attachments/assets/b0143569-8f18-4a03-a22d-c0b5837d94a7
 
   
 
-## Freehand Carrying
+## Hands-free Holding
 If Madeline manages to enter a state that doesn't normally permit carrying while still carrying a holdable (such as stlaunch from a pufferfish, stdreamdash from a dreamblock, or ststarfly from a feather) then the holdable doesn't restrict her actions.
-She will be able to perform actions like dashing, climbjumping and grabbing onto walls without dropping the holdable.
+She might be able to perform actions like dashing, climbjumping and grabbing onto walls without dropping the holdable.
+Note that depending on exact case these actions might not be possible, you still need to be able to do the base action e.g. climbjumps aren't possible in stLaunch, and inputting grab will cause you to grab the throwable since that is possible from stLaunch.
