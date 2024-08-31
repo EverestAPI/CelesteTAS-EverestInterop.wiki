@@ -79,3 +79,51 @@ When madeline exits binoculars, her state is set back to normal. This means that
 8,R
 15,R,U,X
 ```
+
+**Bino Clips and Bino Extensions**
+
+Bino Clipping is done by entering binoculars and moving the camera far away, before exiting the binoculars. This allows the player a few frames where obstacles are completely off screen, which causes them to deload. An example of what a bino clip could look like is given below:
+
+```
+#Move the camera upwards, then exit the binoculars
+1,N
+190,U
+#Exit with the jump button
+1,J
+19,
+
+#Movement
+```
+
+The game will store where the camera is on the frame they are entered. This point becomes the center of a 600 pixel radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
+
+```
+#Enter binos
+1,N
+192,U
+1,J
+#Exiting binos
+23
+
+#Re-enter binos
+1,N
+192,U
+1,J
+#Exiting binos
+23
+
+#Re-enter binos
+1,N
+192,U
+1,J
+19
+
+#Movement
+```
+
+Note that the individual timings for each bino extension can vary based on a number of factors, so each up press may not be optimal in the above inputs in your particular use case. Bino Extensions also have diminishing returns, due to the fact that the camera returns faster when it is further away.
+
+**Bino State Cancelling**
+
+When Madeline exits binoculars, either through cancelling the bino walk (i.e. the walk Madeline does towards the center of the binoculars), or by exiting regularly, her state is set to normal regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
+
