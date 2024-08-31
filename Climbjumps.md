@@ -39,7 +39,7 @@ To summarize, these are some general properties that you need to do climbjumps s
   * Being in a state that doesn't allow grabbing, such as `StDash`.
 
 
-### Cornerboosts (CB)
+### Cornerboost (CB)
 Doing a forward climbjump (L/R,J,G) before hitting the wall (aka not having `Retained` speed) will give you a horizontal speed boost of 40, which is called cornerboost. You will preserve your speed if you manage to go over the wall before the `Retained` timer runs out (within 4 frames). They also cancel the speed reset that forward and up diagonal dashes give you. CBs are one of the main ways of gaining speed past the limits most dash techs impose, such as hyper dashes; and they are a staple of dashless maps, such as Prologue, since in most cases you can't get past 130 speed, which is the one you get after you jump forward.
 
 ```
@@ -51,7 +51,7 @@ Doing a forward climbjump (L/R,J,G) before hitting the wall (aka not having `Ret
 1,R,J
 ```
 
-### Double Cornerboosts (DCB)
+### Double Cornerboost (DCB)
 If your speed is below 144.33349609375 (`speed` - `friction` + 40 < 180), there's the possibility that after doing a cornerboost, you won't collide with the wall, so you can cornerboost again to get a total 80-speed boost. This tech gets harder the higher your speed is, so it will require you to manipulate your subpixel position. This tech is mostly used for dashless movement.
 
 ```
@@ -61,9 +61,9 @@ If your speed is below 144.33349609375 (`speed` - `friction` + 40 < 180), there'
 1,R,K
 ```
 
-### Reverse Cornerboosts (RCB)
+### Reverse Cornerboost (RCB)
 Doing a cornerboost while moving away from the wall will make you gain 40 speed towards it, but this still allows you to cancel dashes, so it can be actually useful to preserve speed after up-diagonal dashes, since otherwise, the dash would reset your speed at the end.
-You can also turn around during the dash and then do a neutral climbjump. This won't lose any speed, but turning around during the next 11 frames will set your speed to 130 since it considers it to be a [[wallboost|Wallboosts (WB)]], so at high speed this is actually worse than doing an RCB.
+You can also turn around during the dash and then do a neutral climbjump. This won't lose any speed, but turning around during the next 11 frames will set your speed to 130 since it considers it to be a wallboost, so at high speed, this is worse than doing an RCB.
 
 ```
 14,R,U,Z
@@ -71,5 +71,5 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 40,R
 ```
 
-### Wallboosts (WB)
+### Wallboost (WB)
 
