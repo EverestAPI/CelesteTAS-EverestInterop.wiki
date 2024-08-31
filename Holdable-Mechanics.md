@@ -9,10 +9,10 @@ Madeline can pick up a Holdable if:
 - She is not crouching  
 (if she is in StDash, she must be able to uncrouch)
 
-Picking up a Holdable uncrouches Madeline, stops her movement for 12f, and it plays the Pickup Animation. On the 13th frame, you regain your horizontal speed, and jumps continue.
+Picking up a Holdable uncrouches Madeline, stops her movement for 12f, and sets her to StPickup. On the 13th frame, you regain your horizontal speed, and restores any previous jumpTimer.
 
 After 21f of carrying, releasing grab will make Madeline throw the Holdable to her right or to her left, getting 80 horizontal speed in the opposite direction.
-If she holds down, she will drop the holdable not change speed. The holdable will not have any horizontal speed.
+If she holds down, she will drop the holdable and not change speed. The holdable will not have any horizontal speed.
 
 After that, there is a cooldown of
 - 6 frames for Theo  
@@ -22,7 +22,7 @@ where Madeline can not pick them up again
 
 Holdables also affect Madeline's speed soft cap
 When holding a heavy holdable (like Theo), it is 70
-When holding a light holdable (like Jellies), it is 108
+When holding a light holdable (like Jellies), it is 108 (90 when grounded)
 
 Jellies also halve horizontal and vertical acceleration.  
 
@@ -30,6 +30,8 @@ When holding a jelly, maxFall also approaches
 - 24 when holding up
 - 40 when holding neither up nor down
 - 120 when holding down
+
+This is impacted by any degree of upwind, where the values are instead -32, 0, and 120.
 
 ## Throwing a Holdable (Backboost)
 Throwing a holdable will give 80 speed.
@@ -57,13 +59,12 @@ https://github.com/user-attachments/assets/4d5790c9-fee7-4389-9255-df2074364187
 12,R,J,G
 ```
 
-## Crouch jumps
-If madeline crouchjumps, she will drop a holdable regardless of when she picked up that holdable.
-The cooldown for picking up these holdables is still 6 or 18 frames depending on the holdable.
+## Crouching
+If Madeline is standing on the ground and presses down, she will crouch and drop the holdable. There is some buffering to this, so pressing down for fast falling just before being grounded can lead to dropping the holdable. Crouchjumps also drop the holdable.
 
 ## Canceling the Pickup Animation
 There are certain things that can happen during the pickup animation.
-One of those are springs. Being crouched underneath a spring and picking up a holdable uncrouches Madeline, hitting the Spring on the first frame of the animation. This puts Madeline into StNormal and still picks up the holdable.  
+One of those are springs. Being crouched underneath a spring and picking up a holdable uncrouches Madeline, hitting the spring on the first frame of the animation. This puts Madeline into StNormal and still picks up the holdable. This can also happen if the spring moves into Madeline during the pickup. 
 
 https://github.com/user-attachments/assets/2d48bfc0-46fb-4130-9551-fd44450a4f39
 
@@ -76,11 +77,11 @@ Since Madeline can not usually climbjump or dash with Theo or Jellies during lon
 -------------------------------
 26,J,G           1,D,J
  1,D,J           4,K,G
-26,K,G   or     21,J,G
- 1,D,K          ...
-...             
+26,K,G   or      1,J,G
+ 1,D,K          24,J,G
+...             ...         
 ```
-are both very common. "Optimal" climbs depend on the situation a lot.
+are both very common. "Optimal" climbs depend on the situation a lot. Turning the high stamina cost into a half stamina climb, for example, also works quite well. 
 
 ## Carrying large amounts of speed
 With large amounts of speed, Madeline starts moving faster than she can throw objects, and because you can neither dash nor climbjump/cornerboost, your movement is usually limited to regular jumping and releasing the holdable.
@@ -93,7 +94,7 @@ https://github.com/user-attachments/assets/642112eb-649e-469a-b937-c233dbd5b6e6
 
 
 ## Low-Subpixel Hyper
-If Madelines y-subpixel is in the lowest 1/8, she can hyper and stay on the ground-pixel. This is important because it means you can pick up a holdable and regain your dash.  
+If Madelines y-subpixel is in the lowest 1/8, she can hyper and stay on the ground-pixel. This is important because it means you can pick up a holdable and regain your dash, along with gaining coyote time allowing for another jump.  
 
 https://github.com/user-attachments/assets/a868a9b8-ff88-467a-95a5-0ec6d05d1539
 
@@ -125,7 +126,7 @@ By doing a crouchjump using jump timer abuse and then doing a full-height jump, 
 ### Dream Smuggles
 Since DashAttack lasts for 21f and the pickup animation is 13f long. This means that after a 5 frame long dash, there are 3 frames where you have DashAttack after picking up a Holdable. (2f for a 6f long dash and 1f for a 7f long dash)
 This means it is possible to take Holdables through Dreamblocks.  
-However smuggling holdables downwards is not possible, if madeline is not [Freehand Carrying](#freehand-carrying).
+However smuggling holdables downwards is not possible, if madeline is not [Freehand Carrying](#freehand-carrying), as it is impossible to collide with the dream block in those few frames.
 
 ### THEO Hyper (Theo Dream Hyper)
 When smuggling a Holdable through a dreamblock, you can dreamgrab while carrying a holdable and dash and demohyper while not letting go of Theo or any other holdable.  
