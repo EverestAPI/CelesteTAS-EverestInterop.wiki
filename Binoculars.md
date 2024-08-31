@@ -95,7 +95,7 @@ Bino Clipping is done by entering binoculars and moving the camera far away, bef
 #Movement
 ```
 
-The game will store where the camera is on the frame they are entered. This point becomes the center of a 600 pixel radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
+The game will store where the camera is on the frame binos are entered. This point becomes the center of a 600 pixel radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
 
 ```
 #Enter binos
