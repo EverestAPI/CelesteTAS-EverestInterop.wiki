@@ -1,5 +1,3 @@
-# Holdable Movement
-
 ## General Information
 
 Madeline can pick up a Holdable if:
