@@ -116,6 +116,7 @@ The game will store where the camera is on the frame binos are entered. This poi
 1,N
 192,U
 1,J
+#Exiting binos
 19
 
 #Movement
