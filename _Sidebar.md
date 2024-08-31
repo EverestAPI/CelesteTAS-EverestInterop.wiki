@@ -1,2 +1,2 @@
-## ![](assets/studio_icon.png) Studio
+## ![](assets/studio_icon2.png) Studio
 [**Snippets**](Snippets)
