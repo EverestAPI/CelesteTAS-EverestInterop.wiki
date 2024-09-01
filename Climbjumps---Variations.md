@@ -7,7 +7,7 @@ Madeline starts with 110 stamina, and each climbjump decreases stamina by 27.5, 
 12,J,G
 12,K,G
 ```
-Nonetheless, this won't be useful in cases where you need to cover large distances, or at times when you need to preserve stamina, so there's another very effective way of climbing called half-stamina climbs, which works by doing a [[wallboost|https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps/_edit#wallboost-wb]], regaining your stamina, and then doing a [[cornerboost|https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps/_edit#cornerboost-cb]] towards the wall. You will cover the same distance as two climbjumps with only 27.5 stamina. The inputs for this half-stamina climb are this (assuming the wall is at your right):
+Nonetheless, this won't be useful in cases where you need to cover large distances, or at times when you need to preserve stamina, so there's another very effective way of climbing called half-stamina climbs, which works by doing a [[wallboost|https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations/_edit#wallboost-wb]], regaining your stamina, and then doing a [[cornerboost|https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations/_edit#cornerboost-cb]] towards the wall. You will cover the same distance as two climbjumps with only 27.5 stamina. The inputs for this half-stamina climb are this (assuming the wall is at your right):
 ```
 1,J,G
 3,R,J
@@ -17,7 +17,7 @@ Nonetheless, this won't be useful in cases where you need to cover large distanc
 1,R,J
 13,R,K,G
 ```
-If you are looking to climb without spending any stamina, the most common way to do it is using neutrals. But if you can climbjump, the fastest way is:
+If you want to climb without spending any stamina, the most common way is using neutrals. But if you can climbjump, the fastest way is:
 ```
 11,J,G
 1,L,J
@@ -25,7 +25,7 @@ If you are looking to climb without spending any stamina, the most common way to
 24,R,K
 ```
 ## Properties
-All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. 
+All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. Moreover, unlike wallkicks, allows you to stay crouched.
 
 It should be noted that the game will prioritize grabbing the wall instead of doing a climbjump, which is slower, but there are a lot of things you can do to avoid grabbing:
 
@@ -48,7 +48,7 @@ To summarize, these are some general properties that you need to do climbjumps s
 ## Variants:
 
 ### Cornerboost (CB)
-Doing a forward climbjump (L/R,J,G) before hitting the wall (aka not having `Retained` speed) will give you a horizontal speed boost of 40, which is called cornerboost. You will preserve your speed if you manage to go over the wall before the `Retained` timer runs out (within 4 frames). They also cancel the speed reset that forward and up diagonal dashes give you. CBs are one of the main ways of gaining speed past the limits most dash techs impose, such as hyper dashes; and they are a staple of dashless maps, such as Prologue, since in most cases you can't get past 130 speed, which is the one you get after you jump forward.
+Doing a forward climbjump (L/R,J,G) before hitting the wall (aka not having `Retained` speed) will give you a horizontal speed boost of 40, which is called cornerboost. You will preserve your speed if you go over the wall before the `Retained` timer runs out (within 4 frames). They also cancel the speed reset that forward and up diagonal dashes give you. CBs are one of the main ways of gaining speed past the limits most dash techs impose, such as hyper dashes; and they are a staple of dashless maps, such as Prologue, since in most cases you can't get past 130 speed, which is the one you get after you jump forward.
 
 ```
 10,R,Z
@@ -70,7 +70,7 @@ If your speed is below 144.33349609375 (`speed` - `friction` + 40 < 180), there'
 ```
 
 ### Reverse Cornerboost (RCB)
-Doing a cornerboost while moving away from the wall will make you gain 40 speed towards it, but this still allows you to cancel dashes, so it can be actually useful to preserve speed after up-diagonal dashes, since otherwise, the dash would reset your speed at the end.
+Doing a cornerboost while moving away from the wall will make you gain 40 speed towards it, but this still allows you to cancel dashes, so it can be useful to preserve speed after up-diagonal dashes, since otherwise, the dash would reset your speed at the end.
 You can also turn around during the dash and then do a neutral climbjump. This won't lose any speed, but turning around during the next 11 frames will set your speed to 130 since it considers it to be a wallboost, so at high speed, this is worse than doing an RCB.
 
 ```
@@ -80,8 +80,12 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 ```
 
 ### Wallboost (WB)
-By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (before the jump timer finishes), Madeline will get her speed set to 130 and regain her 27.5 stamina back. This tech allows for a lot of different movement options, such as:
+By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (before the jump timer finishes), Madeline will get her X speed set to 130 and gain 27.5 stamina. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
-* Wallboost jumps, which consists of doing a wb, clearing a wall, then turning around and jumping forward. This gives you 130 speed from the wb, plus the speed from the jump, which equals to 165. This is mostly used for clearing big gaps in dashless maps
-*
+* Staminaless climbs
+* Keeping you crouched while moving away from a wall, mainly used for clearing ceilings without dashes (5/6 tile Overhangs).
+* Wallboost jumps: Doing a wallboost, clearing a wall, then turning around and jumping forward. This gives you 130 X speed, plus the speed from the jump, which is equal to 165 X speed. This is mostly used for clearing big gaps in dashless maps.
+* Overclocking: Wallboosts always give 27.5 stamina, regardless if the climbjump didn't use any stamina, which will put Madeline's stamina to 137.5. This can be achieved by being grounded while climbjumping or refilling your stamina in the middle of the jump before turning around. All of that extra stamina goes away as soon as you "refill" it, by being grounded again for example, since they set your stamina to 110.
+* Double wallboosts: Doing a wallboost and then doing another one after facing the wall again is a good way of clearing a gap. It's horizontally 1.5px shorter than just wallkicking after the wallboost, but it lets you stay crouched while your Y speed is equal to 0, which is useful when there's hazards above. The optimal way of doing one is:
+
 
