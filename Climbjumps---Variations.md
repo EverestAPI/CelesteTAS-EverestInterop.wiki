@@ -17,7 +17,16 @@ Nonetheless, this won't be useful in cases where you need to cover large distanc
 1,R,J
 13,R,K,G
 ```
-If you want to climb without spending any stamina, the most common way is using neutrals. But if you can climbjump, the fastest way is:
+Note that that 3,R,J is intended to collide on the second frame and then move one frame towards the wall; this will likely need to be adjusted. A variant of the half stamina climb (known as the double half stamina climb) consists of doing two walljumps towards the wall instead of just one. That's 
+```
+9,J,G
+1,R,J
+1,L,J
+1,R,J
+2,R,G,K
+12,R,G,J
+```
+This keeps the -105 jump speed the entire time while consuming slightly less (8% less) stamina than simply repeating 12,J,G. If you want to climb without spending any stamina, the most common way is using neutrals. But if you can climbjump, the fastest way is:
 ```
 11,J,G
 1,L,J
@@ -25,7 +34,7 @@ If you want to climb without spending any stamina, the most common way is using 
 24,R,K
 ```
 ## Properties
-All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. Moreover, unlike wallkicks, allows you to stay crouched.
+All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. Note that this gets extended by an extra 2 pixels while having dash attack after an updash (an extra 10 frames, allowing `20,U,X` `1,G,J`). This is meant for wallbounces, but a climbjump can still happen. Moreover, a climbjump, unlike wallkicks or wallbounces, allows you to stay crouched.
 
 It should be noted that the game will prioritize grabbing the wall instead of doing a climbjump, which is slower, but there are a lot of things you can do to avoid grabbing:
 
@@ -71,7 +80,7 @@ If your speed is below 144.33349609375 (`speed` - `friction` + 40 < 180), there'
 
 ### Reverse Cornerboost (RCB)
 Doing a cornerboost while moving away from the wall will make you gain 40 speed towards it, but this still allows you to cancel dashes, so it can be useful to preserve speed after up-diagonal dashes, since otherwise, the dash would reset your speed at the end.
-You can also turn around during the dash and then do a neutral climbjump. This won't lose any speed, but turning around during the next 11 frames will set your speed to 130 since it considers it to be a wallboost, so at high speed, this is worse than doing an RCB.
+You can also turn around during the dash and then do a neutral climbjump. This won't lose any speed, but turning around during the next 11 frames will set your speed to 130 since it considers it to be a wallboost, so at high speed, this is worse than doing an RCB. If a ledge is coming up, however, doing the wallboost into the ledge after the retained can be a clever way of getting a neutral climbjump.
 
 ```
 14,R,U,Z
@@ -80,7 +89,7 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 ```
 
 ### Wallboost (rarely WB)
-By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (before the jump timer finishes), Madeline will get her X speed set to 130 and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
+By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as jump timer, though not tied to it), Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
 * Staminaless climbs
 * Keeping you crouched while moving away from a wall, mainly used for clearing ceilings without dashes (5/6 tile Overhangs).
