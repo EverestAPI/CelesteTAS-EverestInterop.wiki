@@ -44,7 +44,9 @@ Here is a step by step list of all the things that happen in one bino usage:
 
 ## Binocular Tech
 
-<h3 id="bino-interaction-storage">Bino Interaction Storage (BIS)</h3>
+### Bino Interaction Storage (BIS)
+> [!NOTE]
+> This is sometimes (incorrectly) called just "Bino Storage".
 
 As mentioned above, when the walk Madeline does is cancelled, `Lookout.Interacting` is not reset. When Madeline now screen transitions, while `Lookout.Interacting` is still `true`, then Madeline's state is set to `StNormal`, regardless of her current state.
 
@@ -66,7 +68,7 @@ Example:
 ...
 ```
 
-<h3 id="bino-control-storage">Bino Control Storage (BCS)</h3>
+### Bino Control Storage (BCS)
 
 When Madeline enters a bino, her state is set to `StDummy`, which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
 
