@@ -49,7 +49,7 @@ Binocular Tech
 
 As mentioned above, when the walk Madeline does to the center of binos is cancelled, Lookout.Interacting is not reset. When Madeline screen transitions, if Lookout.Interacting is true, then Madeline's state is set to normal. This means that when cancelling the bino walk, the next time Madeline screen transitions her state will be set to normal, regardless of what it was before.
 
-Most commonly, this is used to cancel the long landing animation from entering a screen after a badeline throw, and to keep speed from delayed ultras by cancelling the dash state. The most common way to cancel the bino walk state is to become airborne after interacting with the binoculars. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame. 
+Most commonly, this is used to cancel the long landing animation from entering a screen after a badeline throw, and to keep speed from grounded ultras by cancelling the dash state. The most common way to cancel the bino walk state is to become airborne after interacting with the binoculars. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame. 
 
 **Bino Control Storage**
 
