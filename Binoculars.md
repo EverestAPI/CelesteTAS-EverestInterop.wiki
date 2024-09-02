@@ -1,13 +1,13 @@
-Binoculars (or "binos" for short; called `Lookout` in code and "Watchtower" in Lönn) are very complicated entities, and have a variety of tech ranging from decently useful to fairly obscure. This page serves both as documentation for how binoculars work, as well as for tricks with binoculars.
+Binoculars (or "bino" for short; called `Lookout` in code and "Watchtower" in Lönn) are very complicated entities, and have a variety of tech ranging from decently useful to fairly obscure. This page serves both as documentation for how binos work, as well as for tricks with binos.
 
 ## Binocular Documentation
 
-Because binoculars are complicated, it is warranted to fully document what happens during each step of a binocular usage.
+Because binos are complicated, it is warranted to fully document what happens during each step of a binocular usage.
 
 Here is a step by step list of all the things that happen in one bino usage:
 
 #### Bino Enter
-- Madeline Interacts with the binoculars
+- Madeline Interacts with the bino
 - `Lookout.Interacting` is set to `true`
 - Sandwich lava is disabled
 - Madeline drops any holdable she is currently holding
@@ -25,7 +25,7 @@ Here is a step by step list of all the things that happen in one bino usage:
 - Madeline is made invisible and replaced with a sprite on the bino
 - Modifies HUD to include the binocular display
 - Position where the camera is on the frame Madeline enters is stored
-- Code for moving around in binoculars loops until `Jump`, `Dash`, `Confirm`, or `Cancel` is pressed, or if interacting is set to false. Note that `Grab` and `CrouchDash` buttons do not exit the bino.
+- Code for moving around in bino loops until `Jump`, `Dash`, `Confirm`, or `Cancel` is pressed, or if interacting is set to false. Note that `Grab` and `CrouchDash` buttons do not exit the bino.
 - Angle from player is stored, then used to animate Madeline and play the squeak sound effect
 - Rest of the code is used for moving camera in both regular and noded cameras
 
@@ -93,7 +93,7 @@ When moving around, the camera will also move around because the arrow keys are 
 100,AL,MR
 ```
 
-When madeline exits binoculars, her state is set back to normal. This means that the end of bino control storage can be used to cancel states. Below is an example of cancelling an upright dash using the end of bino control storage:
+When madeline exits bino, her state is set back to normal. This means that the end of bino control storage can be used to cancel states. Below is an example of cancelling an upright dash using the end of bino control storage:
 
 ```
 # Cancels the upright dash on the last frame of upright
@@ -104,10 +104,10 @@ When madeline exits binoculars, her state is set back to normal. This means that
 
 ### Bino Clips and Bino Extensions
 
-Bino Clipping is done by entering binoculars and moving the camera far away, before exiting the binoculars. This allows the player a few frames where obstacles are completely off-screen, causing them to become uncollidable. An example of what a bino clip could look like is given below:
+Bino Clipping is done by entering bino and moving the camera far away, before exiting the bino. This allows the player a few frames where obstacles are completely off-screen, causing them to become uncollidable. An example of what a bino clip could look like is given below:
 
 ```
-# Move the camera upwards, then exit the binoculars
+# Move the camera upwards, then exit the bino
 1,N
 190,U
 # Exit with the confirm button
@@ -118,7 +118,7 @@ Bino Clipping is done by entering binoculars and moving the camera far away, bef
 ...
 ```
 
-The game will store where the camera is on the frame binos are entered. This point becomes the center of a 600px radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
+The game will store where the camera is on the frame binos are entered. This point becomes the center of a 600px radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the bino, which allows for recentering the radius much further away from the bino than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
 
 ```
 # Enter bino
@@ -151,5 +151,5 @@ The game will store where the camera is on the frame binos are entered. This poi
 
 ### Bino State Cancelling
 
-When Madeline exits binoculars, either through cancelling the bino walk (i.e. the walk Madeline does towards the the binoculars), or by exiting regularly, her state is set to `StNormal` regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
+When Madeline exits the bino, either through cancelling the bino walk (i.e. the walk Madeline does towards the bino), or by exiting regularly, her state is set to `StNormal` regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
 
