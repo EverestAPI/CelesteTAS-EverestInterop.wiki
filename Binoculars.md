@@ -1,130 +1,153 @@
-Binoculars are very complicated entities, and have a variety of tech ranging from decently useful to fairly obscure. This page serves both as documentation for how binoculars work, as well as for tricks with binoculars.
+Binoculars (or "binos" for short; called `Lookout` in code and "Watchtower" in Lönn) are very complicated entities, and have a variety of tech ranging from decently useful to fairly obscure. This page serves both as documentation for how binoculars work, as well as for tricks with binoculars.
 
-Binocular Documentation
------
+## Binocular Documentation
+
 Because binoculars are complicated, it is warranted to fully document what happens during each step of a binocular usage.
 
 Here is a step by step list of all the things that happen in one bino usage:
 
-**Bino Enter:**
+#### Bino Enter
 - Madeline Interacts with the binoculars
-- Lookout.Interacting is set to true
+- `Lookout.Interacting` is set to `true`
 - Sandwich lava is disabled
 - Madeline drops any holdable she is currently holding
-- Madeline's state is set to dummy
+- Madeline's state is set to `StDummy`
 
-**Bino Walk**
-- DummyWalkToExact() is called, points Madeline to walk toward the center of the binoculars
-	- Checks to see if Madeline is already aligned with the binos, if not, walk until Madeline is aligned with the center of the binos
-	- DummyWalkToExact() can also be cancelled if Madeline collides with a wall or becomes airborne
-	- Returns when DummyWalkToExact() is either completed or cancelled
-- If Madeline is >4 pixels away from the center of the binoculars or airborne when DummyWalkToExact() returns, player state is set to normal. Interacting is left as true when this happens, otherwise execution continues.
+#### Bino Walk
+- `DummyWalkToExact()` is called, causing Madeline to walk towards the bino
+  - Once Madeline's X position (ignoring subpixels) is the same as the bino's X position, the walk is completed
+  - Can be cancelled if Madeline collides with a wall or becomes airborne
+  - Resets X speed to 0 when completed/cancelled, _unless_ her X position is already the same as the bino's X position
+- If Madeline's X position is > 4px away from the binocular's X position, or airborne when `DummyWalkToExact()` returns, her state is set to `StNormal` and the interaction is cancelled, while keeping `Lookout.Interacting` as `true`
 
-**Using Bino**
-- Play lookout sound and wait for 12 frames
-- Madeline is made invisible and replaced with a sprite on the binos
+#### Using Bino
+- Play lookout sound and wait for 0.2s (12f)
+- Madeline is made invisible and replaced with a sprite on the bino
 - Modifies HUD to include the binocular display
 - Position where the camera is on the frame Madeline enters is stored
-- Code for moving around in binoculars loops until Jump, Dash, Confirm, or Cancel is pressed, or if interacting is set to false. Note that grab and demo buttons do not exit binos.
+- Code for moving around in binoculars loops until `Jump`, `Dash`, `Confirm`, or `Cancel` is pressed, or if interacting is set to false. Note that `Grab` and `CrouchDash` buttons do not exit the bino.
 - Angle from player is stored, then used to animate Madeline and play the squeak sound effect
-- rest of the code is used for moving camera in both regular and noded cameras
+- Rest of the code is used for moving camera in both regular and noded cameras
 
-**Exiting Bino**
+#### Exiting Bino
 - Madeline is made visible again
 - Bino HUD is removed
-- If distance between where the camera was on the frame Madeline entered and the frame Madeline exits is greater than 600 pixels away, screen will do a fade and Madeline will not regain control
-- Lookout.Interacting is set to false
-- Madeline's state is set to normal
+- If distance between where the camera was on the frame Madeline entered and the frame Madeline exits is greater than 600px diagonally away, screen will do a fade and Madeline will not regain control
+- `Lookout.Interacting` is set to `false`
+- Madeline's state is set to `StNormal`
 
 **On Death**
-- If Madeline dies during interaction, StopInteracting() is ran during death and Lookout.Interacting is set to false
+- If Madeline dies during interaction, `StopInteracting()` is ran during death and `Lookout.Interacting` is set to `false`
 
-**On Screen Transition**
-- When a bino is removed from the level on screen transition, it does a check to see if Lookout.Interacting is true. If so, Madeline's state is set to normal.
+#### On Screen Transition
+- When a bino is removed from the level on screen transition, it does a check to see if `Lookout.Interacting` is true. If so, Madeline's state is set to `StNormal`.
 
+## Binocular Tech
 
-Binocular Tech
-------
-**Bino Interaction Storage**
+<h3 id="bino-interaction-storage">Bino Interaction Storage (BIS)</h3>
 
-As mentioned above, when the walk Madeline does to the center of binos is cancelled, Lookout.Interacting is not reset. When Madeline screen transitions, if Lookout.Interacting is true, then Madeline's state is set to normal. This means that when cancelling the bino walk, the next time Madeline screen transitions her state will be set to normal, regardless of what it was before.
+As mentioned above, when the walk Madeline does is cancelled, `Lookout.Interacting` is not reset. When Madeline now screen transitions, while `Lookout.Interacting` is still `true`, then Madeline's state is set to `StNormal`, regardless of her current state.
 
-Most commonly, this is used to cancel the long landing animation from entering a screen after a badeline throw, and to keep speed from grounded ultras by cancelling the dash state. The most common way to cancel the bino walk state is to become airborne after interacting with the binoculars. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame. 
+Most commonly, this is used to cancel the long landing animation from entering a screen after a Badeline throw, and to keep speed from grounded ultras by cancelling `StDash`. The most common way to cancel the bino walk to become airborne after interacting with the bino. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame.
 
-**Bino Control Storage**
+Note that cancelling the bino walk usually still resets the X speed to 0, however this can be avoided by being on the same X pixel as the bino on the frame after the jump, because `DummyWalkToExact()` won't do anything in that case. The maximum possible speed to keep with this is ~840px/s.
+Another way to keep speed would be by retaining it on a wall before it is reset, and regaining it after that. This doesn't have any speed cap.
 
-When Madeline enters binoculars, her state is set to dummy, which means that she can no longer move. If it is possible to have Madeline's state be changed after entering binoculars, then Madeline will be able to move around while still using binoculars. The primary advantage of this is that Madeline will be able to move obstacles off screen, which can unload them and allow for more direct paths to be taken.
+Example:
+```
+# Interact with the bino. Note that the interaction check happens AFTER regular movement
+1,R,N
+# Jump to cancel the walking animation
+1,R,J
+# If you want to keep your speed, you need to have the same X position on this frame
+1,R
 
-Because Madeline is still using the binoculars as she is moving, pressing Jump, Dash, Confirm, or Cancel will immediately exit the binos. To prevent this, pause buffering the input is needed. For an example of how to do this, see below:
+# Now your state is reset to StNormal and the Bino Interaction Storage is setup
+...
+```
+
+<h3 id="bino-control-storage">Bino Control Storage (BCS)</h3>
+
+When Madeline enters a bino, her state is set to `StDummy`, which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
+
+Because Madeline is still using the bino as she is moving, pressing `Jump`, `Dash`, `Confirm`, or `Cancel` will immediately exit the binos. To prevent this, buffering the input is needed. For an example of how to do this, see below:
 
 ```
-#Pause to get a jump press without exiting the bino
+# Pause to get a jump press without exiting the bino
 1,S,N
 9,O
 10,R,J,G
 ```
 
-When moving around, the camera will also move around because the arrow keys are used for both actions. This can be avoided with the use of dash only and movement only key binds. Below is an example of using dash/movement only keybinds to manipulate the camera:
+> [!NOTE]
+> Besides pausing, freeze frames can be used as well to buffer inputs, saving time over pausing.
+>
+> Additionally using crouch-dashes instead of regular dashes is recommended, since those don't cancel the bino.
+
+When moving around, the camera will also move around because the arrow keys are used for both actions. This can be avoided with the use of dash only and move only key binds. Below is an example of using dash/movement only keybinds to manipulate the camera:
 
 ```
-#Move madeline right and the camera left
+# Move madeline right and the camera left
 100,AL,MR
 ```
 
 When madeline exits binoculars, her state is set back to normal. This means that the end of bino control storage can be used to cancel states. Below is an example of cancelling an upright dash using the end of bino control storage:
 
 ```
-#Cancels the upright dash on the last frame of upright
+# Cancels the upright dash on the last frame of upright
 1,R,O
 8,R
 15,R,U,X
 ```
 
-**Bino Clips and Bino Extensions**
+### Bino Clips and Bino Extensions
 
-Bino Clipping is done by entering binoculars and moving the camera far away, before exiting the binoculars. This allows the player a few frames where obstacles are completely off screen, which causes them to deload. An example of what a bino clip could look like is given below:
+Bino Clipping is done by entering binoculars and moving the camera far away, before exiting the binoculars. This allows the player a few frames where obstacles are completely off-screen, causing them to become uncollidable. An example of what a bino clip could look like is given below:
 
 ```
-#Move the camera upwards, then exit the binoculars
+# Move the camera upwards, then exit the binoculars
 1,N
 190,U
-#Exit with the jump button
-1,J
-19,
+# Exit with the confirm button
+1,O
+19
 
-#Movement
+# Movement
+...
 ```
 
-The game will store where the camera is on the frame binos are entered. This point becomes the center of a 600 pixel radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
+The game will store where the camera is on the frame binos are entered. This point becomes the center of a 600px radius inside of which exiting the binos will allow Madeline to move around normally. Outside of this radius, when exiting the binos the screen will fade out, and Madeline will not be able to move. This can be circumvented by exiting and quickly re-entering the binoculars, which allows for recentering the radius much further away from the binoculars than would normally be possible. This is called Bino Extending, and has occasional use in various challenge runs. Below is some example inputs for what that may look like.
 
 ```
-#Enter binos
+# Enter bino
 1,N
 192,U
-1,J
-#Exiting binos
+1,O
+# Exiting bino
 23
 
-#Re-enter binos
+# Re-enter bino
 1,N
 192,U
-1,J
-#Exiting binos
+1,O
+# Exiting bino
 23
 
-#Re-enter binos
+# Re-enter bino
 1,N
 192,U
-1,J
-#Exiting binos
+1,O
+# Exiting bino
 19
 
 #Movement
+...
 ```
 
-Note that the individual timings for each bino extension can vary based on a number of factors, so each up press may not be optimal in the above inputs in your particular use case. Bino Extensions also have diminishing returns, due to the fact that the camera returns faster when it is further away.
+> [!NOTE]
+> The individual timings for each bino extension can vary based on a number of factors, so each up press may not be optimal in the above inputs in your particular use case. Bino Extensions also have diminishing returns, due to the fact that the camera returns faster when it is further away.
 
-**Bino State Cancelling**
+### Bino State Cancelling
 
-When Madeline exits binoculars, either through cancelling the bino walk (i.e. the walk Madeline does towards the center of the binoculars), or by exiting regularly, her state is set to normal regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
+When Madeline exits binoculars, either through cancelling the bino walk (i.e. the walk Madeline does towards the the binoculars), or by exiting regularly, her state is set to `StNormal` regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
 
