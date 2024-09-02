@@ -88,7 +88,7 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 40,R
 ```
 
-### Wallboost (rarely WB)
+### Wallboost (often "woost", occasionally WB)
 By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as jump timer, though not tied to it), Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
 * Staminaless climbs
