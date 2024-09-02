@@ -79,15 +79,15 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 40,R
 ```
 
-### Wallboost (WB)
-By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (before the jump timer finishes), Madeline will get her X speed set to 130 and gain 27.5 stamina. This tech allows for a lot of different movement options, such as:
+### Wallboost (rarely WB)
+By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (before the jump timer finishes), Madeline will get her X speed set to 130 and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
 * Staminaless climbs
 * Keeping you crouched while moving away from a wall, mainly used for clearing ceilings without dashes (5/6 tile Overhangs).
 * Slowing down from high speeds in an instant
-* Wallboost jumps: Doing a wallboost, clearing a wall, then turning around and jumping forward. This gives you 130 X speed, plus the speed from the jump, which is equal to 165 X speed. This is mostly used for clearing big gaps in dashless maps.
+* Grounded Wallboosts: Doing a neutral climbjump, landing on a ledge, then turning around and jumping forward. This gives you 130 X speed, plus the speed from the jump, which brings you to 165 X speed. This is mostly used for clearing big gaps in dashless maps (and can be further combined with a delayed ultra for even more dashless speed).
 * Overclocking: Wallboosts always give 27.5 stamina, regardless if the climbjump didn't use any stamina, which will put Madeline's stamina to 137.5. This can be achieved by being grounded while climbjumping or refilling your stamina in the middle of the jump before turning around. All of that extra stamina goes away as soon as you "refill" it, by being grounded again for example, since they set your stamina to 110.
-* Double wallboosts: Doing a wallboost and then doing another one after facing the wall again is a good way of clearing a gap. It's horizontally 1.5px shorter than just wallkicking after the wallboost, but it lets you stay crouched while your Y speed is equal to 0, which is useful when there's hazards above. The optimal way of doing one is:
+* Double wallboosts: Doing a wallboost and then doing another one after facing the wall again is a good way of clearing a gap. It's horizontally 0.48px shorter than doing a wallkick into a 2f wallboost, but it lets you stay crouched, which is useful when there's hazards above. The optimal way of doing one is:
 ```
 1,J,G
 1,R,J
