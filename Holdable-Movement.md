@@ -124,7 +124,7 @@ By doing a crouchjump using jump timer abuse and then doing a full-height jump, 
 ### Dream Smuggles
 Since DashAttack lasts for 21f and the pickup animation is 13f long. This means that after a 5 frame long dash, there are 3 frames where you have DashAttack after picking up a Holdable. (2f for a 6f long dash and 1f for a 7f long dash)
 This means it is possible to take Holdables through Dreamblocks.  
-However smuggling holdables downwards is not possible, if madeline is not [Freehand Carrying](#freehand-carrying), as it is impossible to collide with the dream block in those few frames.
+However smuggling holdables downwards is much harder, because grabbing a throwable resets downwards speed to 0 and being directly above a solid sets gravity to 0 (which does not leave enough time to accelerate and collide with it normally). The easier way is with [Hands-free Holding](#Hands-free Holding), allowing you to dash whilst holding the throwable. It is also possible if a top corner is exposed, by grabbing the throwable off the edge, gaining some downwards speed then moving onto the block to collide with it. 
 
 ### THEO Hyper (Theo Dream Hyper)
 When smuggling a Holdable through a dreamblock, you can dreamgrab while carrying a holdable and dash and demohyper while not letting go of Theo or any other holdable.  
