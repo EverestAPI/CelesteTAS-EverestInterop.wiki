@@ -8,7 +8,7 @@
 # TASing Reference
 
 ## General Gameplay Techniques
-- [**Climbjumps + Variations**](Climbjumps)
+- [**Climbjumps + Variations**](Climbjumps---Variations)
 
 ## Entity Interactions
 - [**Holdable Movement**](Holdable-Movement)
