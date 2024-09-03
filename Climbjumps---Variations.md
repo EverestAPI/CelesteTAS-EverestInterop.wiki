@@ -88,14 +88,15 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 40,R
 ```
 
-### Wallboost (often "woost", occasionally WB)
-By doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as jump timer, though not tied to it), Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
+### Wallboost 
+Wallboosts (often called "woost", occasionally WB) consist of doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as the jump timer, though not tied to it). Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. It's triggered by the facing direction, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
 * Staminaless climbs
 * Keeping you crouched while moving away from a wall, mainly used for clearing ceilings without dashes (5/6 tile Overhangs).
 * Slowing down from high speeds in an instant (often done so as to use the speed for some distance and then canceling it. Some players call this a "cobwob") 
 * Grounded Wallboosts: Doing a neutral climbjump, landing on a ledge, then turning around and jumping forward. This gives you 130 X speed, plus the speed from the jump, which brings you to 165 X speed. This is mostly used for clearing big gaps in dashless maps (and can be further combined with a delayed ultra for even more dashless speed).
 * Overclocking: Wallboosts always give 27.5 stamina, regardless if the climbjump didn't use any stamina, which will put Madeline's stamina to 137.5. This can be achieved by being grounded while climbjumping or refilling your stamina in the middle of the jump before turning around. All of that extra stamina goes away as soon as you "refill" it, by being grounded again for example, since they set your stamina to 110.
+* Wallboost CB/DCB: Doing a neutral climbjump and getting close to a wall facing the opposite direction, either by doing a neutral one frame before the climbjump or having speed before the climbjump, then turning around as you reach the wall allows you to do a CB that will have `130 - friction + 40` X speed; or a DCB with good subpixels that will have `130 - friction + 40*2`. Moreover, one way to ensure the right subpixels for a dcb is to collide with the wall and then move 4 frames away. This tech is only practical/doable in dashless maps with walls close to each other.
 * Double wallboosts: Doing a wallboost and then doing another one after facing the wall again is a good way of clearing a gap. It's horizontally 0.48px shorter than doing a wallkick into a 2f wallboost, but it lets you stay crouched, which is useful when there are hazards above. The optimal way of doing one is:
 ```
 1,J,G
