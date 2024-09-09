@@ -7,7 +7,7 @@ Madeline starts with 110 stamina, and each climbjump decreases stamina by 27.5, 
 12,J,G
 12,K,G
 ```
-Nonetheless, this won't be useful in cases where you need to cover large distances, or at times when you need to preserve stamina, so there's another very effective way of climbing called half-stamina climbs, which works by doing a [wallboost](#wallboost-often-woost-occasionally-wb), regaining your stamina, and then doing a [cornerboost](#cornerboost-cb) towards the wall. You will cover the same distance as two climbjumps with only 27.5 stamina. The inputs for this half-stamina climb are this (assuming the wall is at your right):
+Nonetheless, this won't be useful in cases where you need to cover large distances, or at times when you need to preserve stamina, so there's another very effective way of climbing called half-stamina climbs, which works by doing a [wallboost](#Wallboost), regaining your stamina, and then doing a [cornerboost](#cornerboost-cb) towards the wall. You will cover the same distance as two climbjumps with only 27.5 stamina. The inputs for this half-stamina climb are this (assuming the wall is at your right):
 ```
 1,J,G
 3,R,J
