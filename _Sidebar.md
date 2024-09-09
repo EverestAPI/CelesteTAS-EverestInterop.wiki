@@ -10,6 +10,9 @@
 ## General Gameplay Techniques
 - [**Climbjumps + Variations**](Climbjumps---Variations)
 
+## Mechanics and Engine Functionality
+- [**Player States**](Player-States)
+
 ## Entity Interactions
 - [**Holdable Movement**](Holdable-Movement)
 - [**Binoculars**](Binoculars)
