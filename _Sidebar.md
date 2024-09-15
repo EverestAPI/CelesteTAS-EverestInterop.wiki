@@ -15,5 +15,6 @@
 - [**Player States**](Player-States)
 
 ## Entity Interactions
-- [**Holdable Movement**](Holdable-Movement)
 - [**Binoculars**](Binoculars)
+- [**Holdable Movement**](Holdable-Movement)
+- [**Moonboost**](Moonboost)
