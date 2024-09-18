@@ -9,6 +9,7 @@ The current state can be seen in the CelesteTAS info HUD. While internally repre
 The term "state" is often colloquially used to simply describe the player's entire current situation. However, most of those things aren't actually states, which notably means they can coexist with (in theory) any state. For example, the following things are *not* states:
 - Crouching/ducking
 - Carrying a holdable
+- Being dead
 - "Sliding"
 
 # StateMachine code details
