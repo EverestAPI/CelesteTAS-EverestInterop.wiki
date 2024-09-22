@@ -10,6 +10,7 @@ The term "state" is often colloquially used to simply describe the player's enti
 - Crouching/ducking
 - Carrying a holdable
 - Being dead
+- Having a delayed ultra stored
 - "Sliding"
 
 # StateMachine code details
