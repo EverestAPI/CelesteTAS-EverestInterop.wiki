@@ -7,6 +7,7 @@ If the player _collides with_ the ground while DashDir is set to a down diagonal
 - DashDir is changed to horizontal
 - the player's horizontal speed is multiplied by 1.2
 - the player crouches
+
 This is referred to as *landing an ultra*, or simply as an *ultra*. In a TASing context, the term "ultra" almost always refers to this specific mechanic, although in an RTA context, the term is sometimes applied more broadly to some of the things in the upcoming sections.
 > [!NOTE]
 > Colliding with the ground is not the same as simply being on the ground. Colliding happens if the game tries to move the player into the ground (e.g. if the player is 2 pixels above the ground and has enough downward speed to be moved down by 3 pixels in the current frame). Simply being on the pixel directly above the ground is not colliding and does not result in landing an ultra. Since jumping/coyote, dash refreshing, and stamina refreshing are based on being on the ground, it is possible to touch the ground, regain resources, and jump without ever landing an ultra even if DashDir is down diagonal. (Particularly in an RTA context, this often occurs when buffering a jump after a down diagonal dash, but buffering is neither necessary nor sufficient for this to happen.)
