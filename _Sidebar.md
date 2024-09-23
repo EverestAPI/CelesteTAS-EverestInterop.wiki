@@ -8,8 +8,9 @@
 # TASing Reference
 
 ## General Gameplay Techniques
-- [**Climbhop Cancel**](Climbhop-Cancel)
 - [**Climbjumps + Variations**](Climbjumps---Variations)
+- [**Ultras**](Ultras)
+- [**Climbhop Cancel**](Climbhop-Cancel)
 
 ## Mechanics and Engine Functionality
 - [**Player States**](Player-States)
