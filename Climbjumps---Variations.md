@@ -17,14 +17,14 @@ Nonetheless, this won't be useful in cases where you need to cover large distanc
 1,R,J
 13,R,K,G
 ```
-Note that that 3,R,J is intended to collide on the second frame and then move one frame towards the wall; this will likely need to be adjusted. A variant of the half stamina climb (known as the double half stamina climb) consists of doing two walljumps towards the wall instead of just one. That's 
+Note that `3,R,J` is intended to collide on the second frame and then move one frame towards the wall; this will likely need to be adjusted. A variant of the half stamina climb (known as the double half stamina climb) consists of doing two walljumps towards the wall instead of just one. That's 
 ```
 9,J,G
 1,R,J
 1,L,J
 1,R,J
-2,R,G,K
-12,R,G,J
+2,R,K,G
+12,R,J,G
 ```
 This keeps the -105 jump speed the entire time while consuming slightly less (8% less) stamina than simply repeating 12,J,G. If you want to climb without spending any stamina, the most common way is using neutrals. But if you can climbjump, the fastest way is:
 ```
@@ -34,13 +34,13 @@ This keeps the -105 jump speed the entire time while consuming slightly less (8%
 24,R,K
 ```
 ## Properties
-All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. Note that this gets extended by an extra 2 pixels while having dash attack after an updash (an extra 10 frames, allowing `20,U,X` `1,G,J`). This is meant for wallbounces, but a climbjump can still happen. Moreover, a climbjump, unlike wallkicks or wallbounces, allows you to stay crouched.
+All actions that involve jumping and a wall can be done when there's a gap of 2 pixels or less between you and the wall. You can see if you are in the range of the wall by checking if `Wall-L/R` appears next to the `Stamina` counter in Studio's Info HUD. Note that this gets extended by an extra 2 pixels while having dash attack after an updash (an extra 10 frames, allowing `20,U,X` `1,J,G`). This is meant for wallbounces, but a climbjump can still happen. Moreover, a climbjump, unlike wallkicks or wallbounces, allows you to stay crouched.
 
 It should be noted that the game will prioritize grabbing the wall over doing a climbjump, which is slower, but there are a lot of things you can do to avoid grabbing:
 
 * When you have a vertical speed lower than 0 (upwards), you can do any type of climbjump at any distance between that 2px gap, but if your vertical speed is equal to or higher than 0 (falling), you need to be exactly 2 pixels away to perform it. This is the most common way of performing them.
 
-* Being crouched, having speed away from the wall, having less than 20 stamina, and most states Madeline is in (except StNormal, StRedDash, StStarFly, StSwim, StHitSquash and StDreamDash) also make it impossible for her to grab the wall, so you can climbjump without any need to manipulate your position.
+* Being crouched, having speed away from the wall, having less than 20 stamina, and most states Madeline is in (except StNormal, StRedDash, StStarFly, StSwim, StHitSquash, and StDreamDash) also make it impossible for her to grab the wall, so you can climbjump without any need to manipulate your position.
 
 To summarize, these are some general properties that you need to do climbjumps successfully:
 * Being in the 2-pixel gap from the wall
@@ -89,11 +89,11 @@ You can also turn around during the dash and then do a neutral climbjump. This w
 ```
 
 ### Wallboost 
-Wallboosts (often called "woost", occasionally WB) consist of doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as the jump timer, though not tied to it). Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. Wallboosts are handled early in the Player.Update code before horizontal input direction is determined, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
+Wallboosts (often called "woost", occasionally WB) consist of doing a climbjump without holding any direction (1,J,G), then turning around within 11 frames (the same length as the jump timer, though not tied to it). Madeline will get her X speed set to ±130 (specifically the direction away from the wall you climbjumped on) and gain 27.5 stamina. Wallboosts are handled early in the `Player.Update` code before the horizontal input direction is determined, and thus the speed gain is delayed by a frame. This tech allows for a lot of different movement options, such as:
 * Half-stamina climbs
 * Staminaless climbs
 * Keeping you crouched while moving away from a wall, mainly used for clearing ceilings without dashes (5/6 tile Overhangs).
-* Slowing down from high speeds in an instant (often done so as to use the speed for some distance and then canceling it. (Some players call this a "cobwob".) 
+* Slowing down from high speeds in an instant (often done to use the speed for some distance and then canceling it. (Some players call this a "cobwob".) 
 * Grounded Wallboosts: Doing a neutral climbjump, landing on a ledge, then turning around and jumping forward. This gives you 130 X speed, plus the speed from the jump, which brings you to 165 X speed. This is mostly used for clearing big gaps in dashless maps (and can be further combined with a delayed ultra for even more dashless speed).
 * Overclocking: Wallboosts always give 27.5 stamina, even if the climbjump didn't use any stamina, which will put Madeline's stamina to 137.5. This can be achieved by being grounded while climbjumping or refilling your stamina in the middle of the jump before turning around. All of that extra stamina goes away as soon as you "refill" it, by being grounded again for example, since they set your stamina to 110.
 * Wallboost CB/DCB: Doing a neutral climbjump and getting close to a wall facing the opposite direction, either by doing a neutral one frame before the climbjump or having speed before the climbjump, then turning around as you reach the wall allows you to do a CB that will have `130 - friction + 40` X speed; or a DCB with good subpixels that will have `130 - friction + 40*2`. Moreover, one way to ensure the right subpixels for a dcb is to collide with the wall and then move 4 frames away. This tech is only practical/doable in dashless maps with walls close to each other.
