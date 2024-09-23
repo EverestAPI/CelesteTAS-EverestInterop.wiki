@@ -68,7 +68,7 @@ An optimal ultra from a hyper uses the following inputs:
 # collide with the ground here
 1,R,J
 ```
-If the ground that the player will land on is too high, the down diagonal dash has to be delayed to allow the player to gain enough height that the dash will end before colliding with the ground. If the ground is too low, the player will have to fall for a few frames after the end of the dash, losing some speed to friction. Fastfalling helps to hit the ground as soon as possible.
+If the ground that the player will land on is too high, the down diagonal dash has to be delayed, losing some speed to friction, to allow the player to gain enough height that the dash will end before colliding with the ground. If the ground is too low, the player will have to fall for a few frames after the end of the dash, also losing some speed to friction. Fastfalling helps to hit the ground as soon as possible.
 
 # Delayed ultras
 The term *delayed ultra*, or *dultra* for short, is used somewhat imprecisely to refer to certain situations that deviate from the stereotypical ultra pattern. There are two main cases that are often referred to as such, which may coincide:
