@@ -10,20 +10,20 @@ Normally, a climbhop is started when Madeline is in [StClimb](https://github.com
 There is an alternate, more niche way to start a climbhop, which only requires that Madeline is in StClimb and has upwards speed, and that there is no longer a solid one pixel in front of where she's facing. This method notably lacks a check for a LedgeBlocker, allowing Madeline to climbhop when there are spikes on top of the ledge.
 
 # Climbhop Effects
-The basic movement caused by a climbhop is to:
+The basic movement caused by starting a climbhop is to:
 - Set Madeline's state to [StNormal](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stnormal-0).
 - Give Madeline `forceMoveX` of neutral (neither left nor right) for the next 12 frames.
 - Give Madeline -120 Y speed immediately.
 - Give Madeline 100 X speed on the first frame that there's no longer a solid one pixel in front of where she's facing, unless she exited StNormal earlier during the climbhop.
 
 However, there are some additional effects caused by climbhops which make climbhop cancels an appealing option:
-- A climbhop prevents wind from moving Madeline for the next 18 frames.
-- During a climbhop, if the solid that Madeline climbhopped from moves some distance on one frame, Madeline will move that same distance on the next frame. This movement is independent of the player's speed, similar to the movement applied by wind -- this can allow Madeline to interact with the solid behind some other hitbox without colliding with that hitbox (e.g. spikes or a detrimental trigger).
+- Starting a climbhop prevents wind from moving Madeline for the next 18 frames.
+- Until `forceMoveX` reaches 0, if the solid that Madeline climbhopped from moves some distance on one frame, Madeline will move that same distance on the next frame. This movement is independent of the player's speed, similar to the movement applied by wind -- this can allow Madeline to interact with the solid behind some other hitbox without colliding with that hitbox (e.g. spikes or a detrimental trigger).
 
 Importantly, climbhops do not prevent Madeline from jumping, dashing, grabbing a holdable, or doing anything else unless it requires holding a direction prevented by `forceMoveX`, allowing unexpected movements that utilize the effects described above.
 
 # Climbhop Entanglement
-The effects of a climbhop last until Madeline's `forceMoveX` timer reaches 0. As mentioned above, starting a climbhop gives her `forceMoveX` for the next 12 frames, but there are other interactions unrelated to climbhops that also set the `forceMoveX` timer. Using these interactions to extend the duration of climbhop effects is often referred to as "climbhop entanglement".
+The moving solid effect of a climbhop last until Madeline's `forceMoveX` timer reaches 0. As mentioned above, starting a climbhop gives her `forceMoveX` for the next 12 frames, but there are other interactions unrelated to climbhops that also set the `forceMoveX` timer. Using these interactions to extend the duration of the moving solid effect is often referred to as "climbhop entanglement".
 
 Interactions that set `forceMoveX`:
 - hitting a side spring, for 18 frames
