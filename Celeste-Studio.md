@@ -7,5 +7,5 @@ Studio should automatically be installed / updated once you've launched Celeste 
 
 ## Overview
 
-- [Key Bindings](key-bindings)
-- [Snippets](snippets)
+- [Key Bindings](Key-Bindings)
+- [Snippets](Snippets)
