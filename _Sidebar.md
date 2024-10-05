@@ -2,7 +2,8 @@
 
 ## ![](assets/celestetas_icon.png) Celeste TAS
 
-## ![](assets/studio_icon.png) Celeste Studio
+## ![](assets/studio_icon.png) [Celeste Studio](Studio)
+- [**Key Bindings**](Key-Bindings)
 - [**Snippets**](Snippets)
 
 # TASing Reference
