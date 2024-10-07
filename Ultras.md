@@ -110,7 +110,7 @@ Because ultras provide a multiplicative speed boost, consecutive ultras can be u
 Most ultra-related terminology is a specific application of the general concepts described above.
 
 ## Coyote ultra
-Refers to a [high speed down-diagonal dash](#High-speed-dashes) that causes Madeline to touch ground but not collide with it, followed by a jump in coyote time after the dash ends. This tech does not inherently involve landing an ultra, but it may be part of a [delayed-ultra](#Delayed-ultras).
+Refers to a [high speed down-diagonal dash](#High-speed-dashes) that causes Madeline to touch ground but not collide with it, followed by a jump in coyote time after the dash ends. This tech does not inherently involve landing an ultra, but it may be part of a [delayed ultra](#Delayed-ultras).
 
 ## Cutscene ultra
 Refers to keeping [grounded ultra](#Grounded-ultras) speed by cancelling the dash by skipping a cutscene.
@@ -122,9 +122,6 @@ Refers to [using retained speed to keep grounded ultra speed](#Grounded-ultra-re
 Terms like "bird ultra", "puffer ultra", "super ultra", etc. usually refer to getting high horizontal speed from that entity or tech and immediately dashing down-diagonally, which may or may not be followed by [landing the ultra](#Landing-an-ultra).
 
 Some entities are used specifically to cancel down-diagonal dashes while keeping the horizontal speed from them, which may be related to a [delayed](#Delayed-ultras) or [grounded ultra](#Grounded-ultras). Terms like "snowball dultra" or "puffer gultra" refer to this.
-
-## Grounded ultra cancel
-Refers to keeping [grounded ultra](#Grounded-ultras) speed by [cancelling the dash](#Cancelling-the-dash) using any method.
 
 ## Heart ultra
 Refers to getting high speed from a horizontal PointBounce from a heart, shielded feather, or seeker bump, and using that speed for a [high speed down-diagonal dash](#High-speed-dashes).
@@ -144,3 +141,6 @@ A collection of terms describing how quickly a [delayed ultra](#Delayed-ultras) 
 When two adjacent rooms have an entity (not SolidTiles) acting as the floor and those two rooms' floors are at the same height, a high speed down-diagonal dash can get Madeline corner-corrected past the floor in one room as she enters the screen transition, resulting in her being one pixel inside the floor in the other room after the transition. She can then climbjump back out of the floor and land a [delayed ultra](#Delayed-ultras). The name refers to the roof tiles in the 3A Oshiro section, where this tech was discovered, but it can theoretically be done with any non-SolidTiles floor.
 
 This is only possible when the floors are entities, since the floor of the second room won't be loaded while Madeline is in the first room. SolidTiles are always loaded no matter what room they're in.
+
+## Ultra Jump
+Refers to the "Every Jump is an Ultra" [Extended Variant](https://gamebanana.com/mods/53650).
