@@ -19,6 +19,7 @@ Thus, interactions considered "retention tech" typically involve colliding with 
 It's impossible to literally extend Madeline's speed retention timer, but in some situations it's possible for Madeline to move away from the wall in front of her without having speed in the opposite direction when that check occurs. This results in a similar effect created by the following events:
 1. Madeline moves away from the wall. After this movement but still in the same frame, Madeline's horizontal speed is 0 or towards the wall.
 2. The next frame, since the wall is no longer one pixel in front of Madeline, her retained speed is restored. Friction is then applied to her speed, then she moves -- this is repeated on subsequent frames until she collides with the wall again.
+
 This process can be repeated continuously to clear tall walls with retained speed, at the cost of some friction between when Madeline moves away from the wall and when she collides with it again. The process may even be used to slowly gain speed if Madeline is able to climbjump while she is away from the wall.
 
 If the technique used to move Madeline away from the wall gives her horizontal speed away from the wall, something will have to occur between this movement and the speed-vs-retained-speed check that sets Madeline's horizontal speed back to 0 or towards the wall. The following are some things Madeline can do to achieve this:
