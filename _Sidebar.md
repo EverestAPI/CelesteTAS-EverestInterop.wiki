@@ -12,6 +12,7 @@
 - [**Climbjumps + Variations**](Climbjumps---Variations)
 - [**Ultras**](Ultras)
 - [**Climbhop Cancel**](Climbhop-Cancel)
+- [**Retention Tech**](Retention-Tech)
 
 ## Mechanics and Engine Functionality
 - [**Player States**](Player-States)
