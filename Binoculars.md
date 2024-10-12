@@ -15,14 +15,14 @@ Here is a step by step list of all the things that happen in one bino usage:
 - `Lookout.Interacting` is set to `true`
 - Sandwich lava is disabled
 - Madeline drops any holdable she is currently holding
-- Madeline's state is set to `StDummy`
+- Madeline's state is set to [`StDummy`](Player-States#stdummy-11)
 
 #### Bino Walk
 - `DummyWalkToExact()` is called, causing Madeline to walk towards the bino
   - Once Madeline's X position (ignoring subpixels) is the same as the bino's X position, the walk is completed
   - Can be cancelled if Madeline collides with a wall or becomes airborne
   - Resets X speed to 0 when completed/cancelled, _unless_ her X position is already the same as the bino's X position
-- If Madeline's X position is > 4px away from the binocular's X position, or airborne when `DummyWalkToExact()` returns, her state is set to `StNormal` and the interaction is cancelled, while keeping `Lookout.Interacting` as `true`
+- If Madeline's X position is > 4px away from the binocular's X position, or airborne when `DummyWalkToExact()` returns, her state is set to [`StNormal`](Player-States#stnormal-0) and the interaction is cancelled, while keeping `Lookout.Interacting` as `true`
 
 #### Using Bino
 - Play lookout sound and wait for 0.2s (12f)
@@ -38,7 +38,7 @@ Here is a step by step list of all the things that happen in one bino usage:
 - Bino HUD is removed
 - If distance between where the camera was on the frame Madeline entered and the frame Madeline exits is greater than 600px diagonally away, screen will do a fade and Madeline will not regain control
 - `Lookout.Interacting` is set to `false`
-- Madeline's state is set to `StNormal`
+- Madeline's state is set to [`StNormal`](Player-States#stnormal-0)
 
 **On Death**
 - If Madeline dies during interaction, `StopInteracting()` is ran during death and `Lookout.Interacting` is set to `false`
@@ -52,9 +52,9 @@ Here is a step by step list of all the things that happen in one bino usage:
 > [!NOTE]
 > This is sometimes (incorrectly) called just "Bino Storage".
 
-As mentioned above, when the walk Madeline does is cancelled, `Lookout.Interacting` is not reset. When Madeline now screen transitions, while `Lookout.Interacting` is still `true`, then Madeline's state is set to `StNormal`, regardless of her current state.
+As mentioned above, when the walk Madeline does is cancelled, `Lookout.Interacting` is not reset. When Madeline now screen transitions, while `Lookout.Interacting` is still `true`, then Madeline's state is set to [`StNormal`](Player-States#stnormal-0), regardless of her current state.
 
-Most commonly, this is used to cancel the long landing animation from entering a screen after a Badeline throw, and to keep speed from grounded ultras by cancelling `StDash`. The most common way to cancel the bino walk to become airborne after interacting with the bino. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame.
+Most commonly, this is used to cancel the long landing animation from entering a screen after a Badeline throw, and to keep speed from [grounded ultras](Ultras#grounded-ultras) by cancelling `StDash`. The most common way to cancel the bino walk to become airborne after interacting with the bino. This can either be done by being the pixel above the ground while moving up and interacting with the binos before moving upwards a pixel, or by interacting and then jumping on the next frame.
 
 Note that cancelling the bino walk usually still resets the X speed to 0, however this can be avoided by being on the same X pixel as the bino on the frame after the jump, because `DummyWalkToExact()` won't do anything in that case. The maximum possible speed to keep with this is ~840px/s.
 Another way to keep speed would be by retaining it on a wall before it is reset, and regaining it after that. This doesn't have any speed cap.
@@ -74,7 +74,7 @@ Example:
 
 ### Bino Control Storage (BCS)
 
-When Madeline enters a bino, her state is set to `StDummy`, which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
+When Madeline enters a bino, her state is set to [`StDummy`](Player-States#stdummy-11), which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
 
 Because Madeline is still using the bino as she is moving, pressing `Jump`, `Dash`, `Confirm`, or `Cancel` will immediately exit the binos. To prevent this, buffering the input is needed. For an example of how to do this, see below:
 
@@ -155,5 +155,5 @@ The game will store where the camera is on the frame binos are entered. This poi
 
 ### Bino State Cancelling
 
-When Madeline exits the bino, either through cancelling the bino walk (i.e. the walk Madeline does towards the bino), or by exiting regularly, her state is set to `StNormal` regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
+When Madeline exits the bino, either through cancelling the bino walk (i.e. the walk Madeline does towards the bino), or by exiting regularly, her state is set to [`StNormal`](Player-States#stnormal-0) regardless of what it was before. This means that almost any tech involving cancelling states can be utilized with an adequate bino setup. 
 
