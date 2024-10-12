@@ -67,7 +67,7 @@ There are two general methods to keep the speed gained from a grounded ultra, wh
 It may be possible to cancel the dash state early after a grounded ultra, which is known as a *grounded ultra cancel* or *gultra cancel*. See [Cancelling the dash](#Cancelling-the-dash) for some possible methods of achieving this.
 
 ### Grounded ultra retained speed
-A horizontal dash naturally ending resets speed, but not retained speed. Therefore, the speed gained from a grounded ultra can be kept after the dash ends if events happen in this order:
+A horizontal dash naturally ending resets speed, but not [retained speed](Retention-Tech#retained-speed). Therefore, the speed gained from a grounded ultra can be kept after the dash ends if events happen in this order:
 1. After landing a grounded ultra, Madeline collides with a wall, so the speed becomes retained speed.
 2. The dash ends, resetting speed, but not retained speed.
 3. Madeline becomes no longer behind the wall before the retention timer expires, so the retained speed is refunded.
@@ -101,7 +101,7 @@ This gets to hyper speed as early as possible, but loses slightly more speed to 
 ## Delayed ultras
 The term *delayed ultra*, or *dultra* for short, is used somewhat imprecisely to refer to certain situations that deviate from the [stereotypical ultra pattern](#The-stereotypical-ultra). It usually involves either [cancelling a down-diagonal dash](#Cancelling-the-dash) to alter Madeline's trajectory or intentionally avoiding [landing an ultra](#Landing-an-ultra) to save the speed boost for later, or possibly both.
 
-Keeping DashDir down diagonal for a long time after a dash ends, regardless of how the dash ended, is sometimes referred to as having an ultra "stored". This can be useful e.g. in minimum dashes TASes, where if a required dash can be done down diagonally, the stored ultra can be taken advantage of later to gain some extra horizontal speed where another dash would otherwise be required. To keep an ultra stored only requires Madeline to not collide with the ground -- she can still touch the ground to regain dashes and stamina, and there is no maximum amount of time for which an ultra can be stored (i.e. DashDir never automatically resets).
+Keeping DashDir down diagonal for a long time after a dash ends, regardless of how the dash ended, is sometimes referred to as having an ultra "stored". This can be useful e.g. in minimum dashes TASes, where if a required dash can be done down diagonally, the stored ultra can be taken advantage of later to gain some extra horizontal speed where another dash would otherwise be required. To keep an ultra stored only requires Madeline to not collide with the ground or dash non-down-diagonally -- she can still perform any other action, including touching the ground to regain dashes and stamina, and there is no maximum amount of time for which an ultra can be stored (i.e. DashDir never automatically resets).
 
 # Ultra chains
 Because ultras provide a multiplicative speed boost, consecutive ultras can be used to build very large amounts of horizontal speed, as long as Madeline's horizontal speed is not set to a fixed value (by e.g. a hyper) in the process. [Cornerboosts](Climbjumps---Variations#cornerboost-cb) are also helpful in ultra chains, both to gain additional speed and to cancel dashes.
