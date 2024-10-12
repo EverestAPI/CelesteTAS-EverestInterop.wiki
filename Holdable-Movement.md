@@ -3,11 +3,11 @@
 Madeline can pick up a Holdable if:
 - Their hitboxes overlap
 - She is not out of stamina
-- She is in StNormal, StLaunch or StDash
+- She is in [StNormal](Player-States#stnormal-0), [StLaunch](Player-States#stlaunch-7) or [StDash](Player-States#stdash-2)
 - She is not crouching  
 (if she is in StDash, she must be able to uncrouch)
 
-Picking up a Holdable uncrouches Madeline, stops her movement for 12f, and sets her to StPickup. On the 13th frame, you regain your horizontal speed, and restores any previous jumpTimer.
+Picking up a Holdable uncrouches Madeline, stops her movement for 12f, and sets her to [StPickup](Player-States#stpickup-8). On the 13th frame, you regain your horizontal speed, and restores any previous jumpTimer.
 
 After 21f of carrying, releasing grab will make Madeline throw the Holdable to her right or to her left, getting 80 horizontal speed in the opposite direction.
 If she holds down, she will drop the holdable and not change speed. The holdable will not have any horizontal speed.
@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/65a9334f-a306-41c4-8a40-f87b917104d6
 
 
 ## Ultra Cancels
-Picking up a Holdable will cancel a dash. This means that it is common to perform a short grounded Ultra into a Holdable to get a 1.2x speedboost and then jump to keep that speed. Thus picking up a holdable will allow you to keep the speed of a grounded ultra
+Picking up a Holdable will cancel a dash. This means that it is common to perform a short [grounded Ultra](Ultras#grounded-ultras) into a Holdable to get a 1.2x speedboost and then jump to keep that speed. Thus picking up a holdable will allow you to keep the speed of a grounded ultra
 
 https://github.com/user-attachments/assets/4d5790c9-fee7-4389-9255-df2074364187
 
@@ -79,10 +79,10 @@ Since Madeline can not usually climbjump or dash with Theo or Jellies during lon
  1,D,K          24,J,G
 ...             ...         
 ```
-are both very common. "Optimal" climbs depend on the situation a lot. Turning the high stamina cost into a half stamina climb, for example, also works quite well. 
+are both very common. "Optimal" climbs depend on the situation a lot. Turning the high stamina cost into a [half stamina climb](Climbjumps---Variations#half-stamina-climb-hsc), for example, also works quite well. 
 
 ## Carrying large amounts of speed
-With large amounts of speed, Madeline starts moving faster than she can throw objects, and because you can neither dash nor climbjump/cornerboost, your movement is usually limited to regular jumping and releasing the holdable.
+With large amounts of speed, Madeline starts moving faster than she can throw objects, and because you can neither dash nor climbjump/[cornerboost](Climbjumps---Variations#cornerboost-cb), your movement is usually limited to regular jumping and releasing the holdable.
 
 Carrying speed past obstacles involves throwing the holdable forward and then dashing and/or climbjumping to pick it back up. Timing can vary quite a bit and depend on the situation.
 
@@ -134,6 +134,6 @@ https://github.com/user-attachments/assets/b0143569-8f18-4a03-a22d-c0b5837d94a7
   
 
 ## Hands-free Holding
-If Madeline manages to enter a state that doesn't normally permit carrying while still carrying a holdable (such as stlaunch from a pufferfish, stdreamdash from a dreamblock, or ststarfly from a feather) then the holdable doesn't restrict her actions.
+If Madeline manages to enter a state that doesn't normally permit carrying while still carrying a holdable (such as [stlaunch](Player-States#stlaunch-7) from a pufferfish, [stdreamdash](Player-States#stdreamdash-9) from a dreamblock, or [ststarfly](Player-States#ststarfly-19) from a feather) then the holdable doesn't restrict her actions.
 She might be able to perform actions like dashing, climbjumping and grabbing onto walls without dropping the holdable.
 Note that depending on exact case these actions might not be possible, you still need to be able to do the base action e.g. climbjumps aren't possible in stLaunch, and inputting grab will cause you to grab the throwable since that is possible from stLaunch.
