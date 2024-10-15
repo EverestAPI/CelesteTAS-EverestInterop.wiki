@@ -107,7 +107,11 @@ Anything that sets Madeline's state can theoretically be used to cancel the pick
 - demodashing under some state-setting hitbox and starting the pickup at a position where Madeline will uncrouch into that hitbox (often sideways springs or seekers)
 - jumping, moving into an upwards spring, then starting the pickup while inside the spring
 
+<details>
+<summary>Example Video</summary>
+
 https://github.com/user-attachments/assets/2d48bfc0-46fb-4130-9551-fd44450a4f39
+</details>
 
 ## Hands-free Holding
 [StNormal](Player-States#stnormal-0) is the only state that prevents Madeline from dashing, climbjumping, and grabbing a wall while carrying a holdable, even though those actions can be initiated from other states. StNormal is also the only state from which player inputs can directly cause Madeline to release a holdable. It seems the approach used in development to prevent holdables from being carried in other states was to find each section of code that puts Madeline in another state and add code to that section that first forces her to drop her holdable. However, only the following methods of reaching other states have that addition:
@@ -162,12 +166,19 @@ With large amounts of speed, Madeline starts moving faster than she can throw ob
 
 Carrying speed past obstacles involves throwing the holdable forward and then dashing and/or climbjumping to pick it back up. Timing can vary quite a bit and depend on the situation.
 
+<details>
+<summary>Example Video</summary>
+
 https://github.com/user-attachments/assets/642112eb-649e-469a-b937-c233dbd5b6e6
+</details>
 
 # Tech
 
 ## Backboost
 Throwing a holdable gives Madeline 80 horizontal speed away from where she threw it. The term "backboost" usually refers to intentionally turning around to throw a jellyfish in the direction opposite Madeline's current speed, to get the speed from throwing added rather than subtracted.
+
+<details>
+<summary>Example Video and Inputs</summary>
 
 https://github.com/user-attachments/assets/65a9334f-a306-41c4-8a40-f87b917104d6
 
@@ -176,12 +187,15 @@ https://github.com/user-attachments/assets/65a9334f-a306-41c4-8a40-f87b917104d6
  1,L  
 19,R,D,X
 ```
+</details>
 
 ## Grounded Ultra Cancel
 Picking up a Holdable will cancel a dash. It is common to perform a short [grounded Ultra](Ultras#grounded-ultras) into a Holdable to get a 1.2x speedboost, then pick up the holdable to cancel StDash. Cancelling the state is desirable because the dash naturally ending would reset Madeline's horizontal speed to 160.
 
-https://github.com/user-attachments/assets/4d5790c9-fee7-4389-9255-df2074364187
+<details>
+<summary>Example Video and Inputs</summary>
 
+https://github.com/user-attachments/assets/4d5790c9-fee7-4389-9255-df2074364187
 
 ```
 15,R,D,X
@@ -190,44 +204,74 @@ https://github.com/user-attachments/assets/4d5790c9-fee7-4389-9255-df2074364187
 13,R,G
 12,R,J,G
 ```
+</details>
 
-## Low-Subpixel Hyper
-If Madelines y-subpixel is in the lowest 1/8, she can hyper and stay on the ground-pixel. This is important because it means you can pick up a holdable and regain your dash, along with gaining coyote time allowing for another jump.  
+## Jelly Ladder
+If Madeline has any amount of upwards speed when she picks up a `SlowFall` holdable, that speed is increased to -105 (unless it was already faster or a [jelly bump](#jelly-bump) was triggered). If Madeline then drops that holdable as soon as her `minHoldTimer` expires, she will still have a small amount of upwards speed, at which point she can pick up a second `SlowFall` holdable and get her vertical speed set to -105 again. This can be repeated indefinitely, alternating which holdable is grabbed, to slowly gain infinite height.
+
+## Landing during Upwards Movement
+Since StPickup sets Madeline's speed to 0 but restores her previous speed afterwards, picking up a holdable allows Madeline to touch ground, getting coyote time and refilling stamina and dashes, while maintaining the upwards trajectory from some prior movement. Some holdable-related tech terms are based on the usage of this interaction for some benefit.
+
+<!-- when renaming sections, add anchors with the old names so that existing links still function -->
+<a name="low-subpixel-hyper"></a>
+### 0-Frame Hyper Landing
+In the context of holdable movement, this term refers to performing a hyper, picking up a holdable and touching the ground during the pickup animation. It's often followed by a jump from coyote time just after StPickup ends, in which case it's usually referred to as a "0-frame bunnyhop" no matter how many frames come between StPickup ending and Madeline jumping.
+
+This can be performed in many circumstances if Madeline starts the hyper from the bottom eighth of the pixel touching the ground, as the -52.5 speed on the first frame of the hyper will not be enough move her to the next pixel up. It can also be performed regardless of vertical subpixel if, during the pickup animation, either a floor moves under Madeline or a force such as moving solids or wind pushes Madeline to ground.
+
+<details>
+<summary>Example Video</summary>
 
 https://github.com/user-attachments/assets/a868a9b8-ff88-467a-95a5-0ec6d05d1539
+</details>
 
-
-
-## Jump Timer Abuse
-Holding Jump during the pickup animation will make Madeline have 105 speed upwards, as if she were performing a jump. However, she keeps her coyote frames.
-
+<a name="jump-timer-abuse"></a>
 ### Double Jumps
-This means that it is possible to jump in the air.
-Usually a max-height jump is not high enough to get an ultra. Double Jumps and screen transitions can fix this problem.  
-  
+With the exception of [0f bunnyhops](0-frame-hyper-landing), many methods of getting coyote time then moving upwards from the ground Madeline jumped from are known as "double jumps".
+
+The example below uses jump timer abuse to get upwards speed without touching the ground. A standard jump from the higher position gained using jump timer abuse gains enough height for Madeline to down-diagonal dash and not land an ultra until the dash ends, allowing her to keep the speed.
+
+<details>
+<summary>Example Video and Inputs</summary>
 
 https://github.com/user-attachments/assets/43ccb231-b883-4959-99ed-1288e0806f2f
 
-
-By doing a crouchjump using jump timer abuse and then doing a full-height jump, ultra and grounded ultra against the screen transition will result in a lot of speed when Theo is picked up again.
+from [Strawberry Orchard TAS](https://github.com/VampireFlower/StrawberryJamTAS/blob/5d0345bb8bdafd4ff0e858019bb3a6346f2123f2/1_Beginner/strawberry_orchard%2Etas#L254)
 ```
+# start with a hyper bhop for speed
+ 6,R,Z
+ 1,R,J
+ 7,R
+ 1,R,J
+# quickly after the jump, downright dash
+ 8,R,D,J,X
+# pick up Theo, and hold jump to use JTA for height rather than starting another jump
 13,R,J,G
+# crouch to drop Theo before `minHoldTimer` expires
  4,R,D,J
+# after moving upwards, jump from coyote time -- this is the "double jump"
 12,R,K
+# now she's high enough to downright and not collide with the ground until it ends
 15,R,D,X
  1,R,J
+# grounded ultra cancel for more speed
  5,R,D,X
 13,R,G
 ```
+</details>
 
 ## Dream Block Tech
 
 ### Dream Smuggles
-Since DashAttack lasts for 21f and the pickup animation is 13f long. This means that after a 5 frame long dash, there are 3 frames where you have DashAttack after picking up a Holdable. (2f for a 6f long dash and 1f for a 7f long dash)
-This means it is possible to take Holdables through Dreamblocks.  
-However smuggling holdables downwards is much harder, because grabbing a throwable resets downwards speed to 0 and being directly above a solid sets gravity to 0 (which does not leave enough time to accelerate and collide with it normally). The easier way is with [Hands-free holding](#hands-free-holding), allowing you to dash whilst holding the throwable. It is also possible if a top corner is exposed, by grabbing the throwable off the edge, gaining some downwards speed then moving onto the block to collide with it. 
+Entering a dream block requires Madeline to be `DashAttacking`, which picking up a holdable does *not* disable. Dashing sets Madeline's `dashAttackTimer` to 18f and the pickup animation is 13f long. The earliest Madeline can pick up the holdable while having speed from the dash is two frames after pressing dash, leaving at most three frames during which Madeline can be moving and carrying a holdable while `DashAttacking` (and so can enter a dream block while carrying a holdable). Doing this is typically referred to as "dream smuggling" even when it's part of a map's intended route.
+
+Smuggling holdables downwards is much harder, because grabbing a throwable resets downwards speed to 0 and being directly above a solid sets gravity to 0 (which does not leave enough time to accelerate and collide with it normally). The easier way is to already be [hands-free holding](#hands-free-holding), allowing you to dash whilst holding the throwable. It is also possible if a top corner is exposed, by grabbing the throwable off the edge, gaining some downwards speed then moving onto the block to collide with it. 
 
 ### Holdable Dream Hyper
 When smuggling a Holdable through a dreamblock, you can dreamgrab while carrying a holdable and dash and demohyper while not letting go of Theo or any other holdable.  
 
+<details>
+<summary>Example Video</summary>
+
 https://github.com/user-attachments/assets/b0143569-8f18-4a03-a22d-c0b5837d94a7
+</details>
