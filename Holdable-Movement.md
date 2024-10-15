@@ -227,7 +227,7 @@ https://github.com/user-attachments/assets/a868a9b8-ff88-467a-95a5-0ec6d05d1539
 
 <a name="jump-timer-abuse"></a>
 ### Double Jumps
-With the exception of [0f bunnyhops](0-frame-hyper-landing), many methods of getting coyote time then moving upwards from the ground Madeline jumped from are known as "double jumps".
+With the exception of [0f bunnyhops](#0-frame-hyper-landing), many methods of getting coyote time then moving upwards from the ground Madeline jumped from are known as "double jumps".
 
 The example below uses jump timer abuse to get upwards speed without touching the ground. A standard jump from the higher position gained using jump timer abuse gains enough height for Madeline to down-diagonal dash and not land an ultra until the dash ends, allowing her to keep the speed.
 
