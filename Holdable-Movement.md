@@ -71,6 +71,7 @@ Wallbounce | -1 | -240
 Each of the above actions also sets `gliderBoostTimer` to 0.55 (33 frames), so if Madeline picks up a light holdable within 23 frames, a jelly bump will be triggered. However, `gliderBoostTimer` is reset to 0 by:
 - jumping, climbjumping, or walljumping
 - colliding with a solid
+- entering a dream block
 - using a red booster (`RedDashBegin` sets the timer to 0.55 but sets `DashDir` to 0, and `RedDashUpdate` sets the timer to 0.05 which is too low to trigger a jelly bump)
 - hitting a spring
 - `Player.Bounce` (bouncing on Oshiro, snowballs, seekers, iceballs, pufferfish, or deadly pits in assist mode)
