@@ -229,7 +229,7 @@ https://github.com/user-attachments/assets/a868a9b8-ff88-467a-95a5-0ec6d05d1539
 ### Double Jumps
 With the exception of [0f bunnyhops](#0-frame-hyper-landing), many methods of getting coyote time then moving upwards from the ground Madeline jumped from are known as "double jumps".
 
-The example below uses jump timer abuse to get upwards speed without touching the ground. A standard jump from the higher position gained using jump timer abuse gains enough height for Madeline to down-diagonal dash and not land an ultra until the dash ends, allowing her to keep the speed.
+The example below uses jump timer abuse to get upwards speed after touching the ground. A standard jump from the higher position reached using jump timer abuse gains enough height for Madeline to down-diagonal dash and not land an ultra until the dash ends, allowing her to keep the speed.
 
 <details>
 <summary>Example Video and Inputs</summary>
@@ -243,13 +243,13 @@ from [Strawberry Orchard TAS](https://github.com/VampireFlower/StrawberryJamTAS/
  1,R,J
  7,R
  1,R,J
-# quickly after the jump, downright dash
+# quickly after the jump, grounded ultra to touch the ground again and gain speed
  8,R,D,J,X
-# pick up Theo, and hold jump to use JTA for height rather than starting another jump
+# pick up Theo, and hold jump so that JTA will be used for height after the animation ends
 13,R,J,G
-# crouch to drop Theo before `minHoldTimer` expires
+# crouch to drop Theo before `minHoldTimer` expires, and keep holding jump to gain height using JTA
  4,R,D,J
-# after moving upwards, jump from coyote time -- this is the "double jump"
+# after moving upwards, start another jump from coyote time -- this is the "double jump"
 12,R,K
 # now she's high enough to downright and not collide with the ground until it ends
 15,R,D,X
