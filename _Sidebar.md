@@ -16,6 +16,7 @@
 
 ## Mechanics and Engine Functionality
 - [**Player States**](Player-States)
+- [**Timer Abuse**](Timer-Abuse)
 
 ## Entity Interactions
 - [**Binoculars**](Binoculars)
