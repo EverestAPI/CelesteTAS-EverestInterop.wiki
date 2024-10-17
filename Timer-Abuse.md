@@ -29,6 +29,7 @@ Jumps can be started by:
 -185 | 0.2 (12f) | ♾️ | upwards spring
 -100 | 0.2 (12f) | ♾️ | bird fling
 -100 or `Speed.Y` | 0.2 (12f) | ♾️ | StStarFly ending while input direction is not downwards
+-60 | 0.15 (9f) | ♾️ | hiccup
 
 ## Jump Timer Abuse
 The term *jump timer abuse*, often abbreviated as *JTA*, refers to starting a jump, temporarily altering Madeline's trajectory, then resuming the trajectory from the jump before `varJumpTimer` ends. It's often used to gain upwards speed in a situation where that wouldn't otherwise be possible or optimal.
@@ -38,11 +39,58 @@ Some JTA-related tech has specific terms applied to it, but many applications of
 ### Dashbounce
 Refers to wallbouncing, then dashing again soon enough that the jump timer from the wallbounce will outlast the StDash coroutine duration, resulting in Madeline's vertical speed being set to -160 again after the second dash. This is also sometimes referred to as "shaboingboing" in reference to someone's particularly popular reaction to themself accidentally performing it.
 
-### Double Jump
-Refers to using JTA to get upwards speed after touching ground, then using the resulting coyote time to jump again from a higher position.
-
 ### Medboost
 Refers to wallbouncing, then entering a Badeline orb soon enough that the jump timer from the wallbounce will outlast the duration over which the orb coroutine moves Madeline. To keep the jump timer active, jump must be held while in the orb since the coroutine puts Madeline in StDummy.
+
+# Coyote Time
+
+Ground jumps, supers, and hypers can only be started if Madeline is currently touching the ground or has recently touched the ground. Both of these possibilities are accounted for by Madeline's `jumpGraceTimer`, which is set to 0.1 seconds (effectively 5 frames) by:
+- touching the ground
+- exiting a dream block, unless `DashDir` is strictly vertical
+- being launched by a core block
+
+Additionally, "normal" hiccups check if `jumpGraceTimer` is positive and increase it to 0.6 seconds (35 frames) if so. Normal hiccups occur when Madeline's `hiccupTimer` reaches 0 while she has more than -60 vertical speed (slower upwards or any downwards) and is in StNormal, StDash, StSwim, StHitSquash, StPickup, StTempleFall, or StIntroMoonJump.
+
+`jumpGraceTimer` is set to 0 by:
+- ground jumping, climbjumping, and walljumping
+- hypers, supers, and wallbounces
+- entering StStarFly
+- `Player.Bounce` (bouncing on Oshiro, snowballs, seekers, iceballs, pufferfish, or deadly pits in assist mode)
+- screen transitions
+- hitting a spring
+- exiting a dream block when `DashDir` is strictly vertical
+
+In addition to having positive `jumpGraceTimer`, starting a super or hyper from StRedDash requires `DashDir` to be strictly horizontal, and from StDash requires `DashDir` to have a vertical magnitude of less than 0.1.
+
+## Coyote Tech
+
+### Bubble Hyper/Super
+Refers to using a booster while touching ground or in coyote time, so that a hyper or super can be performed from the booster.
+
+Getting into a booster while in coyote time is usually accomplished by leaving ground using a dash. Dashing in any direction does not remove coyote time, so dashes are a commonly available way to move upwards or downwards into a booster not quite at ground level. Dashes also have their usual benefits of preserving high speed or gaining speed from a standstill, at the cost of one frame at zero speed.
+
+Red boosters do not allow demodashing, so performing a hyper from a red booster requires Madeline to manually crouch and dash on the same frame. Crouching requires Madeline to be currently touching ground, not just in coyote time. Green boosters have no such limitation.
+
+### Core Hyper/Super
+Refers to getting coyote time from a core block launching Madeline, then dashing to perform a hyper or super using that coyote time. The dash must be started after coyote time is given, as starting it earlier would cause the core block to disintegrate early and not give coyote time for that launch.
+
+### Double Jump
+Refers to touching ground, then getting upwards speed in a way that does not remove coyote time, then using that coyote time to start a ground jump from above the ground.
+
+Below are some common ways to get upwards speed after touching ground:
+- performing a [holdable 0f bunnyhop](holdable-movement#0-frame-hyper-landing)
+- jumping, then performing a [grounded ultra](ultras#grounded-ultras), then picking up a holdable. This ends StDash early, resulting in [jump timer abuse](#jump-timer-abuse) which gives upwards speed
+- jumping, then colliding with a ceiling, then touching ground, then getting out from under the ceiling before the jump timer falls below 0.15
+
+### Dream Double Jump
+There are two separate mechanisms that allow Madeline to dream jump. Madeline can use both of them consecutively to dream jump twice after exiting a single dream block.
+1. When `DreamDashUpdate` detects that it has moved Madeline outside of the dream block, it also checks whether a jump button is pressed, and makes Madeline jump if so.
+2. `DreamDashUpdate` then sets Madeline's state to StNormal or StClimb. The state change causes `DreamDashEnd` to be called, and `DreamDashEnd` gives Madeline coyote time, allowing her to jump.
+
+Both mechanisms only allow Madeline to jump if her `DashDir` is not strictly vertical.
+
+### Dream Hyper/Super
+Refers to getting coyote time from exiting a dream block, then dashing and performing a hyper or super using that coyote time. Exiting a dream block only gives Madeline coyote time if her `DashDir` is not strictly vertical.
 
 # Dash Attack Timer
 
