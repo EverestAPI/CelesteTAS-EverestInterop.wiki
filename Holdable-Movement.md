@@ -115,6 +115,12 @@ https://github.com/user-attachments/assets/2d48bfc0-46fb-4130-9551-fd44450a4f39
 </details>
 
 ## Hands-free Holding
+>[!NOTE]
+>There are several other terms that refer to this interaction, including:
+> - "Extra Ball tech", after the room in [Strawberry Jam](https://gamebanana.com/mods/424541)'s Pinball Purgatory which popularized it
+> - "freeze frame ungrab", since many early uses of the interaction triggered it by using pufferfish or bumpers to enter StLaunch, which allow the interaction to be more easily triggered RTA by releasing the grab button during the freeze frames from those entities
+> - "grabless grab", following the silly naming convention started by dashless dashes
+
 [StNormal](Player-States#stnormal-0) is the only state that prevents Madeline from dashing, climbjumping, and grabbing a wall while carrying a holdable, even though those actions can be initiated from other states. StNormal is also the only state from which player inputs can directly cause Madeline to release a holdable. It seems the approach used in development to prevent holdables from being carried in other states was to find each section of code that puts Madeline in another state and add code to that section that first forces her to drop her holdable. However, only the following methods of reaching other states have that addition:
 - entering fling birds or Badeline orbs
 - entering a booster (custom maps may disable this, allowing Madeline to carry things while in boosters)
