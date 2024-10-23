@@ -44,6 +44,9 @@
 - Ctrl + Alt + R: Insert Simple Console Load Command
 - Ctrl + Space: Open Auto Complete menu...
 - Alt + Enter: Open Context Actions menu...
+- Enter: Insert new line below
+- Shift + Enter: Insert new line above
+- Ctrl + Enter: Split current line (regular text editor behaviour)
 - Ctrl + Down/Up: Go to Label / Breakpoint
 - Ctrl + Left Click on Read/Play Command: Open the read file / Go to the Play Line
 - Shift + Mouse Wheel: Tweak Frames Between Selected Input and Mouse Pointed Input
