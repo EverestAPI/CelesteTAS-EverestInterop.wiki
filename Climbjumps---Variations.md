@@ -16,7 +16,9 @@ To cover medium distances or conserve some stamina, the most effective way of cl
 1,J,G
 3,R,J
 # collide here -- the previous and next lines will often need frame counts adjusted
-5,J
+3,J
+1,R,J
+1,J
 1,R,J
 1,L,J
 1,R,J
