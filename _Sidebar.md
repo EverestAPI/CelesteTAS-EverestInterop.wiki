@@ -24,3 +24,4 @@
 - [**Moonboost**](Moonboost)
 
 # Community
+- [**Community Projects**](Community-Projects)
