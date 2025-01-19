@@ -22,7 +22,7 @@ With TASing being quite popular in the Celeste community, and with there being a
     <!--        Bot-->
     <!--      Notes-->
   <tr>
-    <!--    Project--> <td rowspan=7>Celeste (maingame)<br><sup>Last updated 2025-01-18</sup></td>
+    <!--    Project--> <td rowspan=7>Celeste (maingame)<br><sup>Info updated 2025-01-18</sup></td>
     <!--        Mod--> <td rowspan=7>-</td>
     <!-- Subproject--> <td>Any%</td>
     <!--      Video--> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
