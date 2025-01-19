@@ -4,86 +4,239 @@ With TASing being quite popular in the Celeste community, and with there being a
 <summary>WIP 2nd draft</summary>
 <table>
   <tr>
+    <th>Map Pack</th>
     <th>Project</th>
-    <th>Mod</th>
-    <th>Subproject</th>
+    <th>Category</th>
     <th>Video</th>
     <th>TAS Files</th>
-    <th>Discord</th>
+    <th>Community</th>
     <th>Bot</th>
     <th>Notes</th>
   </tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject-->
-    <!--      Video-->
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes-->
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category -->
+    <!--     Video -->
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes -->
   <tr>
-    <!--    Project--> <td rowspan=7>Celeste (maingame)<br><sup>Info updated 2025-01-18</sup></td>
-    <!--        Mod--> <td rowspan=7>-</td>
-    <!-- Subproject--> <td>Any%</td>
-    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
-    <!--  TAS Files--> <td rowspan=6><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a>
-    <!--    Discord--> <td rowspan=7><a href="https://discord.gg/celeste">Discord</a><br>#tas-general</td>
-    <!--        Bot--> <td rowspan=7>✅</td>
-    <!--      Notes--> <td></td>
+    <!--  Map Pack --> <td rowspan=12><a href="https://www.celestegame.com/">Celeste</a></td>
+    <!--   Project --> <td rowspan=7>Standard (maingame)<br><sup>Info updated 2025-01-18</sup></td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
+    <!-- TAS Files --> <td rowspan=7><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a>
+    <!-- Community --> <td rowspan=7><a href="https://discord.gg/celeste">Discord</a><br>#tas-general</td>
+    <!--       Bot --> <td rowspan=7>✅</td>
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>100%</td>
-    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug">▶ Recording</a>: 2022-08-10</td>
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug">▶ Recording</a>: 2022-08-10</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>All Red Berries</td>
-    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I">▶ Recording</a>: 2024-12-26</td>
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Red Berries</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I">▶ Recording</a>: 2024-12-26</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>True Ending</td>
-    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>True Ending</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>All Chapters</td>
-    <!--      Video--> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>Bny%</td>
-    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=PF55zM054Tg">▶ Recording</a>: 2024-12-15</td>
-    <!--  TAS Files-->
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>Bny%</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=PF55zM054Tg">▶ Recording</a>: 2024-12-15</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--    Project-->
-    <!--        Mod-->
-    <!-- Subproject--> <td>202 Berries</td>
-    <!--      Video--> <td>❌</td>
-    <!--  TAS Files--> <td><a href="https://github.com/VampireFlower/CelesteTAS/tree/master/202">GitHub</a></td>
-    <!--    Discord-->
-    <!--        Bot-->
-    <!--      Notes--> <td></td>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>202 Berries</td>
+    <!--     Video --> <td>❌</td>
+    <!-- TAS Files --> 
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td rowspan=4>Superdash<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/iamstupid/Celeste-Superdash-Maingame-TASes">GitHub</a></td>
+    <!-- Community --> <td rowspan=4><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
+    <!--       Bot --> <td rowspan=4>❌</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Red Berries</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td>Ultra Jump<br>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td></td>
+    <!--     Video --> <td>❌</td>
+    <!-- TAS Files --> <td></td>
+    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#mindash-general</td>
+    <!--       Bot --> <td>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
+    <!--   Project --> <td rowspan=2>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td colspan=2>Unorganized</td>
+    <!-- Community -->
+    <!--       Bot --> <td>❌</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/wpxtmvpsxm/tas">GitHub</a></td>
+    <!-- Community --> <td>Unorganized</td>
+    <!--       Bot --> <td>❌</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> <td rowspan=8><a href="https://gamebanana.com/mods/150759">Monika's D-Sides</a></td>
+    <!--   Project --> <td rowspan=6>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Drue Ending</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=6><a href="https://github.com/fishmcmuffins/D-Sides-TAS">GitHub</a></td>
+    <!-- Community --> <td rowspan=6><a href="https://discord.gg/9Bqjydq22Z">Discord</a><br>#general</td>
+    <!--       Bot --> <td rowspan=6>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project -->
+    <!--  Category --> <td>Max%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project -->
+    <!--  Category --> <td>Museum All Levels</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project -->
+    <!--  Category --> <td>Museum 100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project -->
+    <!--  Category --> <td>Museum Max%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> <td>Superdash<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td></td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td></td>
+    <!-- Community --> <td><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
+    <!--       Bot --> <td></td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> <td>Ultra Jump<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Drue Ending</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td></td>
+    <!-- Community --> <td></td>
+    <!--       Bot --> <td>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> <td>Spring Collab</td>
+    <!--   Project -->
+    <!--  Category -->
+    <!--     Video -->
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes -->
+  </tr><tr>
+    <!--  Map Pack --> <td>Strawberry Jam</td>
+    <!--   Project -->
+    <!--  Category -->
+    <!--     Video -->
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes -->
   </tr>
 </table>
 </details>
