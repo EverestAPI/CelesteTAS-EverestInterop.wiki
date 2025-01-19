@@ -1,5 +1,93 @@
 With TASing being quite popular in the Celeste community, and with there being a lot of mods and ways to TAS the game, there is a large amount of TAS projects that people work on, ranging from modded packs, to playing the vanilla game with a mod that makes every jump an ultra. This is a list that tries to give information and notes on the more well known projects and where to find them. This will be continuously updated to include new projects and updated information when necessary.
 
+<details>
+<summary>WIP 2nd draft</summary>
+<table>
+  <tr>
+    <th>Project</th>
+    <th>Mod</th>
+    <th>Subproject</th>
+    <th>Video</th>
+    <th>TAS Files</th>
+    <th>Discord</th>
+    <th>Bot</th>
+    <th>Notes</th>
+  </tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject-->
+    <!--      Video-->
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes-->
+  <tr>
+    <!--    Project--> <td rowspan=7>Celeste (maingame)<br><sup>Last updated 2025-01-18</sup></td>
+    <!--        Mod--> <td rowspan=7>-</td>
+    <!-- Subproject--> <td>Any%</td>
+    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
+    <!--  TAS Files--> <td rowspan=6><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a>
+    <!--    Discord--> <td rowspan=7><a href="https://discord.gg/celeste">Discord</a><br>#tas-general</td>
+    <!--        Bot--> <td rowspan=7>✅</td>
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>100%</td>
+    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug">▶ Recording</a>: 2022-08-10</td>
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>All Red Berries</td>
+    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I">▶ Recording</a>: 2024-12-26</td>
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>True Ending</td>
+    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>All Chapters</td>
+    <!--      Video--> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>Bny%</td>
+    <!--      Video--> <td><a href="https://www.youtube.com/watch?v=PF55zM054Tg">▶ Recording</a>: 2024-12-15</td>
+    <!--  TAS Files-->
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr><tr>
+    <!--    Project-->
+    <!--        Mod-->
+    <!-- Subproject--> <td>202 Berries</td>
+    <!--      Video--> <td>❌</td>
+    <!--  TAS Files--> <td><a href="https://github.com/VampireFlower/CelesteTAS/tree/master/202">GitHub</a></td>
+    <!--    Discord-->
+    <!--        Bot-->
+    <!--      Notes--> <td></td>
+  </tr>
+</table>
+</details>
+
 | Project Name | Mod Name | Subprojects | Github Link | Discord Server | Description/Notes |
 | --- | --- | --- | --- | --- | --- |
 | Maingame TASing | N/A | N/A | [CelesteTAS](https://github.com/VampireFlower/CelesteTAS) | [Main Celeste Discord](https://discord.gg/UBaN6cX43N) | This is the TAS Project for the vanilla game, and is usually a good start for someone learning how to TAS. All of the full categories are the same as the speedrunning categories, so full information on those can be found on [Celeste's speedrun.com page](https://www.speedrun.com/celeste). |
