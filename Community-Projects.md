@@ -11,8 +11,6 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <th>Video</th>
     <th>TAS Files</th>
     <th>Community</th>
-    <th>Bot</th>
-    <th>Notes</th>
   </tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -20,80 +18,62 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video -->
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes -->
   <tr>
     <!--  Map Pack --> <td rowspan=15><a href="https://www.celestegame.com/">Celeste</a></td>
-    <!--   Project --> <td rowspan=7>Standard (maingame)<br><sup>Info updated 2025-01-18</sup></td>
+    <!--   Project --> <td rowspan=7 title="Info updated 2025-01-18">Standard<br>(maingame)</td>
     <!--  Category --> <td>Any%</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
-    <!-- TAS Files --> <td rowspan=7><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a>
-    <!-- Community --> <td rowspan=7><a href="https://discord.gg/celeste">Discord</a><br>#tas-general</td>
-    <!--       Bot --> <td rowspan=7>✅</td>
-    <!--     Notes --> <td></td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk" title="Uploaded 2024-12-14">▶ Recording</a></td>
+    <!-- TAS Files --> <td rowspan=7><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a><span title="Managed by improvement bot">🤖</span>
+    <!-- Community --> <td rowspan=7><a href="https://discord.gg/celeste" title="Mt. Celeste Climbing Association">Discord</a><br>#tas-general</td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>All Chapters</td>
-    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
+    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572" title="Streamed 2024-11-09">🌟 Showcase</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>100%</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug">▶ Recording</a>: 2022-08-10</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug" title="Uploaded 2022-08-10">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>202 Berries</td>
-    <!--     Video --> <td>💬 No Recording</td>
+    <!--     Video --> <td>💬 None</td>
     <!-- TAS Files --> 
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>All Red Berries</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I">▶ Recording</a>: 2024-12-26</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I" title="Uploaded 2024-12-26">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>Bny%</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=PF55zM054Tg">▶ Recording</a>: 2024-12-15</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=PF55zM054Tg" title="Uploaded 2024-12-15">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>True Ending</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA" title="Streamed 2023-06-01">🌟 Showcase</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
-    <!--   Project --> <td rowspan=4>Superdash<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=4 title="Info updated 2025-01-19">Superdash</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/iamstupid/Celeste-Superdash-Maingame-TASes">GitHub</a></td>
+    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/iamstupid/Celeste-Superdash-Maingame-TASes" title="Celeste Superdash TAS">GitHub</a></td>
     <!-- Community --> <td rowspan=4><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
-    <!--       Bot --> <td rowspan=4>❌</td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -101,17 +81,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>100%</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=q3cno2wMiks">▶ Recording</a>: 2022-02-01</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=q3cno2wMiks" title="Uploaded 2022-02-01">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -119,17 +95,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
-    <!--   Project --> <td rowspan=3>Ultra Jump<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-19">Ultra Jump</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/laurenzhuettemann/UltraJumpTas">GitHub</a></td>
-    <!-- Community --> <td rowspan=3><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#general</td>
-    <!--       Bot --> <td rowspan=3>✅</td>
-    <!--     Notes --> <td></td>
+    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/laurenzhuettemann/UltraJumpTas">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=3><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#general</td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project --> 
@@ -137,8 +109,6 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files --> 
     <!-- Community --> 
-    <!--       Bot --> 
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project --> 
@@ -146,26 +116,20 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td>🚧 Unfinished</td>
     <!-- TAS Files --> 
     <!-- Community --> 
-    <!--       Bot --> 
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
-    <!--   Project --> <td>Ultra Jump<br>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Ultra Jump<br>Mindash</td>
     <!--  Category --> <td></td>
     <!--     Video --> <td>🚧 Unfinished</td>
-    <!-- TAS Files --> <td><a href="https://github.com/CelerityTAS/UltraJumpMindashTAS">GitHub</a></td>
-    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#mindash-general</td>
-    <!--       Bot --> <td>✅</td>
-    <!--     Notes --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/CelerityTAS/UltraJumpMindashTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#mindash-general</td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
-    <!--   Project --> <td rowspan=2>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td colspan=2>Unorganized</td>
     <!-- Community -->
-    <!--       Bot --> <td>❌</td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -173,17 +137,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td><a href="https://github.com/wpxtmvpsxm/tas">GitHub</a></td>
     <!-- Community --> <td>Unorganized</td>
-    <!--       Bot --> <td>❌</td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=9><a href="https://gamebanana.com/mods/150759">Monika's D-Sides</a></td>
-    <!--   Project --> <td rowspan=6>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=6 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>Drue Ending</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=6><a href="https://github.com/fishmcmuffins/D-Sides-TAS">GitHub</a></td>
-    <!-- Community --> <td rowspan=6><a href="https://discord.gg/9Bqjydq22Z">Discord</a><br>#general</td>
-    <!--       Bot --> <td rowspan=6>✅</td>
-    <!--     Notes --> <td></td>
+    <!-- TAS Files --> <td rowspan=6><a href="https://github.com/fishmcmuffins/D-Sides-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=6><a href="https://discord.gg/9Bqjydq22Z" title="D-Side Tasing">Discord</a><br>#general</td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project -->
@@ -191,8 +151,6 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project -->
@@ -200,17 +158,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project -->
-    <!--  Category --> <td>Museum All Levels</td>
+    <!--  Category --> <td>Museum<br>All Levels</td>
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project -->
@@ -218,8 +172,6 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project -->
@@ -227,44 +179,34 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
-    <!--   Project --> <td>Superdash<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Superdash</td>
     <!--  Category --> <td></td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td></td>
     <!-- Community --> <td><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
-    <!--       Bot --> <td></td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
-    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Mindash</td>
     <!--  Category --> <td>Drue Ending</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td><a href="https://github.com/SomeoneSom/9DExtraSufferingEdition">GitHub</a></td>
-    <!-- Community --> <td><a href="https://discord.gg/RBqU38Ev2E">Discord</a><br>#tas-discussion</td>
-    <!--       Bot --> <td>❌</td>
-    <!--     Notes --> <td></td>
+    <!-- Community --> <td><a href="https://discord.gg/RBqU38Ev2E" title="d-sides mindash thing">Discord</a><br>#tas-discussion</td>
   </tr><tr>
     <!--  Map Pack --> 
-    <!--   Project --> <td>Ultra Jump<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Ultra Jump</td>
     <!--  Category --> <td>Drue Ending</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td><a href="https://github.com/laurenzhuettemann/UltraJumpTas-DSides">GitHub</a></td>
-    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#d-sides-general</td>
-    <!--       Bot --> <td>✅</td>
-    <!--     Notes --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/laurenzhuettemann/UltraJumpTas-DSides">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#d-sides-general</td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=3><a href="https://gamebanana.com/mods/150813">Spring Collab</a></td>
-    <!--   Project --> <td rowspan=2>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>All Levels</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td rowspan=2><a href="https://github.com/fishmcmuffins/sc2020">GitHub</a></td>
     <!-- Community --> <td rowspan=2>Unorganized</td>
-    <!--       Bot --> <td rowspan=2>❌</td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -272,35 +214,27 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
-    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Mindash</td>
     <!--  Category --> <td>All Levels</td>
     <!--     Video --> <td>🚧 Unfinished</td>
     <!-- TAS Files --> <td><a href="https://github.com/RichConnerGMN/sc2020dashless">GitHub</a></td>
     <!-- Community --> <td><a href="https://discord.gg/ZS3Vs5xR">Discord</a></td>
-    <!--       Bot --> <td>❌</td>
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=6><a href="https://gamebanana.com/mods/424541">Strawberry Jam</a></td>
-    <!--   Project --> <td rowspan=5>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td rowspan=5 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>All Levels</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=cF4XfB7vwM0">🌟 Showcase</a>: 2024-02-20</td>
-    <!-- TAS Files --> <td><a href="https://github.com/VampireFlower/StrawberryJamTAS">GitHub</a></td>
-    <!-- Community --> <td><a href="https://discord.gg/celeste">Discord</a><br>#sj-tas-discussion</td>
-    <!--       Bot --> <td>✅</td>
-    <!--     Notes --> <td></td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=cF4XfB7vwM0" title="Streamed 2024-02-20">🌟 Showcase</a></td>
+    <!-- TAS Files --> <td><a href="https://github.com/VampireFlower/StrawberryJamTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/celeste" title="Mt. Celeste Climbing Association">Discord</a><br>#sj-tas-discussion</td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project --> 
     <!--  Category --> <td>All Gyms</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/psyGamer/StrawberryJamARB-TAS">GitHub</a></td>
-    <!-- Community --> <td rowspan=4><a href="https://discord.gg/yj5n2tPF6n">Discord</a></td>
-    <!--       Bot --> <td rowspan=4>✅</td>
-    <!--     Notes --> <td></td>
+    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/psyGamer/StrawberryJamARB-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=4><a href="https://discord.gg/yj5n2tPF6n" title="Strawberry Jam ARB + Max% TAS">Discord</a></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project --> 
@@ -308,8 +242,6 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files --> 
     <!-- Community --> 
-    <!--       Bot --> 
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project --> 
@@ -317,26 +249,20 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files --> 
     <!-- Community --> 
-    <!--       Bot --> 
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
     <!--   Project --> 
-    <!--  Category --> <td>All Cats All Challenges</td>
+    <!--  Category --> <td>All Cats<br>All Challenges</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> 
     <!-- Community --> 
-    <!--       Bot --> 
-    <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
-    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--   Project --> <td title="Info updated 2025-01-19">Mindash</td>
     <!--  Category --> <td>All Levels</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td><a href="https://github.com/ratatouy/SJ-mindash-TAS">GitHub</a></td>
+    <!-- TAS Files --> <td><a href="https://github.com/ratatouy/SJ-mindash-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/cCWySmF6Bx">Discord</a></td>
-    <!--       Bot --> <td>✅</td>
-    <!--     Notes --> <td></td>
   </tr>
 </table>
 
