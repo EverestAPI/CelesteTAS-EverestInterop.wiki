@@ -71,14 +71,14 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack -->
     <!--   Project --> <td rowspan=4 title="Info updated 2025-01-19">Superdash</td>
     <!--  Category --> <td>Any%</td>
-    <!--     Video --> <td></td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=cOn7xItW_-k" title="Uploaded 2022-09-19">▶ Recording</a></td>
     <!-- TAS Files --> <td rowspan=4><a href="https://github.com/iamstupid/Celeste-Superdash-Maingame-TASes" title="Celeste Superdash TAS">GitHub</a></td>
     <!-- Community --> <td rowspan=4><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>All Chapters</td>
-    <!--     Video --> <td></td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=agzlrM2K7G4" title="Uploaded 2021-11-27">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
@@ -92,7 +92,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>All Red Berries</td>
-    <!--     Video --> <td></td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=3aIMDZtfT0A" title="Uploaded 2022-01-31">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
