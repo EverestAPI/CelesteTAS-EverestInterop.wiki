@@ -1,7 +1,8 @@
 With TASing being quite popular in the Celeste community, and with there being a lot of mods and ways to TAS the game, there is a large amount of TAS projects that people work on, ranging from modded packs, to playing the vanilla game with a mod that makes every jump an ultra. This is a list that tries to give information and notes on the more well known projects and where to find them. This will be continuously updated to include new projects and updated information when necessary.
 
-<details>
-<summary>WIP 2nd draft</summary>
+# Current Draft
+Note: where TAS Files or Community is marked "Unorganized", many TASes from the Western community can be found in the [official Celeste Discord](https://discord.gg/celeste). Files should be located in #tas-sharing or #tas-project-files, and people can discuss those projects in #tas-project-discussion.
+
 <table>
   <tr>
     <th>Map Pack</th>
@@ -22,13 +23,22 @@ With TASing being quite popular in the Celeste community, and with there being a
     <!--       Bot -->
     <!--     Notes -->
   <tr>
-    <!--  Map Pack --> <td rowspan=12><a href="https://www.celestegame.com/">Celeste</a></td>
+    <!--  Map Pack --> <td rowspan=15><a href="https://www.celestegame.com/">Celeste</a></td>
     <!--   Project --> <td rowspan=7>Standard (maingame)<br><sup>Info updated 2025-01-18</sup></td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk">▶ Recording</a>: 2024-12-14</td>
     <!-- TAS Files --> <td rowspan=7><a href="https://github.com/VampireFlower/CelesteTAS">GitHub</a>
     <!-- Community --> <td rowspan=7><a href="https://discord.gg/celeste">Discord</a><br>#tas-general</td>
     <!--       Bot --> <td rowspan=7>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+    <!--       Bot -->
     <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
@@ -42,26 +52,17 @@ With TASing being quite popular in the Celeste community, and with there being a
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
+    <!--  Category --> <td>202 Berries</td>
+    <!--     Video --> <td>💬 No Recording</td>
+    <!-- TAS Files --> 
+    <!-- Community -->
+    <!--       Bot -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
     <!--  Category --> <td>All Red Berries</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=2dgHQaMIx1I">▶ Recording</a>: 2024-12-26</td>
-    <!-- TAS Files -->
-    <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
-  </tr><tr>
-    <!--  Map Pack -->
-    <!--   Project -->
-    <!--  Category --> <td>True Ending</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
-    <!-- TAS Files -->
-    <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes --> <td></td>
-  </tr><tr>
-    <!--  Map Pack -->
-    <!--   Project -->
-    <!--  Category --> <td>All Chapters</td>
-    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572">🌟 Showcase</a>: 2024-11-09</td>
     <!-- TAS Files -->
     <!-- Community -->
     <!--       Bot -->
@@ -78,9 +79,9 @@ With TASing being quite popular in the Celeste community, and with there being a
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
-    <!--  Category --> <td>202 Berries</td>
-    <!--     Video --> <td>❌</td>
-    <!-- TAS Files --> 
+    <!--  Category --> <td>True Ending</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA">🌟 Showcase</a>: 2023-06-01</td>
+    <!-- TAS Files -->
     <!-- Community -->
     <!--       Bot -->
     <!--     Notes --> <td></td>
@@ -96,7 +97,7 @@ With TASing being quite popular in the Celeste community, and with there being a
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
-    <!--  Category --> <td>100%</td>
+    <!--  Category --> <td>All Chapters</td>
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
@@ -105,8 +106,8 @@ With TASing being quite popular in the Celeste community, and with there being a
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
-    <!--  Category --> <td>All Chapters</td>
-    <!--     Video --> <td></td>
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=q3cno2wMiks">▶ Recording</a>: 2022-02-01</td>
     <!-- TAS Files -->
     <!-- Community -->
     <!--       Bot -->
@@ -122,10 +123,37 @@ With TASing being quite popular in the Celeste community, and with there being a
     <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack -->
+    <!--   Project --> <td rowspan=3>Ultra Jump<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/laurenzhuettemann/UltraJumpTas">GitHub</a></td>
+    <!-- Community --> <td rowspan=3><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#general</td>
+    <!--       Bot --> <td rowspan=3>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> 
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> 
+    <!-- Community --> 
+    <!--       Bot --> 
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> 
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files --> 
+    <!-- Community --> 
+    <!--       Bot --> 
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
     <!--   Project --> <td>Ultra Jump<br>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
     <!--  Category --> <td></td>
-    <!--     Video --> <td>❌</td>
-    <!-- TAS Files --> <td></td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files --> <td><a href="https://github.com/CelerityTAS/UltraJumpMindashTAS">GitHub</a></td>
     <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#mindash-general</td>
     <!--       Bot --> <td>✅</td>
     <!--     Notes --> <td></td>
@@ -148,7 +176,7 @@ With TASing being quite popular in the Celeste community, and with there being a
     <!--       Bot --> <td>❌</td>
     <!--     Notes --> <td></td>
   </tr><tr>
-    <!--  Map Pack --> <td rowspan=8><a href="https://gamebanana.com/mods/150759">Monika's D-Sides</a></td>
+    <!--  Map Pack --> <td rowspan=9><a href="https://gamebanana.com/mods/150759">Monika's D-Sides</a></td>
     <!--   Project --> <td rowspan=6>Standard<br><sup>Info updated 2025-01-19</sup></td>
     <!--  Category --> <td>Drue Ending</td>
     <!--     Video --> <td></td>
@@ -212,34 +240,108 @@ With TASing being quite popular in the Celeste community, and with there being a
     <!--     Notes --> <td></td>
   </tr><tr>
     <!--  Map Pack --> 
+    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>Drue Ending</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/SomeoneSom/9DExtraSufferingEdition">GitHub</a></td>
+    <!-- Community --> <td><a href="https://discord.gg/RBqU38Ev2E">Discord</a><br>#tas-discussion</td>
+    <!--       Bot --> <td>❌</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
     <!--   Project --> <td>Ultra Jump<br><sup>Info updated 2025-01-19</sup></td>
     <!--  Category --> <td>Drue Ending</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td></td>
-    <!-- Community --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/laurenzhuettemann/UltraJumpTas-DSides">GitHub</a></td>
+    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB">Discord</a><br>#d-sides-general</td>
     <!--       Bot --> <td>✅</td>
     <!--     Notes --> <td></td>
   </tr><tr>
-    <!--  Map Pack --> <td>Spring Collab</td>
-    <!--   Project -->
-    <!--  Category -->
-    <!--     Video -->
-    <!-- TAS Files -->
-    <!-- Community -->
-    <!--       Bot -->
-    <!--     Notes -->
+    <!--  Map Pack --> <td rowspan=3><a href="https://gamebanana.com/mods/150813">Spring Collab</a></td>
+    <!--   Project --> <td rowspan=2>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=2><a href="https://github.com/fishmcmuffins/sc2020">GitHub</a></td>
+    <!-- Community --> <td rowspan=2>Unorganized</td>
+    <!--       Bot --> <td rowspan=2>❌</td>
+    <!--     Notes --> <td></td>
   </tr><tr>
-    <!--  Map Pack --> <td>Strawberry Jam</td>
+    <!--  Map Pack -->
     <!--   Project -->
-    <!--  Category -->
-    <!--     Video -->
+    <!--  Category --> <td>All Red Berries</td>
+    <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
     <!--       Bot -->
-    <!--     Notes -->
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files --> <td><a href="https://github.com/RichConnerGMN/sc2020dashless">GitHub</a></td>
+    <!-- Community --> <td><a href="https://discord.gg/ZS3Vs5xR">Discord</a></td>
+    <!--       Bot --> <td>❌</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> <td rowspan=6><a href="https://gamebanana.com/mods/424541">Strawberry Jam</a></td>
+    <!--   Project --> <td rowspan=5>Standard<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=cF4XfB7vwM0">🌟 Showcase</a>: 2024-02-20</td>
+    <!-- TAS Files --> <td><a href="https://github.com/VampireFlower/StrawberryJamTAS">GitHub</a></td>
+    <!-- Community --> <td><a href="https://discord.gg/celeste">Discord</a><br>#sj-tas-discussion</td>
+    <!--       Bot --> <td>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> 
+    <!--  Category --> <td>All Gyms</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/psyGamer/StrawberryJamARB-TAS">GitHub</a></td>
+    <!-- Community --> <td rowspan=4><a href="https://discord.gg/yj5n2tPF6n">Discord</a></td>
+    <!--       Bot --> <td rowspan=4>✅</td>
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> 
+    <!--  Category --> <td>All Red Berries</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> 
+    <!-- Community --> 
+    <!--       Bot --> 
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> 
+    <!--  Category --> <td>Max%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> 
+    <!-- Community --> 
+    <!--       Bot --> 
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> 
+    <!--  Category --> <td>All Cats All Challenges</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> 
+    <!-- Community --> 
+    <!--       Bot --> 
+    <!--     Notes --> <td></td>
+  </tr><tr>
+    <!--  Map Pack --> 
+    <!--   Project --> <td>Minimum Dashes<br><sup>Info updated 2025-01-19</sup></td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/ratatouy/SJ-mindash-TAS">GitHub</a></td>
+    <!-- Community --> <td><a href="https://discord.gg/cCWySmF6Bx">Discord</a></td>
+    <!--       Bot --> <td>✅</td>
+    <!--     Notes --> <td></td>
   </tr>
 </table>
-</details>
+
+# First Draft
+Seems like people prefer the format of the [current draft](#current-draft). This draft of the list will remain for now to preserve the descriptions, in case anyone finds them useful.
 
 | Project Name | Mod Name | Subprojects | Github Link | Discord Server | Description/Notes |
 | --- | --- | --- | --- | --- | --- |
