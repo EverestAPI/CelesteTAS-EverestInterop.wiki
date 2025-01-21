@@ -201,6 +201,20 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files --> <td><a href="https://github.com/laurenzhuettemann/UltraJumpTas-DSides">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#d-sides-general</td>
   </tr><tr>
+    <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/532531">Secret Santa Collab 2024</a></td>
+    <!--   Project --> <td rowspan=2 title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files --> <td rowspan=2><a href="https://github.com/pansear5/SSC3-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=2><a href="https://discord.gg/gStbcQmdG2" title="Secret Santa 3 TAS">Discord</a><br>#general</td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files -->
+    <!-- Community -->
+  </tr><tr>
     <!--  Map Pack --> <td rowspan=3><a href="https://gamebanana.com/mods/150813">Spring Collab</a></td>
     <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>All Levels</td>
