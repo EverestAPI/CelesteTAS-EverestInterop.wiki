@@ -19,7 +19,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files -->
     <!-- Community -->
   <tr>
-    <!--  Map Pack --> <td rowspan=15><a href="https://www.celestegame.com/">Celeste</a></td>
+    <!--  Map Pack --> <td rowspan=15><a href="https://www.celestegame.com/">Celeste</a><br>(vanilla)</td>
     <!--   Project --> <td rowspan=7 title="Info updated 2025-01-18">Standard<br>(maingame)</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk" title="Uploaded 2024-12-14">▶ Recording</a></td>
@@ -123,6 +123,20 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td>🚧 Unfinished</td>
     <!-- TAS Files --> <td><a href="https://github.com/CelerityTAS/UltraJumpMindashTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#mindash-general</td>
+  </tr><tr>
+    <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/481836">Archie Collab</td>
+    <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=Vr_3Yv1uDjU" title="Streamed 2024-05-10">🌟 Showcase</a></td>
+    <!-- TAS Files --> <td><a href="https://github.com/skunaed/ArchieCollabTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/nKTEkFbcec" title="Archie Collab TAS">Discord</a><br>#general</td>
+  </tr><tr>
+    <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/512920">Cdog's Extended C-Sides</a></td>
+    <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=jTc2_xbYZZE" title="Uploaded 2024-08-03">▶ Recording</a></td>
+    <!-- TAS Files --> <td><a href="https://github.com/Kataiser/Extended-C-Sides-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/a3EYRHRWaw" title="Extended C-Sides TAS">Discord</a><br>#general</td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
     <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
