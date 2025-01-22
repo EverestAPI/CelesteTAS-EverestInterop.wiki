@@ -155,14 +155,14 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td>Unorganized</td>
+    <!-- TAS Files --> <td rowspan=2><a href="https://github.com/Bain8renn/Glyph-TAS">GitHub</a></td>
     <!-- Community --> <td rowspan=2><a href="https://discord.gg/E87T6jhYZ6" title="Glyph gang">Discord</a></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>100%</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td><a href="https://github.com/wpxtmvpsxm/tas">GitHub</a></td>
+    <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
     <!--  Map Pack --> <td rowspan=7><a href="https://gamebanana.com/mods/292719">Into the Jungle</a></td>
