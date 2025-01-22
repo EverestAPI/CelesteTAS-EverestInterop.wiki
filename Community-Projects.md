@@ -131,12 +131,26 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files --> <td><a href="https://github.com/skunaed/ArchieCollabTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/nKTEkFbcec" title="Archie Collab TAS">Discord</a><br>#general</td>
   </tr><tr>
+    <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/554453">Breeze Contest</a></td>
+    <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>All Levels</td>
+    <!--     Video --> <td>🚧 Unfinished</td>
+    <!-- TAS Files --> <td><a href="https://github.com/toster-3/Breeze-Contest-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/XSFMNcuKcA" title="Breeze Contest TAS">Discord</a></td>
+  </tr><tr>
     <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/512920">Cdog's Extended C-Sides</a></td>
     <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
     <!--  Category --> <td>All Levels</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=jTc2_xbYZZE" title="Uploaded 2024-08-03">▶ Recording</a></td>
     <!-- TAS Files --> <td><a href="https://github.com/Kataiser/Extended-C-Sides-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/a3EYRHRWaw" title="Extended C-Sides TAS">Discord</a><br>#general</td>
+  </tr><tr>
+    <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/405157">Everlasting Farewell</a></td>
+    <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/Unnamed-Player1/Everlasting-Farewell-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/GYaUxHtqgv" title="Everlasting Farewell TAS">Discord</a></td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
     <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
@@ -151,6 +165,55 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td><a href="https://github.com/wpxtmvpsxm/tas">GitHub</a></td>
     <!-- Community --> <td>Unorganized</td>
+  </tr><tr>
+    <!--  Map Pack --> <td rowspan=7><a href="https://gamebanana.com/mods/292719">Into the Jungle</a></td>
+    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-21">Standard</td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/ella-TAS/Into-the-Jungle-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=3><a href="https://discord.gg/Ddc6uZBw88" title="Into the Jungle TAS">Discord</a></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td title="Info updated 2025-01-21">Superdash</td>
+    <!--  Category --> <td></td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td></td>
+    <!-- Community --> <td><a href="https://discord.gg/TJUyWTap7m">Discord</a></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-21">Mindash</td>
+    <!--  Category --> <td>Any%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/ella-TAS/Into-the-Jungle-TAS/tree/master/dashless">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=3></td>
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>All Chapters</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
   </tr><tr>
     <!--  Map Pack --> <td rowspan=9><a href="https://gamebanana.com/mods/150759">Monika's D-Sides</a></td>
     <!--   Project --> <td rowspan=6 title="Info updated 2025-01-19">Standard</td>
