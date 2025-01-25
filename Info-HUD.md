@@ -46,6 +46,9 @@ assembly name. Useful to specify the helper. e.g. `{CustomSpinner@FrostTempleHel
 - `{Player.Speed.toPixelPerFrame()}`: add `toPixelPerFrame()` to the end can change the `float` / `Vector2` speed unit to pixel/frame.
 - `{Player.Position:}` add `:` or `=` to the end will add label before the value. e.g. `{Player.Position:}` is the same as `Player.Position: {Player.Position}`.
 
+> [!TIP]
+> Target queries can also be used with the `get` console command, or as values for the `Set`/`Invoke` commands.
+
 ### Query Tables
 
 Surrounding a certain part of the line with double-bars (`|| ||`) causes (Target Queries)[#target-queries] inside to be formatted as a table, organising values by entity.
