@@ -2,9 +2,12 @@
 
 ## ![](assets/celestetas_icon.png) Celeste TAS
 
+- [**Info HUD**](Info-HUD)
+
 ## ![](assets/studio_icon.png) [Celeste Studio](Celeste-Studio)
 - [**Key Bindings**](Key-Bindings)
 - [**Snippets**](Snippets)
+- [**`.studioconfig.toml`**](Studio-Config)
 
 # TASing Reference
 
