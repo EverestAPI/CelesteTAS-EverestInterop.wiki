@@ -151,16 +151,23 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files --> <td><a href="https://github.com/Unnamed-Player1/Everlasting-Farewell-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/GYaUxHtqgv" title="Everlasting Farewell TAS">Discord</a></td>
   </tr><tr>
-    <!--  Map Pack --> <td rowspan=2><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
-    <!--   Project --> <td rowspan=2 title="Info updated 2025-01-19">Standard</td>
+    <!--  Map Pack --> <td rowspan=3><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
+    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=2><a href="https://github.com/Bain8renn/Glyph-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
-    <!-- Community --> <td rowspan=2><a href="https://discord.gg/E87T6jhYZ6" title="Glyph gang">Discord</a></td>
+    <!-- TAS Files --> <td rowspan=3><a href="https://github.com/Bain8renn/Glyph-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td rowspan=3><a href="https://discord.gg/E87T6jhYZ6" title="Glyph gang">Discord</a></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>100%</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+  </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category --> <td>Max%</td>
     <!--     Video --> <td></td>
     <!-- TAS Files -->
     <!-- Community -->
