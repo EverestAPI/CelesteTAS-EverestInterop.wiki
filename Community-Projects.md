@@ -18,7 +18,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files -->
     <!-- Community -->
   <tr>
-    <!--  Map Pack --> <td rowspan=15><a href="https://www.celestegame.com/">Celeste</a><br>(vanilla)</td>
+    <!--  Map Pack --> <td rowspan=16><a href="https://www.celestegame.com/">Celeste</a><br>(vanilla)</td>
     <!--   Project --> <td rowspan=7 title="Info updated 2025-01-18">Standard<br>(maingame)</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk" title="Uploaded 2024-12-14">▶ Recording</a></td>
@@ -66,6 +66,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA" title="Streamed 2023-06-01">🌟 Showcase</a></td>
     <!-- TAS Files -->
     <!-- Community -->
+ </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project --> <td rowspan=1 title="Info updated 2025-01-27">Minimum Dashes</td>
+    <!--  Category --> <td>Any% (R, SR, U)</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td rowspan=1><a href="https://github.com/elestrophe/celeste-dashless/tree/master" title="Celeste Mindash TAS">GitHub</a></td>
+    <!-- Community --> <td rowspan=1><a href="https://discord.gg/Sss7VjdbyG" title="Celeste Challenges">Discord</a><br>#dashless-tas</td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project --> <td rowspan=4 title="Info updated 2025-01-19">Superdash</td>
@@ -152,7 +159,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- Community --> <td><a href="https://discord.gg/GYaUxHtqgv" title="Everlasting Farewell TAS">Discord</a></td>
   </tr><tr>
     <!--  Map Pack --> <td rowspan=3><a href="https://gamebanana.com/mods/150453">Glyph</a></td>
-    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-19">Standard</td>
+    <!--   Project --> <td rowspan=3 title="Info updated 2025-01-27">Standard</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td rowspan=3><a href="https://github.com/Bain8renn/Glyph-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
