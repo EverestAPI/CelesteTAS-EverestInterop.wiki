@@ -18,7 +18,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files -->
     <!-- Community -->
   <tr>
-    <!--  Map Pack --> <td rowspan=19><a href="https://www.celestegame.com/">Celeste</a><br>(vanilla)</td>
+    <!--  Map Pack --> <td rowspan=21><a href="https://www.celestegame.com/">Celeste</a><br>(vanilla)</td>
     <!--   Project --> <td rowspan=7 title="Info updated 2025-01-18">Standard<br>(maingame)</td>
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td><a href="https://www.youtube.com/watch?v=pG7vh7ENYSk" title="Uploaded 2024-12-14">▶ Recording</a></td>
@@ -68,11 +68,11 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- Community -->
  </tr><tr>
     <!--  Map Pack -->
-    <!--   Project --> <td rowspan=4 title="Info updated 2025-01-27">Minimum Dashes</td>
+    <!--   Project --> <td rowspan=6 title="Info updated 2025-01-27">Minimum Dashes</td>
     <!--  Category --> <td>Any% (R)</td>
     <!--     Video --> <td></td>
-    <!-- TAS Files --> <td rowspan=4><a href="https://github.com/elestrophe/celeste-dashless/tree/master" title="Celeste Mindash TAS">GitHub</a></td>
-    <!-- Community --> <td rowspan=4><a href="https://discord.gg/Sss7VjdbyG" title="Celeste Challenges">Discord</a><br>#dashless-tas</td>
+    <!-- TAS Files --> <td rowspan=6><a href="https://github.com/elestrophe/celeste-dashless/tree/master" title="Celeste Mindash TAS">GitHub</a></td>
+    <!-- Community --> <td rowspan=6><a href="https://discord.gg/Sss7VjdbyG" title="Celeste Challenges">Discord</a><br>#dashless-tas</td>
  </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
@@ -83,8 +83,22 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
  </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
-    <!--  Category --> <td>100% (R, SR, U)</td>
-    <!--     Video --> <td></td>
+    <!--  Category --> <td rowspan=3>100% (R, SR, U)</td>
+    <!--     Video --> <td>R: <a href="https://www.youtube.com/watch?v=FOeNmVd3CaU" title="Uploaded 2023-10-15">▶ Recording</a></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+ </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category -->
+    <!--     Video --> <td>SR: <a href="https://www.youtube.com/watch?v=NwbELGcEEOM" title="Uploaded 2023-10-20">▶ Recording</a></td>
+    <!-- TAS Files -->
+    <!-- Community -->
+ </tr><tr>
+    <!--  Map Pack -->
+    <!--   Project -->
+    <!--  Category -->
+    <!--     Video --> <td>U: <a href="https://youtu.be/C8aCFIE0eVc/" title="Uploaded 2023-11-06">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
  </tr><tr>
