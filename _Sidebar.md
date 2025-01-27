@@ -8,6 +8,7 @@
 - [**Key Bindings**](Key-Bindings)
 - [**Snippets**](Snippets)
 - [**`.studioconfig.toml`**](Studio-Config)
+- [**Known Issues**](Known-Issues)
 
 # TASing Reference
 
