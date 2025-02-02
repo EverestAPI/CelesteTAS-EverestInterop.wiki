@@ -47,7 +47,8 @@ assembly name. Useful to specify the helper. e.g. `{CustomSpinner@FrostTempleHel
 - `{Player.Position:}` add `:` or `=` to the end will add label before the value. e.g. `{Player.Position:}` is the same as `Player.Position: {Player.Position}`.
 
 > [!TIP]
-> Target queries can also be used with the `get` console command, or as values for the `Set`/`Invoke` commands.
+> Target queries can also be used with the `get` console command, or as values for the `Set`/`Invoke` commands.  
+> That means you could write something like `Set, Player.StateMachine.State, Player.StNormal` instead of `Set, Player.StateMachine.State, 0`.
 
 ### Query Tables
 
