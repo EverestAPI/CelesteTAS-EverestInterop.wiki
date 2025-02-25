@@ -17,6 +17,7 @@
 - [**Ultras**](Ultras)
 - [**Climbhop Cancel**](Climbhop-Cancel)
 - [**Retention Tech**](Retention-Tech)
+- [**Superdash**](Superdash)
 
 ## Mechanics and Engine Functionality
 - [**Player States**](Player-States)
