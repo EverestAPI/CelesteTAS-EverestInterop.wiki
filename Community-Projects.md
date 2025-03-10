@@ -28,14 +28,14 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>All Chapters</td>
-    <!--     Video --> <td><a href="https://www.twitch.tv/videos/2298511572" title="Streamed 2024-11-09">🌟 Showcase</a></td>
+    <!--     Video --> <td><a href="https://youtu.be/iJTcgJpcXLU" title="Uploaded 2025-02-04">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>100%</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=3Gu-lo2fuug" title="Uploaded 2022-08-10">▶ Recording</a></td>
+    <!--     Video --> <td><a href="https://youtu.be/2ILiJzbieL" title="Uploaded 2025-02-04">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
@@ -63,7 +63,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack -->
     <!--   Project -->
     <!--  Category --> <td>True Ending</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=TNX7kggiNQA" title="Streamed 2023-06-01">🌟 Showcase</a></td>
+    <!--     Video --> <td><a href="https://youtu.be/TFdY1gysW14" title="Uploaded 2025-04-02">▶ Recording</a></td>
     <!-- TAS Files -->
     <!-- Community -->
   </tr><tr>
@@ -98,7 +98,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack -->
     <!--   Project --> <td rowspan=6 title="Info updated 2025-01-27">Minimum Dashes</td>
     <!--  Category --> <td>Any% (R)</td>
-    <!--     Video --> <td></td>
+    <!--     Video --> <td><a href="https://youtu.be/G-S2lAbVCIA" title="Uploaded 2024-11-23">▶ Recording</a></td>
     <!-- TAS Files --> <td rowspan=6><a href="https://github.com/elestrophe/celeste-dashless/tree/master" title="Celeste Mindash TAS">GitHub</a></td>
     <!-- Community --> <td rowspan=6><a href="https://discord.gg/Sss7VjdbyG" title="Celeste Challenges">Discord</a><br>#dashless-tas</td>
  </tr><tr>
@@ -364,7 +364,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Map Pack --> <td rowspan=6><a href="https://gamebanana.com/mods/424541">Strawberry Jam</a></td>
     <!--   Project --> <td rowspan=5 title="Info updated 2025-01-19">Standard</td>
     <!--  Category --> <td>All Levels</td>
-    <!--     Video --> <td><a href="https://www.youtube.com/watch?v=cF4XfB7vwM0" title="Streamed 2024-02-20">🌟 Showcase</a></td>
+    <!--     Video --> <td><a href="https://youtu.be/LWosATOXV8s" title="Uploaded 2025-03-01">▶ Recording</a></td>
     <!-- TAS Files --> <td><a href="https://github.com/VampireFlower/StrawberryJamTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/celeste" title="Mt. Celeste Climbing Association">Discord</a><br>#sj-tas-discussion</td>
   </tr><tr>
