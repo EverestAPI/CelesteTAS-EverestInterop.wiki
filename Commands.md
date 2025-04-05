@@ -312,6 +312,12 @@ The regular command is filled in, when the TAS ends. The `Midway` variant is fil
 Tracks the current 'Chapter' speedrun timer.  
 The regular command is filled in, when the chapter is completed. The `Midway` variant is filled in, when the TAS reaches the command.
 
+### `RealTime`
+**Format:** `RealTime: 0:54.150(3249)`, `MidwayRealTime: 0:03.683(221)`
+
+Tracks the real elapsed time of the TAS. This includes freeze frames, menuing, etc. with the only exception being real loading times. Additionally, `1f` is exactly `1/60s` instead of `0.017s`.  
+The regular command is filled in, when the chapter is completed. The `Midway` variant is filled in, when the TAS reaches the command.
+
 ### `AnalogMode`
 **Format:** `AnalogMode, (Mode)`
 
