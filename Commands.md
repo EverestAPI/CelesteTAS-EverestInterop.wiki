@@ -1,3 +1,9 @@
+Commands are written in TAS files between inputs and allow for various special logic.  
+Using commands does not mean "cheating", as most simply transform inputs in a way that makes it more convenient to write, while still being possible without.
+
+All commands are documented here, with examples on when they are useful. However it's also recommended to look at existing TASes and how they are using commands.  
+The easiest way to discover what commands and what arguments are available, is by using the auto-complete feature of Studio.
+
 ### `console`
 **Format:** `console (command)`  
 **Examples:**
