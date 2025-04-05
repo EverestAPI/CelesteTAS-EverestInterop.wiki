@@ -2,6 +2,7 @@
 
 ## ![](assets/celestetas_icon.png) Celeste TAS
 
+- [**Commands**](Commands)
 - [**Info HUD**](Info-HUD)
 
 ## ![](assets/studio_icon.png) [Celeste Studio](Celeste-Studio)
