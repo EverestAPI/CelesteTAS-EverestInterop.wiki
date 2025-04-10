@@ -142,7 +142,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Category --> <td>Any%</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td rowspan=3><a href="https://github.com/laurenzhuettemann/UltraJumpTas">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
-    <!-- Community --> <td rowspan=3><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#general</td>
+    <!-- Community --> <td rowspan=3><a href="https://discord.gg/NPPqc7Wv98" title="Ultra Jump TAS">Discord</a><br>#general</td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project --> 
@@ -163,7 +163,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Category --> <td></td>
     <!--     Video --> <td>🚧 Unfinished</td>
     <!-- TAS Files --> <td><a href="https://github.com/CelerityTAS/UltraJumpMindashTAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
-    <!-- Community --> <td><a href="https://discord.gg/U8xgXFEB" title="Ultra Jump TAS">Discord</a><br>#mindash-general</td>
+    <!-- Community --> <td><a href="https://discord.gg/NPPqc7Wv98" title="Ultra Jump TAS">Discord</a><br>#mindash-general</td>
   </tr><tr>
     <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/481836">Archie Collab</td>
     <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
