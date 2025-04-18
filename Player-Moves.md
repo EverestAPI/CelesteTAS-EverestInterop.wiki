@@ -1,4 +1,4 @@
-This page aims to cover methods of the `Player` class that are used to move Madeline in a wide range of circumstances. For other `Player` members, see [Player States](#Player-States) for the `StateMachine`, [Timer Abuse](#Timer-Abuse) for various timer fields/properties, and [Holdable Movement](#Holdable-Movement) for the holdable-related methods.
+This page aims to cover methods of the `Player` class that are used to move Madeline in a wide range of circumstances. For other `Player` members, see [Player States](Player-States) for the `StateMachine`, [Timer Abuse](Timer-Abuse) for various timer fields/properties, and [Holdable Movement](Holdable-Movement) for the holdable-related methods.
 
 > [!NOTE]
 > The spring-related methods and most other fields/properties are not yet covered on this wiki. Help for significant topics would be greatly appreciated if you have the knowledge!
