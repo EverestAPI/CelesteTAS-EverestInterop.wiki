@@ -37,7 +37,7 @@ The term *jump timer abuse*, often abbreviated as *JTA*, refers to starting a ju
 Some JTA-related tech has specific terms applied to it, but many applications of JTA are so open-ended that general terms are applied to many situations in which JTA is used. For example, "cutscene JTA" may refer to jumping, dashing, then skipping a cutscene to set Madeline's state to StNormal and resume using the jump timer, or it may refer to jumping, then skipping a cutscene to get upwards speed at a cutscene warp destination without starting a second jump, or something else entirely.
 
 ### Dashbounce
-Refers to wallbouncing, then dashing again soon enough that the jump timer from the wallbounce will outlast the StDash coroutine duration, resulting in Madeline's vertical speed being set to -160 again after the second dash. This is also sometimes referred to as "shaboingboing" in reference to someone's particularly popular reaction to themself accidentally performing it.
+Refers to [wallbouncing](player-moves#wallbounce), then dashing again soon enough that the jump timer from the wallbounce will outlast the [StDash coroutine](player-moves#dash) duration, resulting in Madeline's vertical speed being set to -160 again after the second dash. This is also sometimes referred to as "shaboingboing" in reference to someone's particularly popular reaction to themself accidentally performing it.
 
 ### Medboost
 Refers to wallbouncing, then entering a Badeline orb soon enough that the jump timer from the wallbounce will outlast the duration over which the orb coroutine moves Madeline. To keep the jump timer active, jump must be held while in the orb since the coroutine puts Madeline in StDummy.
@@ -134,6 +134,6 @@ Collision \ Dash | ⬆️ | ↗️ | ➡️ | ↘️ | ⬇️ | ↙️ | ⬅️ 
 Refers to entering an upwards screen transition while `DashAttacking`, then triggering some interaction in the new room before the `dashAttackTimer` runs out. Transition wallbounces are technically an application of this, but typically aren't described as such -- the term "kermit dash" is usually reserved for more niche uses such as activating a Kevin using the `dashAttackTimer` from the room below.
 
 ### Spiked Wallbounce
-Refers to performing a [wallbounce](player-states#wallbounce) from a wall with spikes on it. If Madeline is not moved into range after a frame's death check (by e.g. wind or a climbhop cancel), and the spikes' hitbox isn't lagging behind a frame due to the solid moving, performing a spiked wallbounce requires Madeline to be inside the spikes' hitbox in order to be in range of the wall.
+Refers to performing a [wallbounce](player-moves#wallbounce) from a wall with spikes on it. If Madeline is not moved into range after a frame's death check (by e.g. wind or a climbhop cancel), and the spikes' hitbox isn't lagging behind a frame due to the solid moving, performing a spiked wallbounce requires Madeline to be inside the spikes' hitbox in order to be in range of the wall.
 
 The most common way to accomplish this is to dash upwards such that StDash ends just below the spikes, then hold away from the wall so that Madeline has speed away from the wall, preventing the spikes from killing her while she's inside their hitbox. This method sees widespread usage because it's possible to perform when a dash naturally ends, but it can also be used when StDash is ended early.
