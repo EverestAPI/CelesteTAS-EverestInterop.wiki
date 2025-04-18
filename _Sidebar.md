@@ -21,6 +21,7 @@
 - [**Superdash**](Superdash)
 
 ## Mechanics and Engine Functionality
+- [**Player Moves**](Player-Moves)
 - [**Player States**](Player-States)
 - [**Timer Abuse**](Timer-Abuse)
 
