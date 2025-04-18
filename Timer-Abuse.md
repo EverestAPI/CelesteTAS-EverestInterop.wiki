@@ -1,4 +1,4 @@
-Several maneuvers in Madeline's moveset allow her to maintain a state and/or a certain amount of speed for some duration, controlled by a timer, and these maneuvers also have other effects if certain events occur before the timer expires. There are many unrelated events that change Madeline's state or speed without forcibly setting some or all of her timers to 0, which expands the set of situations in which those other timer-related effects can be triggered. Causing this sequence of events is referred to as "timer abuse" with respect to the timer whose effects are still active after the speed- or state-changing event.
+Several maneuvers in Madeline's moveset have secondary effects if certain events occur before those maneuvers' timers expire. There are many unrelated events that change Madeline's state or speed without forcibly setting some or all of her timers to 0, which expands the set of situations in which those secondary effects can be triggered. Causing this sequence of events is referred to as "timer abuse" with respect to the timer whose effects are still active after the speed- or state-changing event.
 
 Some timers' abuse is either well-defined enough or niche enough that it's classified as a specific tech or category of tech. Examples of this are [climbhop cancels](climbhop-cancel), [retention tech](retention-tech), and some applications of [jelly bumps](holdable-movement#jelly-bump), which abuse Madeline's `forceMoveXTimer`, `wallSpeedRetentionTimer`, and `gliderBoostTimer` respectively.
 
@@ -6,23 +6,23 @@ Other timers' abuse is so loosely defined or widespread that general terms relat
 
 # Jump Timer
 
-Madeline's jump height depends on how long the player holds a jump button, up to a maximum. The implementation of this functionality is that starting a jump sets Madeline's `varJumpTimer` and `varJumpSpeed`, and while the jump timer is positive, holding jump sets Madeline's vertical speed to `varJumpSpeed`.
+Madeline's jump height depends on how long the player holds a jump button, up to a maximum. The implementation of this functionality is that [starting a jump](player-moves#jump) sets Madeline's `varJumpTimer` and `varJumpSpeed`, and while the jump timer is positive, holding jump sets Madeline's vertical speed to `varJumpSpeed`.
 
 Madeline's `AutoJump` and `AutoJumpTimer` fields are used to force her to act as if jump is held, regardless of player input. When `AutoJumpTimer` decrements, if it reaches 0, `AutoJump` is set to false. But if `AutoJump` is set to true while `AutoJumpTimer` is already 0, `AutoJump` will never automatically be set to false, so it can last indefinitely (denoted as ♾️ in the table below).
 
 `varJumpTimer` is set to 0 by:
 - releasing jump while `AutoJump` is false in [StNormal](player-states#stnormal-0) or [StDummy](player-states#stdummy-11)
-- colliding with a ceiling while `varJumpTimer` is less than 0.15 (9 frames)
+- colliding with a ceiling while `varJumpTimer` is less than 0.15 (9f at 100% speed)
 - entering a downwards screen transition
 
 Jumps can be started by:
 
 `varJumpSpeed` | `varJumpTimer` | `AutoJump` | Source
 :---: | :---: | :---: | :---
--105 + `LiftBoost.Y` | 0.2 (12f) | ❌ | ground jump, walljump, climbjump, super
-(-105 + `LiftBoost.Y`) / 2 | 0.2 (12f) | ❌ | hyper
--160 + `LiftBoost.Y` | 0.25 (15f) | ❌ | wallbounce
--140 | 0.2 (12f) | 0.1 (6f) | `Player.Bounce` (bouncing on snowballs, iceballs, pufferfish, etc.)
+-105 + `LiftBoost.Y` | 0.2 (12f) | ❌ | [ground jump](player-moves#ground-jump), [walljump](player-moves#walljump), [climbjump](player-moves#climbjump), [super](player-moves#ground-jump)
+(-105 + `LiftBoost.Y`) / 2 | 0.2 (12f) | ❌ | [hyper](player-moves#ground-jump)
+-160 + `LiftBoost.Y` | 0.25 (15f) | ❌ | [wallbounce](player-moves#wallbounce)
+-140 | 0.2 (12f) | 0.1 (6f) | [bouncing](player-moves#bounce) on snowballs, iceballs, pufferfish, etc.
 -105 | 0.15 (9f) | ♾️ | `Player.Rebound` ([dash-colliding](#dash-collision) with Kevins, power boxes, etc.)
 -105 | 0.2 (12f) | ♾️ | upwards screen transition while state is not [StRedDash](player-states#streddash-5), [StStarFly](player-states#ststarfly-19), or [StReflectionFall](player-states#streflectionfall-18)
 -140 | 0.2 (12f) | ♾️ | side spring
@@ -44,7 +44,7 @@ Refers to wallbouncing, then entering a Badeline orb soon enough that the jump t
 
 # Coyote Time
 
-Ground jumps, supers, and hypers can only be started if Madeline is currently touching the ground or has recently touched the ground. Both of these possibilities are accounted for by Madeline's `jumpGraceTimer`, which is set to 0.1 seconds (effectively 5 frames) by:
+[Ground jumps, supers, and hypers](player-moves#ground-jump) can only be started if Madeline is currently touching the ground or has recently touched the ground. Both of these possibilities are accounted for by Madeline's `jumpGraceTimer`, which is set to 0.1 (effectively 5f at 100% speed) by:
 - touching the ground
 - exiting a dream block, unless `DashDir` is strictly vertical
 - being launched by a core block
@@ -52,10 +52,10 @@ Ground jumps, supers, and hypers can only be started if Madeline is currently to
 Additionally, "normal" hiccups check if `jumpGraceTimer` is positive and increase it to 0.6 seconds (35 frames) if so. Normal hiccups occur when Madeline's `hiccupTimer` reaches 0 while she has more than -60 vertical speed (slower upwards or any downwards) and is in StNormal, StDash, StSwim, StHitSquash, StPickup, StTempleFall, or StIntroMoonJump.
 
 `jumpGraceTimer` is set to 0 by:
-- ground jumping, climbjumping, and walljumping
-- hypers, supers, and wallbounces
+- [ground jumps](player-moves#ground-jump), including hypers and supers
+- [walljumps](player-moves#walljump), [climbjumps](player-moves#climbjump), and [wallbounces](player-moves#wallbounce)
 - entering StStarFly
-- `Player.Bounce` (bouncing on Oshiro, snowballs, seekers, iceballs, pufferfish, or deadly pits in assist mode)
+- [bouncing](player-moves#bounce) on snowballs, iceballs, pufferfish, etc.
 - screen transitions
 - hitting a spring
 - exiting a dream block when `DashDir` is strictly vertical
@@ -94,16 +94,16 @@ Refers to getting coyote time from exiting a dream block, then dashing and perfo
 
 # Dash Attack Timer
 
-Many interactions can only be triggered while Madeline is `DashAttacking`, which is true if either she is in [StDash](player-states#stdash-2) or her `dashAttackTimer` is positive. StDash lasts for 11 frames and sets the state to normal on the 12th frame, whereas entering StDash or StRedDash sets the `dashAttackTimer` to 0.3 (18 frames). Each of those durations is often considered to be 3 frames longer because entering StDash causes 3 freeze frames, during which timers don't decrement.
+Many interactions can only be triggered while Madeline is `DashAttacking`, which is true if either she is in [StDash](player-states#stdash-2) or her `dashAttackTimer` is positive. Including the frame a [dash](player-moves#dash) is started but not the 3 freeze frames, StDash lasts for 11 frames and sets the state to normal on the 12th frame, whereas entering StDash or StRedDash sets the `dashAttackTimer` to 0.3 (18 frames).
 
 The short duration for which `dashAttackTimer` outlasts the dash state is enough for the timer to function as a leniency mechanic, but enables few new situations in which triggering interactions that require `DashAttacking` wasn't already possible. `DashAttacking` can be preserved into many more situations by changing Madeline's state (but not her `dashAttackTimer`) soon after StDash or StRedDash begins, which often allows significant changes to her trajectory as well.
 
 The `dashAttackTimer` is set to 0 by:
-- ground jumping, climbjumping, and walljumping
-- hypers, supers, and wallbounces
+- [ground jumps](player-moves#ground-jump), including hypers and supers
+- [walljumps](player-moves#walljump), [climbjumps](player-moves#climbjump), and [wallbounces](player-moves#wallbounce)
 - colliding with a solid
 - entering a dream block
-- `Player.Bounce` (bouncing on Oshiro, snowballs, seekers, iceballs, pufferfish, or deadly pits in assist mode)
+- [bouncing](player-moves#bounce) on snowballs, iceballs, pufferfish, etc.
 
 ## Dash Collision
 
@@ -126,7 +126,7 @@ Collision \ Dash | ⬆️ | ↗️ | ➡️ | ↘️ | ⬇️ | ↙️ | ⬅️ 
 </details>
 
 >[!NOTE]
->Only speed-based movement can cause dash-collisions because the solid's `OnDashCollide` method is only called by Madeline's `OnCollide*` methods, and only the speed-based `Move*` calls in `Player.Update` pass her corresponding `onCollide*` delegates. As such, movement from any other `Move*` calls (such as from wind, moving solids, and states like [StAttract](player-states#stattract-22)) cannot cause dash-collision, even if it causes Madeline to collide while `DashAttacking`, because it does not result in her `OnCollide*` methods (and so solids' `OnDashCollide` methods) being called.
+>Only speed-based movement can cause dash-collisions. This is because the solid's `OnDashCollide` method is only called by Madeline's `OnCollide*` methods, and only the speed-based `Move*` calls in `Player.Update` pass her corresponding `onCollide*` delegates. As such, movement from any other `Move*` calls (such as from wind, moving solids, and states like [StAttract](player-states#stattract-22)) cannot cause dash-collision, even if it causes Madeline to collide while `DashAttacking`, because it does not result in her `OnCollide*` methods (and so solids' `OnDashCollide` methods) being called.
 
 ## Dash Attack Tech
 
@@ -134,6 +134,6 @@ Collision \ Dash | ⬆️ | ↗️ | ➡️ | ↘️ | ⬇️ | ↙️ | ⬅️ 
 Refers to entering an upwards screen transition while `DashAttacking`, then triggering some interaction in the new room before the `dashAttackTimer` runs out. Transition wallbounces are technically an application of this, but typically aren't described as such -- the term "kermit dash" is usually reserved for more niche uses such as activating a Kevin using the `dashAttackTimer` from the room below.
 
 ### Spiked Wallbounce
-Refers to performing a wallbounce from a wall with spikes on it. If Madeline is not moved into range after a frame's death check (by e.g. wind or a climbhop cancel), and the spikes' hitbox isn't lagging behind a frame due to the solid moving, performing a spiked wallbounce requires Madeline to be inside the spikes' hitbox in order to be in range of the wall.
+Refers to performing a [wallbounce](player-states#wallbounce) from a wall with spikes on it. If Madeline is not moved into range after a frame's death check (by e.g. wind or a climbhop cancel), and the spikes' hitbox isn't lagging behind a frame due to the solid moving, performing a spiked wallbounce requires Madeline to be inside the spikes' hitbox in order to be in range of the wall.
 
 The most common way to accomplish this is to dash upwards such that StDash ends just below the spikes, then hold away from the wall so that Madeline has speed away from the wall, preventing the spikes from killing her while she's inside their hitbox. This method sees widespread usage because it's possible to perform when a dash naturally ends, but it can also be used when StDash is ended early.
