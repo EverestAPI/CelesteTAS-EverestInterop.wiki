@@ -4,7 +4,7 @@
 > [!NOTE]
 > The adjective "moonboosted" can describe any tech whose resulting speed has been increased by liftboost from a moon block. However, since it's usually quite complicated to gain liftboost this way while performing other tech, it's often easier to just fully explain what's going on in such a situation.
 
-A moonboosted super or demohyper is performed by dashing horizontally into the side of a moon block and getting cornercorrected on top of it, which requires the bottom pixel of Madeline's hitbox (red) to be at or above the 4th pixel from the top of the moon block. Doing this causes the block to recoil and thus gives Madeline liftboost in the direction of her dash while she's on top of the block.
+A moonboosted [super](player-moves#ground-jump) or [demohyper](player-moves#ground-jump) involves [dashing](player-moves#dash) horizontally into the side of a moon block and getting cornercorrected on top of it, which requires the bottom pixel of Madeline's hitbox (red) to be at or above the 4th pixel from the top of the moon block. Doing this causes the block to recoil and thus gives Madeline liftboost in the direction of her dash while she's on top of the block.
 
 # Moon Block Snapping
 
@@ -16,7 +16,7 @@ There is no cooldown for triggering recoils by hitting a side spring attached to
 
 ## Snap Moonboost
 
-Also known as a recoil moonboost ~~despite my best efforts~~. There is a cooldown for triggering recoils by dashing into a moon block, but that cooldown ends before the recoil actually finishes, so triggering a second recoil early will still cause a small snap. The extra liftboost from this snap is only given on the frame the snap occurs, and the second recoil behaves as normal.
+Also known as a recoil moonboost ~~despite my best efforts~~. There is a cooldown of 0.8 (this timer runs at 1.5x speed, so 32f at 100% speed) for triggering recoils by dashing into a moon block, but a full recoil lasts for 1 (40f at 100% speed), so triggering a second recoil is still possible shortly before the first recoil finishes, causing a small snap. The extra liftboost from this snap is only given on the frame the snap occurs, and the second recoil behaves as normal.
 
 For horizontal liftboost, the most effective snap is achieved by triggering a recoil by dashing away from the desired direction, then triggering another recoil towards the desired direction as soon as possible. This yields an X liftboost of approximately 80 -- the exact amount depends on how far the block's X position is from the origin.
 
