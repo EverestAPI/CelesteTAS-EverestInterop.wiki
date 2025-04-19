@@ -16,9 +16,10 @@ Thus, interactions considered "retention tech" typically involve colliding with 
 
 ## Extending the duration
 
-It's impossible to literally extend Madeline's speed retention timer, but in some situations it's possible for Madeline to move away from the wall in front of her without having speed in the opposite direction when that check occurs. This results in a similar effect created by the following events:
-1. Madeline moves away from the wall. After this movement but still in the same frame, Madeline's horizontal speed is 0 or towards the wall.
-2. The next frame, since the wall is no longer one pixel in front of Madeline, her retained speed is restored. Friction is then applied to her speed, then she moves -- this is repeated on subsequent frames until she collides with the wall again.
+It's impossible to literally extend Madeline's speed retention timer, but it's possible to achieve a similar effect by causing the following sequence of events:
+1. Madeline moves away from the wall.
+2. After this movement but still in the same frame, Madeline's horizontal speed is 0 or towards the wall.
+3. The next frame, since the wall is no longer one pixel in front of Madeline, her retained speed is restored. She may or may not collide with the wall again afterwards.
 
 This process can be repeated continuously to clear tall walls with retained speed, at the cost of some friction between when Madeline moves away from the wall and when she collides with it again. The process may even be used to slowly gain speed if Madeline is able to climbjump while she is away from the wall.
 
@@ -36,7 +37,7 @@ It is also possible to move Madeline away from the wall in ways that do not invo
 
 ## 9-pixel gap
 
-When used as a tech name, refers to getting retained speed, then neutralling away from a wall and colliding with an opposite wall on the same frame (see [Extending the duration](#Extending-the-duration)) such that the retained speed is restored on the next frame. A [cornerboost](Climbjumps---Variations#cornerboost-cb) is often performed while Madeline is away from the wall she has retained speed towards in order to add to that speed. This tech is not possible in 8-pixel gaps because there's no room for Madeline to be more than one pixel away from the wall she has retained speed towards.
+When used as a tech name, refers to getting retained speed, then [neutralling](player-moves#walljump) away from a wall and colliding with an opposite wall on the same frame (see [Extending the duration](#Extending-the-duration)) such that the retained speed is restored on the next frame. A [cornerboost](Climbjumps---Variations#cornerboost-cb) is often performed while Madeline is away from the wall she has retained speed towards in order to add to that speed. This tech is not possible in 8-pixel gaps because there's no room for Madeline to be more than one pixel away from the wall she has retained speed towards.
 
 Colliding puts Madeline in the center of a pixel, but she can collide with a solid from anywhere in a pixel. Because of this and of Madeline's hitbox being 8 pixels wide, to collide with the opposite wall of an N-pixel gap in one frame requires Madeline to move at least N - 7.5 pixels in that frame. Under normal circumstances, the first frame of a neutral moves Madeline 2.1666 pixels, so this tech is only possible in a 9-pixel gap (i.e. where there are 9 pixels between two opposite walls), which is where the tech gets its name. However, it's possible to use this tech in wider gaps if Madeline is able to move farther in a single frame -- for example, in an 11-pixel gap using a climbhop cancel, or a 14-pixel gap with at least 200 liftboost towards the opposite wall.
 
@@ -57,10 +58,10 @@ Saying that specific retention tech starts with a cornerglide often gets the poi
 
 ## Launch dash redirect
 
-Refers to getting retained speed while in [StLaunch](Player-States#stlaunch-7), then dashing (usually vertically) such that the retained speed will be restored while Madeline is in StDash. Note that changing speed during a dash does not affect its DashDir.
+Refers to getting retained speed while in [StLaunch](Player-States#stlaunch-7), then [dashing](player-moves#dash) (usually vertically) such that the retained speed will be restored while Madeline is in StDash. Note that changing speed during a dash does not affect its DashDir.
 
 ## Upwards transition retention tech
 
-Refers to getting retained speed, then neutralling away from the wall and entering an upwards screen transition on the same frame (see [Extending the duration](#Extending-the-duration)), which results in the retained speed being restored in the next room because Madeline does not `Update` (so her speed retention timer does not decrease) during screen transitions.
+Refers to getting retained speed, then [neutralling](player-moves#walljump) away from the wall and entering an upwards screen transition on the same frame (see [Extending the duration](#Extending-the-duration)), which results in the retained speed being restored in the next room because Madeline does not `Update` (so her speed retention timer does not decrease) during screen transitions.
 
 This tech currently does not have a widely used name, and verbose explanations are often required to convey the meaning of any name assigned to it. One of the most commonly used names (though still not widespread) is "transition cornerboost", used because most applications of this tech perform a [cornerboost](Climbjumps---Variations#cornerboost-cb) after the screen transition to gain speed. However, that term is ambiguous, as it could also describe the unrelated tech involving keeping horizontal speed through transitions in other directions (which does not require retained speed being restored) and cornerboosting soon after those transitions.
