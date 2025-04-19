@@ -10,17 +10,22 @@ The moves in this section can all be triggered by player input in various circum
 Pressing jump in each of the circumstances below sets [`varJumpTimer`](Timer-Abuse#jump-timer) and `varJumpSpeed` to specific values. While `varJumpTimer` is positive, holding jump will set Madeline's vertical speed to `varJumpSpeed` each frame.
 
 ### Ground Jump
-While Madeline is touching the ground or in [coyote time](Timer-Abuse#coyote-time), pressing jump will start a ground jump, setting `varJumpTimer` to 0.2 (12f at 100% speed). In addition:
-- If Madeline is in [StDash](Player-States#stdash-2) and not crouching, her horizontal speed will be set to 260 + `LiftBoost.X` and `varJumpSpeed` will be set to -105 + `LiftBoost.Y`.
-- If Madeline is in StDash and crouching, her horizontal speed will be set to (260 + `LiftBoost.X`) * 0.25 and `varJumpSpeed` will be set to (-105 + `LiftBoost.Y`) * 0.5.
-- If Madeline is not in StDash, her horizontal speed will be maintained and `varJumpSpeed` will be set to -105 + `LiftBoost.Y`. If the player's directional input has a horizontal component, starting a ground jump will add 40 in that direction to Madeline's horizontal speed.
+While Madeline is touching the ground or in [coyote time](Timer-Abuse#coyote-time), pressing jump will start a ground jump, setting `varJumpTimer` to 0.2 (12f at 100% speed). In addition, if Madeline is not in StDash, her horizontal speed will be maintained and `varJumpSpeed` will be set to -105 + `LiftBoost.Y`. If the player's directional input has a horizontal component, this will add 40 in that direction to Madeline's horizontal speed.
+
+#### Super and Hyper
+A ground jump can only be started while in [StDash](Player-States#stdash-2) if, in addition to the above requirements, Madeline's `DashDir` is strictly horizontal. Instead of having the effects described above, starting a ground jump from StDash causes the following:
+- If Madeline is not crouching, her horizontal speed will be set to 260 + `LiftBoost.X` and `varJumpSpeed` will be set to -105 + `LiftBoost.Y`. This is known as a "super".
+- If Madeline is crouching, her horizontal speed will be set to (260 + `LiftBoost.X`) * 0.25 and `varJumpSpeed` will be set to (-105 + `LiftBoost.Y`) * 0.5. This is known as a "hyper".
 
 ### Walljump
 While , Pressing jump will start a walljump, setting `varJumpTimer` to 0.2 (12f at 100% speed) and `varJumpSpeed` to -105 + `LiftBoost.Y`, if either of the following is true:
 - Madeline is in StClimb and holding away from the wall.
 - There are less than 3 pixels between Madeline and a wall, the player isn't holding grab, or Madeline has no stamina or is unable to grab.
 
-This will also set Madeline's horizontal speed to 130 + `LiftBoost.X` away from the wall, and if the player's directional input has any horizontal component, it will also set [`forceMoveX`](Climbhop-Cancel#climbhop-entanglement) away from the wall for 0.16 (10f at 100% speed).
+This will also set Madeline's horizontal speed to 130 + `LiftBoost.X` away from the wall.
+
+#### Neutral
+If the player's directional input has any horizontal component, starting a walljump will also set [`forceMoveX`](Climbhop-Cancel#climbhop-entanglement) away from the wall for 0.16 (10f at 100% speed). A walljump that does not set `forceMoveX` is known as a "neutral".
 
 ### Climbjump
 Pressing jump will start a climbjump, setting `varJumpTimer` to 0.2 (12f at 100% speed) and `varJumpSpeed` to -105 + `LiftBoost.Y`, if either of the following is true:
