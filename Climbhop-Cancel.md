@@ -29,7 +29,7 @@ Interactions that set `forceMoveX`:
 - hitting a side spring, for 18 frames
 - being flung by a bird (when you regain control after the animation), for 12 frames
 - [walljumping](player-moves#walljump) with a jelly, for 16 frames
-- non-neutral walljumps without a jelly, for 10 frames (since the `forceMoveX` from starting a climbhop is neutral, a different interaction must be used before being able to do non-neutral walljumps)
+- non-[neutral](player-moves#neutral) walljumps without a jelly, for 10 frames (since the `forceMoveX` from starting a climbhop is neutral, a different interaction must be used before being able to do non-neutral walljumps)
 
 Interactions that remove `forceMoveX`:
 - screen transitions
