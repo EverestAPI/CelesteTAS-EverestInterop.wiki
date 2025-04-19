@@ -69,7 +69,7 @@ When Madeline picks up a holdable whose `SlowFall` is true, on the 13th frame of
 [Wallbounce](player-moves#wallbounce) | -1 | -240
 
 Each of the above actions also sets `gliderBoostTimer` to 0.55 (33 frames), so if Madeline picks up a light holdable within 23 frames, a jelly bump will be triggered. However, `gliderBoostTimer` is reset to 0 by:
-- [ground jumps](player-moves#ground-jump) that are not supers or hypers
+- [ground jumps](player-moves#ground-jump) that are not [supers or hypers](player-moves#super-and-hyper)
 - [walljumps](player-moves#walljump) and [climbjumps](player-moves#climbjump)
 - colliding with a solid
 - entering a dream block
