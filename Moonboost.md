@@ -4,7 +4,7 @@
 > [!NOTE]
 > The adjective "moonboosted" can describe any tech whose resulting speed has been increased by liftboost from a moon block. However, since it's usually quite complicated to gain liftboost this way while performing other tech, it's often easier to just fully explain what's going on in such a situation.
 
-A moonboosted [super](player-moves#ground-jump) or [demohyper](player-moves#ground-jump) involves [dashing](player-moves#dash) horizontally into the side of a moon block and getting cornercorrected on top of it, which requires the bottom pixel of Madeline's hitbox (red) to be at or above the 4th pixel from the top of the moon block. Doing this causes the block to recoil and thus gives Madeline liftboost in the direction of her dash while she's on top of the block.
+A moonboosted [super](player-moves#super-and-hyper) or [demohyper](player-moves#super-and-hyper) involves [dashing](player-moves#dash) horizontally into the side of a moon block and getting cornercorrected on top of it, which requires the bottom pixel of Madeline's hitbox (red) to be at or above the 4th pixel from the top of the moon block. Doing this causes the block to recoil and thus gives Madeline liftboost in the direction of her dash while she's on top of the block.
 
 # Moon Block Snapping
 
