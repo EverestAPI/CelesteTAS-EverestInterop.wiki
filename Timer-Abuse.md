@@ -19,8 +19,8 @@ Jumps can be started by:
 
 `varJumpSpeed` | `varJumpTimer` | `AutoJump` | Source
 :---: | :---: | :---: | :---
--105 + `LiftBoost.Y` | 0.2 (12f) | ❌ | [ground jump](player-moves#ground-jump), [walljump](player-moves#walljump), [climbjump](player-moves#climbjump), [super](player-moves#ground-jump)
-(-105 + `LiftBoost.Y`) / 2 | 0.2 (12f) | ❌ | [hyper](player-moves#ground-jump)
+-105 + `LiftBoost.Y` | 0.2 (12f) | ❌ | [ground jump](player-moves#ground-jump), [walljump](player-moves#walljump), [climbjump](player-moves#climbjump), [super](player-moves#super-and-hyper)
+(-105 + `LiftBoost.Y`) / 2 | 0.2 (12f) | ❌ | [hyper](player-moves#super-and-hyper)
 -160 + `LiftBoost.Y` | 0.25 (15f) | ❌ | [wallbounce](player-moves#wallbounce)
 -140 | 0.2 (12f) | 0.1 (6f) | [bouncing](player-moves#bounce) on snowballs, iceballs, pufferfish, etc.
 -105 | 0.15 (9f) | ♾️ | `Player.Rebound` ([dash-colliding](#dash-collision) with Kevins, power boxes, etc.)
@@ -44,7 +44,7 @@ Refers to wallbouncing, then entering a Badeline orb soon enough that the jump t
 
 # Coyote Time
 
-[Ground jumps, supers, and hypers](player-moves#ground-jump) can only be started if Madeline is currently touching the ground or has recently touched the ground. Both of these possibilities are accounted for by Madeline's `jumpGraceTimer`, which is set to 0.1 (effectively 5f at 100% speed) by:
+[Ground jumps](player-moves#ground-jump) can only be started if Madeline is currently touching the ground or has recently touched the ground. Both of these possibilities are accounted for by Madeline's `jumpGraceTimer`, which is set to 0.1 (effectively 5f at 100% speed) by:
 - touching the ground
 - exiting a dream block, unless `DashDir` is strictly vertical
 - being launched by a core block
@@ -52,7 +52,7 @@ Refers to wallbouncing, then entering a Badeline orb soon enough that the jump t
 Additionally, "normal" hiccups check if `jumpGraceTimer` is positive and increase it to 0.6 seconds (35 frames) if so. Normal hiccups occur when Madeline's `hiccupTimer` reaches 0 while she has more than -60 vertical speed (slower upwards or any downwards) and is in StNormal, StDash, StSwim, StHitSquash, StPickup, StTempleFall, or StIntroMoonJump.
 
 `jumpGraceTimer` is set to 0 by:
-- [ground jumps](player-moves#ground-jump), including hypers and supers
+- [ground jumps](player-moves#ground-jump), including [supers and hypers](player-moves#super-and-hyper)
 - [walljumps](player-moves#walljump), [climbjumps](player-moves#climbjump), and [wallbounces](player-moves#wallbounce)
 - entering StStarFly
 - [bouncing](player-moves#bounce) on snowballs, iceballs, pufferfish, etc.
@@ -99,7 +99,7 @@ Many interactions can only be triggered while Madeline is `DashAttacking`, which
 The short duration for which `dashAttackTimer` outlasts the dash state is enough for the timer to function as a leniency mechanic, but enables few new situations in which triggering interactions that require `DashAttacking` wasn't already possible. `DashAttacking` can be preserved into many more situations by changing Madeline's state (but not her `dashAttackTimer`) soon after StDash or StRedDash begins, which often allows significant changes to her trajectory as well.
 
 The `dashAttackTimer` is set to 0 by:
-- [ground jumps](player-moves#ground-jump), including hypers and supers
+- [ground jumps](player-moves#ground-jump), including [supers and hypers](player-moves#super-and-hyper)
 - [walljumps](player-moves#walljump), [climbjumps](player-moves#climbjump), and [wallbounces](player-moves#wallbounce)
 - colliding with a solid
 - entering a dream block
