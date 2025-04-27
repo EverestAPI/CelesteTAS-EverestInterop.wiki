@@ -88,6 +88,8 @@ Because Madeline is still using the bino as she is moving, pressing `Jump`, `Das
 > [!NOTE]
 > Besides pausing, freeze frames can be used as well to buffer inputs, saving time over pausing.
 >
+> Buffering inputs only work if the player updates before the binoculars. This happens the vast majority of the time, but if the player's actualDepth is below -8500 (such as when she's dream dashing), thus leading to her updating after the binoculars, you're unable to use buffering to allow jumping without exiting.
+>
 > Additionally using crouch-dashes instead of regular dashes is recommended, since those don't cancel the bino.
 
 When moving around, the camera will also move around because the arrow keys are used for both actions. This can be avoided with the use of dash only and move only key binds. Below is an example of using dash/movement only keybinds to manipulate the camera:
