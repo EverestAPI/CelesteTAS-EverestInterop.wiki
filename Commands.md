@@ -312,6 +312,8 @@ The regular command is filled in, when the TAS ends. The `Midway` variant is fil
 Tracks the current 'Chapter' speedrun timer.  
 The regular command is filled in, when the chapter is completed. The `Midway` variant is filled in, when the TAS reaches the command.
 
+It is standard practice to place this command on the frame the chapter timer stops. That means the frame on which the timer stops and turns green should be the last frame of the TAS and the `ChapterTime` command should be placed _after_ that last frame.
+
 ### `RealTime`
 **Format:** `RealTime: 0:54.150(3249)`, `MidwayRealTime: 0:03.683(221)`
 
