@@ -345,7 +345,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Category --> <td>All Levels</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td><a href="https://github.com/fishmcmuffins/sc2020">GitHub</a></td>
-    <!-- Community --> <td rowspan=2>Unorganized</td>
+    <!-- Community --> <td>Unorganized</td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project -->
