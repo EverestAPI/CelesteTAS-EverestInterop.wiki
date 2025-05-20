@@ -352,7 +352,7 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!--  Category --> <td>All Red Berries</td>
     <!--     Video --> <td></td>
     <!-- TAS Files --> <td><a href="https://github.com/Bain8renn/sc2020-arb-thing">GitHub</a></td>
-    <!-- Community --> <td><a href="https://discord.gg/rzfhe3hSg4" title="sc2020 tas thing">Discord</a><br>#general</td>
+    <!-- Community --> <td><a href="https://discord.gg/rzfhe3hSg4" title="sc2020 tas thing">Discord</a><span title="Managed by improvement bot">🤖</span></td>
   </tr><tr>
     <!--  Map Pack -->
     <!--   Project --> <td title="Info updated 2025-01-19">Mindash</td>
