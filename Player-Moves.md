@@ -15,7 +15,7 @@ While Madeline is touching the ground or in [coyote time](Timer-Abuse#coyote-tim
 #### Super and Hyper
 A ground jump can only be started while in [StDash](Player-States#stdash-2) if, in addition to the above requirements, Madeline's `DashDir` is strictly horizontal. Instead of having the effects described above, starting a ground jump from StDash causes the following:
 - If Madeline is not crouching, her horizontal speed will be set to 260 + `LiftBoost.X` and `varJumpSpeed` will be set to -105 + `LiftBoost.Y`. This is known as a "super".
-- If Madeline is crouching, her horizontal speed will be set to (260 + `LiftBoost.X`) * 0.25 and `varJumpSpeed` will be set to (-105 + `LiftBoost.Y`) * 0.5. This is known as a "hyper".
+- If Madeline is crouching, her horizontal speed will be set to (260 + `LiftBoost.X`) * 1.25 and `varJumpSpeed` will be set to (-105 + `LiftBoost.Y`) * 0.5. This is known as a "hyper".
 
 ### Walljump
 While , Pressing jump will start a walljump, setting `varJumpTimer` to 0.2 (12f at 100% speed) and `varJumpSpeed` to -105 + `LiftBoost.Y`, if either of the following is true:
