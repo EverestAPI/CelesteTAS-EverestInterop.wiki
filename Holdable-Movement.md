@@ -283,7 +283,7 @@ Entering a dream block requires Madeline to be `DashAttacking`, which picking up
 Smuggling holdables downwards is much harder, because grabbing a throwable resets downwards speed to 0 and being directly above a solid sets gravity to 0 (which does not leave enough time to accelerate and collide with it normally). The easier way is to already be [hands-free holding](#hands-free-holding), allowing you to dash whilst holding the throwable. It is also possible if a top corner is exposed, by grabbing the throwable off the edge, gaining some downwards speed then moving onto the block to collide with it. 
 
 ### Holdable Dream Hyper
-When smuggling a Holdable through a dreamblock, you can dreamgrab while carrying a holdable and dash and demohyper while not letting go of Theo or any other holdable.  
+When smuggling a Holdable through a dreamblock, you can dreamgrab while carrying a holdable and dash and dreamhyper while not letting go of Theo or any other holdable.  
 
 <details>
 <summary>Example Video</summary>
