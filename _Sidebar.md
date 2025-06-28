@@ -2,7 +2,10 @@
 
 ## ![](assets/celestetas_icon.png) Celeste TAS
 
+- [**Input File**](Input-File)
+- [**Controls**](Controls)
 - [**Commands**](Commands)
+- [**Breakpoints**](Breakpoints)
 - [**Info HUD**](Info-HUD)
 
 ## ![](assets/studio_icon.png) [Celeste Studio](Celeste-Studio)
