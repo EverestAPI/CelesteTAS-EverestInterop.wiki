@@ -7,7 +7,7 @@ The easiest way to discover what commands and what arguments are available, is b
 ### `console`
 **Format:** `console (command)`  
 **Examples:**
-- `console p_dreamdash`: Enalbe dream dashing
+- `console p_dreamdash`: Enable dream dashing
 - `console p_twodashes`: Enables two dashes
 - `console core (mode)`: Set core mode to None (`0`), Hot (`1`), Cold (`2`)
 - `console givekey`: Gives a key to the player
