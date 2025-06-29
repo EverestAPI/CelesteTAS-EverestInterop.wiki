@@ -14,6 +14,10 @@
 - [**`.studioconfig.toml`**](Studio-Config)
 - [**Known Issues**](Known-Issues)
 
+# TASing Guides
+
+- [**Getting Started**](Getting-Started)
+
 # TASing Reference
 
 ## General Gameplay Techniques
