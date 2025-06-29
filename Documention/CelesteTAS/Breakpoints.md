@@ -4,7 +4,8 @@ Simply write three stars (`***`) on a separate line an the TAS will play back to
 Unlike how breakpoints are used while debugging software, in a TAS only the last breakpoint in the file will be considered. If you would like to have the other behavior, consider using a [Force Stop](#Force-Stop).
 
 > [!important]
-> While breakpoints are useful during the writing of a TAS, you should always make sure all breakpoints have been removed before sharing a finished TAS with others.
+> While breakpoints are useful during the writing of a TAS, you should always make sure all breakpoints have been removed before sharing a finished TAS with others.  
+> You can use the `Remove All Breakpoints` (default `Ctrl+Shift+P`) option in Studio to do that.
 
 ## Modifiers
 
