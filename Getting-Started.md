@@ -63,7 +63,32 @@ Refer to the linked GameBanana page on how to use it and for input snippets to p
 ## Helping on improving existing TASes
 
 > [!note]
-> This section is yet to be written.
+> This section is not yet finished.
+
+For improving TASes, you will likely already have a TAS and a section of that TAS in mind you want to improve.  
+So open the file in celeste studio and start the tas (default is right control) and let it play up to the start of the section you want to improve.
+Alternatively you can search the file for the room label.  
+Once you have found the place you want to start changing / improving, place a breakpoint [´***´] at the start of the room or longer section you want to improve. Then, if you restart the TAS (either by pressing the restart hotkey or the start hotkey (default right-control) twice), the TAS will fast forward to that room.
+
+Now it is a matter of placing new inputs to replace the old ones. Check out [how inputs are written](Input-File).
+
+After you have a majority of your changes written into the .tas file you will want to find a point, where your new movement can flow into the old movement, so the TAS can finish without you having to rewrite everything from the point you are improving. So you need to find a point, where that is easy to do, like bubbles, screen transitions, landing on a ledge or stopping all your speed at a wall.
+
+Keep in mind that as long as you don't delete your old inputs, you can always comment out your new inputs (control+K by default) and check what the old version was doing. This allows you to check for points the TASes can merge again. It also allows you to time strats by timing when the old version gets to a point and when the new version gets to that same point. You can paste the current time with control+t by default.
+After you have merged them, you can comment out the old movement upto the point you determined and see, if the TAS does what it is supposed to do and if it is faster.
+
+If it does not, you need to see why it does not (is it trying to jump when there is nothing to jump off of, is it dashing, whilst there is still cooldown on the dash, is it buffering actions?) and change your inputs (sometimes the later inputs as well) to make it work.
+If it does run to the end, it will update the [`ChapterTime:`](Commands#ChapterTime) to reflect the time you saved.
+
+Now to prepare for posting the file, you will want to remove the old movement you commented out, remove the breakpoints you placed (control+P) and clean up your movement (check out the style guide)
+
+Then you want to share the TAS file with others.
+> [!note]
+> If you want to post it to the CelesteTAS-Imrpovement tracker bot, you will want to add to your message: the file, and a format like:  
+> {the time you saved in frames, like -6f} {level name} {The previous time} -> {The time after your improvement} 
+> as well as a description with what you changed.  
+> Example: -46f D5A (4:46.620(16860) -> 4:45.838(16814))  
+> If the bot gets mad at you, don't panic and just do what it says. It can be pretty mean sometimes  
 
 ## Watching a TAS
 
