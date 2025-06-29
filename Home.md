@@ -10,6 +10,3 @@ Here you'll find general information about how to use CelesteTAS / Celeste Studi
 
 ## Anything else:
 Check out the pages on the sidebar or, if you have further questions, ask in #tas_general in the celeste discord.
-
-
-![Golden Berry Test](golden_berry.png)
