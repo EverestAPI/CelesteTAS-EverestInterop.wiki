@@ -121,6 +121,6 @@ You can pause / resume the TAS at any time by pressing `]` by default.
 
 All controls can be changed in the Mod Settings, see [here](Controls) for more information.
 
-In case the TAS loads into the wrong level campaign or starts performing nonsensical movement such as repeatedly dying to certain hazards, make sure that **all mods are up-to-date** and that **only required mods are enabled**.
+If the TAS loads into the wrong level campaign or starts performing nonsensical movement such as repeatedly dying to certain hazards, make sure that **all mods are up-to-date** and that **only required mods are enabled**.
 
-In case the issue persists even tho you check both of the mentioned things, try asking in the project discussion space (such as their Discord server) or ask in the [Celeste Discord](https://discord.gg/celeste) in the `#tas_general` channel.
+If the issue persists after checking both mentioned fixes, try asking in the project discussion space (such as their Discord server) or ask in the [Celeste Discord](https://discord.gg/celeste) in the `#tas_general` channel.
