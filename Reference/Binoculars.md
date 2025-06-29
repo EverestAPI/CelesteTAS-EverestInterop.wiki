@@ -1,3 +1,5 @@
+**Authors:** [Tyran](https://github.com/TyrannicalThesaurus), [Alexa](https://github.com/Alexa314), [psyGamer](https://github.com/psyGamer), [Molly](https://github.com/aqmlyn)
+
 > [!TIP]
 > If you need to know the position of an entity, you can open the Info HUD and left-click on it, while holding the Info HUD key, to track it. <br/>
 > This will show you the exact position inside the Info HUD and the pixel position as a cyan dot on the entity.

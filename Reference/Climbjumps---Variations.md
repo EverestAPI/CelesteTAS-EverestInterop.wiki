@@ -1,3 +1,5 @@
+**Authors:** [Mr. Wolf](https://github.com/MyWolfZero), [Alexa](https://github.com/Alexa314), [Kalobi](https://github.com/Kalobi), [Molly](https://github.com/aqmlyn)
+
 Climbjumps are pillars of covering vertical distances in Celeste, and they consist of pressing jump and grab while Madeline is close to a wall or grabbing said wall. 
 # Climbing
 Madeline's maximum stamina (without [overclocking](#Overclock)) is 110, and climbjumps consume 27.5 stamina, so max stamina allows for 4 climbjumps. Since jumping lasts for 12 frames before losing speed, the fastest way of climbing is:

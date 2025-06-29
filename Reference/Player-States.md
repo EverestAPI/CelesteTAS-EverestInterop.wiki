@@ -1,3 +1,5 @@
+**Authors:** [Kalobi](https://github.com/Kalobi), [Molly](https://github.com/aqmlyn)
+
 > [!NOTE]
 > This page is a work in progress. States are a very important and thus very complex part of player behavior. The descriptions are not comprehensive and can be improved.
 

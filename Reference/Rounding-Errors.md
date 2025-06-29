@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn)
+
 Many, many calculations in Celeste's code rely on code constructs designed to represent non-integer numbers. These constructs are often assigned values (literal or calculated) that they cannot exactly represent, meaning the stored values differ from the given values by very small amounts -- and subsequently, the results of any calculations using those stored values differ from what would be expected using the given values by a small amount. This difference is typically referred to as a "rounding error", and this page aims to list common sources and consequences of them.
 
 > [!NOTE]

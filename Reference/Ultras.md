@@ -1,3 +1,5 @@
+**Authors:** [Kalobi](https://github.com/Kalobi), [Molly](https://github.com/aqmlyn)
+
 Ultras are one of the main ways to gain high horizontal speed in Celeste and are therefore ubiquitous in TASes. This page aims to give a comprehensive overview of ultras and various mechanics related to them.
 
 # Mechanics

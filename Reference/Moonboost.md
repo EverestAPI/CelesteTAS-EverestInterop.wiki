@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn)
+
 "Moonboost" or "moon boost" is an umbrella term for tech that utilizes the movement of a moon block, almost always the movement caused specifically by Madeline dashing into the side of one. In RTA contexts, the term usually refers to a moonboosted demohyper. In TAS contexts, it usually refers to dashing into the side of a moon block, then multiboosting from it as it recoils from the dash.
 
 # Moonboosted Super/Demohyper

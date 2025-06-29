@@ -1,3 +1,4 @@
+**Authors:** [psyGamer](https://github.com/psyGamer)
 ## Creating your own TASes
 
 The first thing you'll have to do before starting with TASing is figuring out which level you would like to TAS.

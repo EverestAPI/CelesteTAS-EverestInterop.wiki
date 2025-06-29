@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn)
+
 "Retention tech" is a broadly applied term involving interactions with entities or other mechanics that set Madeline's speed but leave her retained speed untouched. The name seems to have been coined by [Firethief's "Retention Tech Gym"](https://gamebanana.com/mods/354620), which was the first showcase of many of these interactions.
 
 >[!NOTE]

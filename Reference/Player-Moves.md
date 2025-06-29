@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn), [bro0183](https://github.com/bro0183)
+
 This page aims to cover methods of the `Player` class that are used to move Madeline in a wide range of circumstances. For other `Player` members, see [Player States](Player-States) for the `StateMachine`, [Timer Abuse](Timer-Abuse) for various timer fields/properties, and [Holdable Movement](Holdable-Movement) for the holdable-related methods.
 
 > [!NOTE]

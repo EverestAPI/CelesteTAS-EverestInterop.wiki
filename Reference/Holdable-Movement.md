@@ -1,3 +1,5 @@
+**Authors:** [CelerityTAS](https://github.com/CelerityTAS), [Bred](https://github.com/BredBeanQueen), [Alexa](https://github.com/Alexa314), [Molly](https://github.com/aqmlyn), [bro0183](https://github.com/bro0183)
+
 # General Information
 
 ## Picking up

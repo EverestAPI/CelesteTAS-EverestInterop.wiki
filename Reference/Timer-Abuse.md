@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn)
+
 Several maneuvers in Madeline's moveset have secondary effects if certain events occur before those maneuvers' timers expire. There are many unrelated events that change Madeline's state or speed without forcibly setting some or all of her timers to 0, which expands the set of situations in which those secondary effects can be triggered. Causing this sequence of events is referred to as "timer abuse" with respect to the timer whose effects are still active after the speed- or state-changing event.
 
 Some timers' abuse is either well-defined enough or niche enough that it's classified as a specific tech or category of tech. Examples of this are [climbhop cancels](climbhop-cancel), [retention tech](retention-tech), and some applications of [jelly bumps](holdable-movement#jelly-bump), which abuse Madeline's `forceMoveXTimer`, `wallSpeedRetentionTimer`, and `gliderBoostTimer` respectively.

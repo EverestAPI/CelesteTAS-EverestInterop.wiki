@@ -1,3 +1,5 @@
+**Authors:** [Molly](https://github.com/aqmlyn)
+
 A climbhop is the interaction that occurs when Madeline climbs over the top of a ledge and "hops" to the ground above. The term "climbhop cancel" is a bit of a misnomer -- it just refers to utilizing specific effects of a climbhop for some beneficial outcome. Achieving that outcome usually involves causing a different interaction that alters Madeline's movement from the basic hop over a ledge, which may be done as simply as by [walljumping](player-moves#walljump) or [dashing](player-moves#dash) during the climbhop.
 
 # Starting a Climbhop
