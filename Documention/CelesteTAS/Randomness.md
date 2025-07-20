@@ -101,6 +101,7 @@ This is an alias for the `ah_set_seed [seed]` console command.
 ### Tile Glitcher
 
 Tile Glitchers randomly try to convert every solid tile into the target tile type, depending on if a probability check for each tile succeeds.
+At creation they are deterministically assigned to one of four frame groups, which dictates when they should start after all conditions are met. This is done with a `(Engine.FrameCounter % 4) == frameGroup` check.
 
 It uses `Calc.Random` but can be individually seeded with `SeedRandom,PandorasBox_TileGlitcher,[Seed]`.
 
