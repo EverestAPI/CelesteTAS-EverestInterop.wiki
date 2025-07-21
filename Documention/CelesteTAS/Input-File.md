@@ -71,7 +71,7 @@ Refer to the [Quick Start Guide](Quick-Start) on how to get everything set up an
 	- Example: `15,X,AL,MR`
 - `P` = Custom Button Press Modifier
 	- Format: `P(Button)`
-	- Example: `15,R,X,PA`
+	- Example: `15,R,PE` after binding `Set, CommunalHelper.DeployElytra, E` at the beginning
 	- Allows pressing modded inputs after binding them to a button with a [Set Command](Commands#Set)
 
 ## Special Inputs
