@@ -1,6 +1,3 @@
-> [!caution]
-> This article currently relies on a development version for the mentioned functionally to work!
-
 While most things in Celeste follow a deterministic set of rules on how things should behave, not everything actually does so.
 Having non-deterministic behavior in a TAS can cause various issues while trying to TAS something, or play it back afterwards.
 
