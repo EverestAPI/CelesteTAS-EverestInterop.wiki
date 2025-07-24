@@ -7,6 +7,7 @@
 - [**Commands**](Commands)
 - [**Breakpoints**](Breakpoints)
 - [**Info HUD**](Info-HUD)
+- [**Randomness**](Randomness)
 
 ## ![](assets/studio_icon.png) [Celeste Studio](Celeste-Studio)
 - [**Key Bindings**](Key-Bindings)
