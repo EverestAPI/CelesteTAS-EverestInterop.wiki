@@ -46,14 +46,14 @@ For the case of skippable cutscenes, the following snippet usually tends to work
 Now that everything is set up, you're ready to start actually writing the inputs to control the character!
 
 Unlike how some other games are TASed, where you play the game by yourself with slowdown and savestates, CelesteTAS instead requires every input to be written out explicitly.
-This might seem tedious at first, but with the way the format designed, you'll actually be able to move relativity quickly once you're a bit used to it.
+This might seem tedious at first, but with the way the format designed, you'll actually be able to move relatively quickly once you're a bit used to it.
 
 Each input line in a TAS file follows the format of `(Frames),(Actions)` where specified actions are **held down** for the amount of frames. Note that individual lines **don't** indicate separate button presses on their own, as the frame count is simply a way to avoid having to repeat oneself with the same inputs.
 For a more detailed information on how the file format works, as well as other useful inputs, such as [Breakpoints](Breakpoints) or [Commands](Commands), refer to the explanation [here](Input-File).
 
 <!-- TODO: Reference Style Guide -->
 
-Once you're done you're done with the level, you can insert a [`ChapterTime:`](Commands#ChapterTime) command at the very end of the file. It will automatically be filled in with your final time once the timer stops.
+Once you're done with the level, you can insert a [`ChapterTime:`](Commands#ChapterTime) command at the very end of the file. It will automatically be filled in with your final time once the timer stops.
 The last thing to do would be making sure the last input of the TAS is on the same frame as the timer stops and turns green.
 
 If you now want to share your TAS, simply send others the `.tas` file for them to run or record a video of it and share that alongside your inputs.
@@ -113,10 +113,10 @@ Then simply un-zip the downloaded archive and open the respective `.tas` for the
 
 Look at the top of the file for comments (any line starting with `# `) indicating special instructions on how to properly run it.
 In case you see a `console load ...` near the top, you've probably got the wrong file.
-If there isn't anything noteworthy, it's usual for project to require you to prepare a new save file with the `Begin` button being actively selected.
+If there isn't anything noteworthy, it's usual for projects to require you to prepare a new save file with the `Begin` button being actively selected.
 
-Now you're ready sit back and start the TAS by just pressing `Right Control` by default.
-Use the same hotkey the abort the TAS from continuing further.
+Now you're ready to sit back and start the TAS by just pressing `Right Control` by default.
+Use the same hotkey to abort the TAS from continuing further.
 You can pause / resume the TAS at any time by pressing `]` by default.
 
 All controls can be changed in the Mod Settings, see [here](Controls) for more information.
