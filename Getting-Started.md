@@ -49,7 +49,7 @@ Unlike how some other games are TASed, where you play the game by yourself with 
 This might seem tedious at first, but with the way the format designed, you'll actually be able to move relatively quickly once you're a bit used to it.
 
 Each input line in a TAS file follows the format of `(Frames),(Actions)` where specified actions are **held down** for the amount of frames. Note that individual lines **don't** indicate separate button presses on their own, as the frame count is simply a way to avoid having to repeat oneself with the same inputs.
-For a more detailed information on how the file format works, as well as other useful inputs, such as [Breakpoints](Breakpoints) or [Commands](Commands), refer to the explanation [here](Input-File).
+For a more detailed information on how the file format works, including a complete list of valid actions as well as other useful inputs (such as [Breakpoints](Breakpoints) or [Commands](Commands)), refer to the explanation [here](Input-File).
 
 <!-- TODO: Reference Style Guide -->
 
