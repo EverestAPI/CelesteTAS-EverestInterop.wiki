@@ -99,7 +99,7 @@ EndRepeat
 ``` 
 
 Repeats everything between `Repeat` and `EndRepeat` for the specified amount of times.  
-While nested `Repeat` commands are suppoted, it's generally not recommended to keep the TAS more readable.
+While nested `Repeat` commands are supported, it's generally not recommended to keep the TAS more readable.
 
 ### `Read`
 **Format:** `Read, File Name, Starting Label, (Optional Ending Label)`  
