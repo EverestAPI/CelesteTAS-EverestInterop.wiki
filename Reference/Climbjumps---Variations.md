@@ -1,4 +1,4 @@
-**Authors:** [Mr. Wolf](https://github.com/MyWolfZero), [Alexa](https://github.com/Alexa314), [Kalobi](https://github.com/Kalobi), [Molly](https://github.com/aqmlyn)
+**Authors:** [Mr. Wolf](https://github.com/MrWolfZero), [Alexa](https://github.com/Alexa314), [Kalobi](https://github.com/Kalobi), [Molly](https://github.com/aqmlyn)
 
 Climbjumps are pillars of covering vertical distances in Celeste, and they consist of pressing jump and grab while Madeline is close to a wall or grabbing said wall. 
 # Climbing
