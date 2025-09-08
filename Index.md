@@ -43,24 +43,25 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | bumper | | <sup>**Mapping Docs** - [Bumper](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#bumper)<br/>**celeste.ink** - [Bumper](https://celeste.ink/wiki/Bumper)</sup> |
 | bunnyhop | <sup>bunny hop, bhop</sup> | <sup>**celeste.ink** - [Bunnyhops](https://celeste.ink/wiki/Bunnyhops)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bunny Hop"</sup> |
 | camera smuggle | <sup>cuggle</sup> | |
-| cassette block | <sup>rhythm block, beat block</sup> | |
-| cassette boost | <sup>cassoost</sup> | |
-| cassette raise | <sup>cassaise</sup> | |
-| ceiling pop | <sup>cpop</sup> | |
-| challenge category | <sup>challenge categories</sup> | |
-| climb<br/><sup>[General](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/player-moves#grab) \| [`Player` State](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stclimb-1)</sup> | | |
-| [climbhop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#starting-a-climbhop) | <sup>climb hop</sup> | |
-| [climbhop cancel](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-effects) | | |
-| [climbhop entanglement](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-entanglement) | | |
-| [climbjump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations) | <sup>climb jump</sup> | |
-| cloud | <sup>blue cloud, pink cloud, fragile cloud</sup> | |
-| conveyor | <sup>wall booster, waterfall</sup> | |
-| core block | <sup>magma block, bounce block</sup> | |
-| [core hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#core-hypersuper) | <sup>core hyper, core super</sup> | |
-| core switch | | |
+| cassette block | <sup>rhythm block, beat block</sup> | <sup>**TAS Reference** - [Cassette Blocks](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.woix2rmg2r)<br/>**Mapping Docs** - [Cassette Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#cassette-block)<br/>**celeste.ink** - [Cassette Block](https://celeste.ink/wiki/Cassette_Block)</sup> |
+| cassette boost | <sup>cassoost</sup> | <sup>**celeste.ink** - [Tech § Reform Boost (Cassette Boost)](https://celeste.ink/wiki/Tech#Reform_Boost_(Cassette_Boost))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Cassette Boost"</sup> |
+| cassette raise | <sup>cassaise</sup> | <sup>**celeste.ink** - [Tech § Cassette Raise](https://celeste.ink/wiki/Tech#Cassette_Raise)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Cassette Raise"</sup> |
+| ceiling pop | <sup>cpop</sup> | <sup>**celeste.ink** - [Tech § Ceiling Pop (cpop)](https://celeste.ink/wiki/Tech#Ceiling_Pop_(cpop))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Ceiling Pop"</sup> |
+| challenge category | <sup>challenge categories</sup> | <sup>**[Celeste Challenges Discord Server](https://discord.gg/NagmRMQ)**</sup> |
+| climb<br/><sup>[General](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/player-moves#grab) \| [`Player` State](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stclimb-1)</sup> | <sup>grab</sup> | <sup>**TAS Reference** - [Grabbing](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.kknznjnvdc61)</sup> |
+| [climbhop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#starting-a-climbhop) | <sup>climb hop</sup> | <sup>**TAS Reference** - [Climbhop](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.wrw8evj8plf6)<br/>**celeste.ink** - [Tech § Climbhop](https://celeste.ink/wiki/Tech#Climbhop)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Climbhop"</sup> |
+| [climbhop cancel](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-effects) | | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Climbhop Cancel"</sup> |
+| [climbhop entanglement](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-entanglement) | | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Climbhop Entanglement"</sup> |
+| [climbjump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations) | <sup>climb jump, clump</sup> | <sup>**TAS Reference** - [Climbjumping](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.si3yj0mddk9d)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Climbjump"</sup> |
+| cloud | <sup>blue cloud, pink cloud, fragile cloud</sup> | <sup>**Mapping Docs** - [Cloud and Fragile Cloud](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#cloud-and-fragile-cloud)<br/>**celeste.ink** - [Cloud](https://celeste.ink/wiki/Cloud)</sup> |
+| conveyor | <sup>wall booster, waterfall</sup> | <sup>**Mapping Docs** - [Wall Booster / Ice Wall](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#wall-booster--ice-wall)<br/>**celeste.ink** - [Conveyor Belt](https://celeste.ink/wiki/Conveyor_Belt)</sup> |
+| core block | <sup>magma block, `BounceBlock`, bounce block</sup> | <sup>**[Lnf's `BounceBlock` Explanation](https://github.com/lnf-24/BounceBlockExplanation)**<br/>**Mapping Docs** - [Bounce Block / Core Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#bounce-block--core-block)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Core Block"</sup> |
 | core block reform | | |
 | core block windup multiboost | <sup>core windup multiboost, core block recoil multiboost, core recoil multiboost</sup> | |
-| corner correction | | |
+| [core hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#core-hypersuper) | <sup>core hyper, core super</sup> | <sup>**celeste.ink** - [Tech § Core Hyper/Super](https://celeste.ink/wiki/Tech#Core_Hyper/Super)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Core Hyper", "Core Super"</sup> |
+| core mode | <sup>hot mode, fire mode, cold mode, ice mode, core switch</sup> | |
+| core mode none | | |
+| corner correction | <sup>cornercorrect</sup> | <sup>**TAS Reference** - [Collisions in detail](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.7sw9fxb2h857)<br/>**celeste.ink** - [Tech § Corner Correction](https://celeste.ink/wiki/Tech#Corner_Correction)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Corner Correction"</sup> |
 | [cornerboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#cornerboost-cb) | <sup>corner boost, cb, cboost, cobnob</sup> | |
 | [cornerboost wallboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#cornerboost-wallboost) | <sup>cobwob</sup> | |
 | [cornerglide](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#cornerglide) | <sup>corner glide</sup> | |
@@ -141,7 +142,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | ice wall | | |
 | iceball | <sup>ice ball</sup> | |
 | [instant delayed ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#instant-delayed-ultra-and-friends) | | |
-| inventory | <sup>core inventory, dash count, Air Dashes</sup> | |
+| inventory | <sup>core inventory, core mode (inaccurate), dash count, Air Dashes</sup> | |
 | Invincibility | <sup>invincible</sup> | |
 | Jadderline | | |
 | [jelly bump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#jelly-bump) | | |
