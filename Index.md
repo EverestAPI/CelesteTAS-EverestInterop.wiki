@@ -5,6 +5,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 # Common external resources
 
+- **Everest [Mapping Docs](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation)** -- the [**Everest wiki**](https://github.com/EverestAPI/Resources/wiki) page with documentation for nearly every in-level entity in vanilla Celeste. Entries have an abundance of technical information written primarily for mappers and code modders, but often also relevant for TASing and similar applications.
 - **[celeste.ink](https://celeste.ink/wiki/Main_Page)** -- a wiki acknowledged by Celeste's developers. Information seems more focused on casual playthrough content (e.g. each character and each chapter's plot), and this focus may make it easier to find specific topics from their dedicated ["tech" page](https://celeste.ink/wiki/Tech) or [entity pages](https://celeste.ink/wiki/Entities).
 - **Celeste [TAS Reference](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk/)** -- an older document with technical information that stopped receiving updates in 2023. Suggestions are still open and it is still seen as a place for more meticulous descriptions than those typically found on this wiki.
 - **Celeste [Dictionary](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/)** -- a document with a similar goal to this page, to provide a place to search for various terms to find topics by. Its authors focus on writing their own short descriptions of each topic rather than linking to external resources.
@@ -13,35 +14,34 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 | Primary Name | Also Known As | External Resources |
 | --- | --- | --- |
-| 0-frame bunnyhop | <sup>0 frame bunnyhop, 0f bunnyhop, 0f bhop</sup> | |
+| 0-frame bunnyhop<br/><sup>[Using Holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#0-frame-hyper-landing)</sup> | <sup>0 frame bunnyhop, 0f bunnyhop, 0f bhop</sup> | |
 | 4-frame bunnyhop | <sup>4 frame bunnyhop, 4f bunnyhop, 4f bhop</sup> | |
 | 5jump | | <sup>**celeste.ink** - [Tech § 5jump](https://celeste.ink/wiki/Tech#5jump)</sup> | <!-- *maybe* we should include 6jump and 7jump in a list of common input sequences somewhere, but they don't need their own explanations -- they're just applications of other tech. and 8jump and beyond aren't even common input sequences -- every instance i've seen involves additional geometry or entities -->
 | 6-frame bunnyhop | <sup>6 frame bunnyhop, 6f bunnyhop, 6f bhop</sup> | |
 | [9-pixel gap](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#9-pixel-gap) | <sup>9 pixel gap, 9px gap, 9-px gap</sup> | |
 | archie | | <sup>**TAS Reference** - [Archie](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.spgpwedgdjum)</sup> |
 | [`AutoJump`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#jump-timer) | <sup>auto jump</sup> | |
-| [backboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#backboost) | <sup>back boost, backthrow, back throw</sup> | |
-| Badeline block | | |
-| Badeline boss | <sup>final boss</sup> | |
-| Badeline chaser | | |
-| Badeline orb | <sup>baddy orb, Badeline booster</sup> | |
-| berry | <sup>red strawberry, red berry</sup> | <sup>**celeste.ink** - [Tech § Berry Mechanics](https://celeste.ink/wiki/Tech#Berry_Mechanics)<br/>**celeste.ink** - [Collectables § Red Strawberries](https://celeste.ink/wiki/Strawberry#Red_Strawberries)</sup> |
-| berry seed | | |
-| [binoculars](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars) | <sup>watchtower, lookout</sup> | |
-| [binocular interaction storage](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-interaction-storage-bis) | <sup>bino interaction storage, binocular storage, bino storage, bis</sup> | |
-| [binocular clip](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-clips-and-bino-extensions) | <sup>bino clip</sup> | |
-| [binocular control storage](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-control-storage-bcs) | <sup>bino control storage, bcs</sup> | |
-| [binocular extension](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-clips-and-bino-extensions) | <sup>bino extension</sup> | |
-| booster | <sup>bubble, green booster, green bubble, red booster, red bubble</sup> | |
+| [backboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#backboost) | <sup>back boost, backthrow, back throw, backtoss, back toss</sup> | <sup>**celeste.ink** - [Tech § Throwable Backboost](https://celeste.ink/wiki/Tech#Throwable_Backboost_(Backboost))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "backboost"</sup> |
+| Badeline block | | <sup>**Mapping Docs** - [Moving Block / Badeline Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#moving-block--badeline-block)</sup> |
+| Badeline boss | <sup>final boss</sup> | <sup>**Mapping Docs** - [Badeline Boss](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-boss)<br/>**celeste.ink** - [Badeline Boss](https://celeste.ink/wiki/Badeline_Boss)</sup> |
+| Badeline chaser | | <sup>**Mapping Docs** - [Badeline Chaser](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-chaser)<br/>**celeste.ink** - [Badeline Chaser](https://celeste.ink/wiki/Badeline_Chaser)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Badeline Chaser"</sup> |
+| Badeline orb | <sup>baddy orb, Badeline booster, baddy booster, Badeline launch, baddy launch</sup> | <sup>**Mapping Docs** - [Badeline Boost](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-boost)<br/>**celeste.ink** - [Badeline Boosters](https://celeste.ink/wiki/Badeline_Boosters)</sup> |
+| berry | <sup>red strawberry, red berry</sup> | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Tech § Berry Mechanics](https://celeste.ink/wiki/Tech#Berry_Mechanics)<br/>**celeste.ink** - [Collectables § Red Strawberries](https://celeste.ink/wiki/Strawberry#Red_Strawberries)</sup> |
+| berry seed | | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Strawberry § Strawberry Seeds](https://celeste.ink/wiki/Strawberry#Strawberry_Seeds)</sup> |
+| [binoculars](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars) | <sup>binos, watchtower, lookout</sup> | <sup>**Mapping Docs** - [Watchtower / Binoculars](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#watchtower--binoculars)<br/>**celeste.ink** - [Binoculars](https://celeste.ink/wiki/Binoculars)</sup> |
+| [binocular clip](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-clips-and-bino-extensions) | <sup>bino clip</sup> | <sup>**celeste.ink** - [Tech § Bino Clip](https://celeste.ink/wiki/Tech#Bino_Clip)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bino Clip"</sup> |
+| [binocular control storage](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-control-storage-bcs) | <sup>bino control storage, bcs</sup> | <sup>**celeste.ink** - [Tech § Bino Control Storage](https://celeste.ink/wiki/Tech#Bino_Control_Storage)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bino Control Storage"</sup> |
+| [binocular extension](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-clips-and-bino-extensions) | <sup>bino extension</sup> | <sup>**celeste.ink** - [Tech § Bino Extensions](https://celeste.ink/wiki/Tech#Bino_Extensions)</sup> |
+| [binocular interaction storage](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-interaction-storage-bis) | <sup>bino interaction storage, binocular storage, bino storage, bis</sup> | <sup>**celeste.ink** - [Tech § Bino Interaction Storage](https://celeste.ink/wiki/Tech#Bino_Interaction_Storage)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bino Interaction Storage"</sup> |
+| booster | <sup>bubble, green booster, green bubble, red booster, red bubble</sup> | <sup>**Mapping Docs** - [Booster (Green / Red)](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#booster-green--red)<br/>**celeste.ink** - [Boosters](https://celeste.ink/wiki/Boosters)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Booster"</sup> |
 | [bounce](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#bounce) | <sup>oshiro bop, seeker bop</sup> | |
-| bounce super | <sup>oshiro super, snowball super, seeker super, iceball super, puffer super, fish super</sup> | |
+| bounce super | <sup>oshiro super, snowball super, seeker super, iceball super, puffer super, fish super</sup> | <sup>**celeste.ink** - [Tech § Fish / Iceball / Oshiro / Seeker / Snowball Jump](https://celeste.ink/wiki/Tech#Fish_/_Iceball_/_Oshiro_/_Seeker_/_Snowball_Jump)</sup> |
 | [bounce delayed ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#entitytech-ultra) | <sup>bounce dultra, oshiro dultra, snowball dultra, seeker dultra, iceball dultra, puffer dultra, fish dultra</sup> | |
 | [bounce grounded ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#entitytech-ultra) | <sup>bounce gultra, oshiro gultra, snowball gultra, seeker gultra, iceball gultra, puffer gultra, fish gultra</sup> | |
-| [bubble hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#bubble-hypersuper) | <sup> bubble hyper, bubble super, booster hyper, booster super, byper, buper </sup> | |
-| bubsdrop | | |
-| bumper | | |
-| bumper boost | | |
-| bunnyhop | <sup>bunny hop, bhop</sup> | <sup>**celeste.ink** - [Bunnyhops](https://celeste.ink/wiki/Bunnyhops)</sup> |
+| [bubble hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#bubble-hypersuper) | <sup> bubble hyper, bubble super, booster hyper, booster super, byper, buper </sup> | <sup>**celeste.ink** - [Tech § Bubble Super / Hyper](https://celeste.ink/wiki/Tech#Bubble_Super_/_Hyper)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bubble Super/Hyper"</sup> |
+| bubsdrop | | <sup>**celeste.ink** - [Tech § Bubsdrop](https://celeste.ink/wiki/Tech#Bubsdrop)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bubsdrop"</sup> |
+| bumper | | <sup>**Mapping Docs** - [Bumper](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#bumper)<br/>**celeste.ink** - [Bumper](https://celeste.ink/wiki/Bumper)</sup> |
+| bunnyhop | <sup>bunny hop, bhop</sup> | <sup>**celeste.ink** - [Bunnyhops](https://celeste.ink/wiki/Bunnyhops)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bunny Hop"</sup> |
 | camera smuggle | <sup>cuggle</sup> | |
 | cassette block | <sup>rhythm block, beat block</sup> | |
 | cassette boost | <sup>cassoost</sup> | |
@@ -54,7 +54,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [climbhop entanglement](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-entanglement) | | |
 | [climbjump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations) | <sup>climb jump</sup> | |
 | cloud | <sup>blue cloud, pink cloud, fragile cloud</sup> | |
-| conveyor | <sup>waterfall</sup> | |
+| conveyor | <sup>wall booster, waterfall</sup> | |
 | core block | <sup>magma block, bounce block</sup> | |
 | [core hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#core-hypersuper) | <sup>core hyper, core super</sup> | |
 | core switch | | |
@@ -146,7 +146,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | Jadderline | | |
 | [jelly bump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#jelly-bump) | | |
 | [jelly ladder](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#jelly-ladder) | <sup>jadder</sup> | |
-| [jellyfish](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#instance-specific-behavior) | <sup>jelly</sup> | |
+| [jellyfish](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#instance-specific-behavior) | <sup>jelly, glider</sup> | |
 | jellyvator | | |
 | [jump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#jump) | | |
 | [jump timer abuse](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#jump-timer-abuse) | <sup>jta</sup> | |
@@ -158,6 +158,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | key | | |
 | key cycle | | |
 | koralclip | <sup>koral clip</sup> | |
+| launch boost | <sup>`ExplodeLaunch`, bumper boost, puffer boost, fish boost, foost, explosion boost</sup> | <sup>**celeste.ink** - [Tech § Explosion Boost](https://celeste.ink/wiki/Tech#Explosion_Boost)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bumper Boost", "Puffer Boost"</sup> |
 | [launch dash redirect](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#launch-dash-redirect) | | |
 | lava barrier | <sup>fire barrier, ice barrier</sup> | |
 | lava hyper/super | <sup>lava hyper, lava super</sup> | |
@@ -224,32 +225,32 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | squish refill | | |
 | stamina | | |
 | [staminaless climb](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#staminaless-climb) | <sup>no stamina climb</sup> | |
-| [StAttract](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stattract-22) | | |
-| [StBirdDashTutorial](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stbirddashtutorial-16) | <sup>dash tutorial, prologue cutscene</sup> | |
-| [StBoost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stboost-4) | | |
-| [StCassetteFly](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stcassettefly-21) | <sup>bubbled, return bubble, cassette bubble, key bubble</sup> | |
-| [StClimb](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stclimb-1) | <sup>climb state</sup> | |
-| [StDash](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdash-2) | <sup>dash state</sup> | |
-| [StDreamDash](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdreamdash-9) | | |
-| [StDummy](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdummy-11) | <sup>dummy state</sup> | |
-| [StFlingBird](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stflingbird-24) | <sup>bird fling, bird launch, bird throw, bird toss</sup> | |
-| [StFrozen](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stfrozen-17) | | |
-| [StHitSquash](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#sthitsquash-6) | <sup>hit squash</sup> | |
-| [StIntroJump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrojump-13) | <sup>orb landing</sup> | |
-| [StIntroMoonJump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintromoonjump-23) | | |
-| [StIntroRespawn](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrorespawn-14) | <sup>respawn animation</sup> | |
-| [StIntroThinkForABit](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrothinkforabit-25) | | |
-| [StIntroWakeUp](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrowakeup-15) | <sup>wakeup animation</sup> | |
-| [StIntroWalk](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrowalk-12) | <sup>intro walk, walk in, walkin</sup> | |
-| [StLaunch](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stlaunch-7) | <sup>launch state</sup> | |
-| [StNormal](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stnormal-0) | <sup>normal state</sup> | |
-| [StPickup](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stpickup-8) | <sup>pickup state, pickup animation, pickup frames</sup> | |
-| [StRedDash](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#streddash-5) | | |
-| [StReflectionFall](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#streflectionfall-18) | | |
-| [StStarFly](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#ststarfly-19) | <sup>feather state</sup> | |
-| [StSummitLaunch](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stsummitlaunch-10) | | |
-| [StSwim](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stswim-3) | <sup>swim state</sup> | |
-| [StTempleFall](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#sttemplefall-20) | | |
+| [`StAttract`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stattract-22) | | |
+| [`StBirdDashTutorial`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stbirddashtutorial-16) | <sup>dash tutorial, prologue cutscene</sup> | |
+| [`StBoost`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stboost-4) | | |
+| [`StCassetteFly`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stcassettefly-21) | <sup>bubbled, return bubble, cassette bubble, key bubble</sup> | |
+| [`StClimb`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stclimb-1) | <sup>climb state</sup> | |
+| [`StDash`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdash-2) | <sup>dash state</sup> | |
+| [`StDreamDash`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdreamdash-9) | | |
+| [`StDummy`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stdummy-11) | <sup>dummy state</sup> | |
+| [`StFlingBird`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stflingbird-24) | <sup>bird fling, bird launch, bird throw, bird toss</sup> | |
+| [`StFrozen`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stfrozen-17) | | |
+| [`StHitSquash`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#sthitsquash-6) | <sup>hit squash</sup> | |
+| [`StIntroJump`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrojump-13) | <sup>orb landing</sup> | |
+| [`StIntroMoonJump`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintromoonjump-23) | | |
+| [`StIntroRespawn`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrorespawn-14) | <sup>respawn animation</sup> | |
+| [`StIntroThinkForABit`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrothinkforabit-25) | | |
+| [`StIntroWakeUp`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrowakeup-15) | <sup>wakeup animation</sup> | |
+| [`StIntroWalk`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stintrowalk-12) | <sup>intro walk, walk in, walkin</sup> | |
+| [`StLaunch`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stlaunch-7) | <sup>launch state</sup> | |
+| [`StNormal`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stnormal-0) | <sup>normal state</sup> | |
+| [`StPickup`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stpickup-8) | <sup>pickup state, pickup animation, pickup frames</sup> | |
+| [`StRedDash`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#streddash-5) | | |
+| [`StReflectionFall`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#streflectionfall-18) | | |
+| [`StStarFly`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#ststarfly-19) | <sup>feather state</sup> | |
+| [`StSummitLaunch`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stsummitlaunch-10) | | |
+| [`StSwim`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stswim-3) | <sup>swim state</sup> | |
+| [`StTempleFall`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#sttemplefall-20) | | |
 | stunning | <sup>hazard stunning, spinner stunning</sup> | |
 | subpixel position | <sup>subpixels, subpx</sup> | |
 | summit flag | <sup>summit checkpoint</sup> | |
@@ -268,6 +269,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras) | | |
 | [ultrahop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#ultrahops) | <sup>ultra hop</sup> | |
 | undemo | | |
+| wall slide | | <sup>**TAS Reference** - [Wall Sliding](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.1z7mhj4drehq) </sup> |
 | [wallboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#wallboost) | <sup>wall boost, wb, wboost, woost</sup> | |
 | [wallbounce](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#wallbounce) | <sup>wall bounce, wb, wbounce, wounce, super wall jump, super walljump</sup> | |
 | [walljump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#walljump) | <sup>wall jump</sup> | |
@@ -280,4 +282,4 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | winged berry | <sup>winged strawberry</sup> | |
 | winged golden berry | <sup>dashless berry, dashless golden berry</sup> | |
 | yump | | |
-| zip mover | <sup>traffic block</sup> | |
+| zip mover | <sup>zipper, traffic block</sup> | |
