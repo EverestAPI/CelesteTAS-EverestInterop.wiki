@@ -1,5 +1,6 @@
 *Contributors:* [Molly](https://github.com/aqmlyn)
-<br/>When you edit this page, feel free to add your name to the list above!
+<br/>*When you edit this page (only requires a [GitHub account](https://github.com/join)), feel free to add a display name to the list above!<br/><sup>(Our [revision histories](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Index/_history) are inaccurate -- changes aren't shown if they were made before the [Getting Started](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Getting-Started) guide was added.)</sup>*
+<hr/>
 
 The CelesteTAS wiki is and will likely forever remain a work in progress! We'll probably never know everything there is to know about Celeste, and what we do know may be linked non-intuitively, may be lacking information useful in non-TASing contexts, or may not yet be written anywhere on this wiki. The list below is an attempt to alleviate these limitations by providing many synonyms by which a topic may be referred to, links to where they have been written about on this wiki, and external links to other places where they've been written about.
 
@@ -10,26 +11,27 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 - **Celeste [TAS Reference](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk/)** -- an older document with technical information that stopped receiving updates in 2023. Suggestions are still open and it is still seen as a place for more meticulous descriptions than those typically found on this wiki.
 - **Celeste [Dictionary](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/)** -- a document with a similar goal to this page, to provide a place to search for various terms to find topics from a long list. Its authors focus on writing their own short descriptions of each topic rather than linking to external resources.
 
-# Index
+# Vanilla Index
 
 | Primary Name | Also Known As | External Resources |
 | --- | --- | --- |
 | 0-frame bunnyhop<br/><sup>[Using Holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#0-frame-hyper-landing)</sup> | <sup>0 frame bunnyhop, 0f bunnyhop, 0f bhop</sup> | |
+| 360 Dashing | | <sup>**celeste.ink** - [Variant Mode § 360 Dashing](https://celeste.ink/wiki/Variant_Mode#360_Dashing)</sup> |
 | 4-frame bunnyhop | <sup>4 frame bunnyhop, 4f bunnyhop, 4f bhop</sup> | |
-| 5jump | | <sup>**celeste.ink** - [Tech § 5jump](https://celeste.ink/wiki/Tech#5jump)</sup> | <!-- *maybe* we should include 6jump and 7jump in a list of common input sequences somewhere, but they don't need their own explanations -- they're just applications of other tech. and 8jump and beyond aren't even common input sequences -- every instance i've seen involves additional geometry or entities -->
+| 5jump | | <sup>**celeste.ink** - [Tech § 5jump](https://celeste.ink/wiki/Tech#5jump)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "5jump" </sup> | <!-- *maybe* we should include 6jump and 7jump in a list of common input sequences somewhere, but they don't need their own explanations -- they're just applications of other tech. and 8jump and beyond aren't even common input sequences -- every instance i've seen involves additional geometry or entities -->
 | 6-frame bunnyhop | <sup>6 frame bunnyhop, 6f bunnyhop, 6f bhop</sup> | |
 | [9-pixel gap](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#9-pixel-gap) | <sup>9 pixel gap, 9px gap, 9-px gap</sup> | |
 | actor | | |
 | analogue input<br/><sup>[TAS file](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Input-File) \| [`AnalogueMode`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Commands#analogmode)</sup> | <sup>analog input, analogue angles, analog angles</sup> | <sup>[**ConsistencyTracker Analog Info**](https://github.com/viddie/ConsistencyTrackerMod/blob/main/PhysicsLog/AnalogInfo/analog.md)</sup> |
 | archie | | <sup>**TAS Reference** - [Archie](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.spgpwedgdjum)<br/>**celeste.ink** - [Tech § Archie](https://celeste.ink/wiki/Tech#Archie)</sup> |
 | [`AutoJump`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#jump-timer) | <sup>auto jump</sup> | <sup>**TAS Reference** - [Autojumps](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.tppazdqvz12c)</sup> |
-| [backboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#backboost) | <sup>back boost, backthrow, back throw, backtoss, back toss</sup> | <sup>**celeste.ink** - [Tech § Throwable Backboost](https://celeste.ink/wiki/Tech#Throwable_Backboost_(Backboost))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "backboost"</sup> |
+| [backboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#backboost) | <sup>back boost, backthrow, back throw, backtoss, back toss</sup> | <sup>**TAS Reference** - [Holdables](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.up886oi5shxn)<br/>**celeste.ink** - [Tech § Throwable Backboost](https://celeste.ink/wiki/Tech#Throwable_Backboost_(Backboost))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Backboost"</sup> |
 | Badeline block | | <sup>**Mapping Docs** - [Moving Block / Badeline Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#moving-block--badeline-block)</sup> |
 | Badeline boss | <sup>final boss</sup> | <sup>**Mapping Docs** - [Badeline Boss](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-boss)<br/>**celeste.ink** - [Badeline Boss](https://celeste.ink/wiki/Badeline_Boss)</sup> |
 | Badeline chaser | | <sup>**TAS Reference** - [Badeline (Chase)](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.xu96a26itqx6)<br/>**Mapping Docs** - [Badeline Chaser](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-chaser)<br/>**celeste.ink** - [Badeline Chaser](https://celeste.ink/wiki/Badeline_Chaser)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Badeline Chaser"</sup> |
 | Badeline orb | <sup>baddy orb, Badeline booster, baddy booster, Badeline launch, baddy launch</sup> | <sup>**Mapping Docs** - [Badeline Boost](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#badeline-boost)<br/>**celeste.ink** - [Badeline Boosters](https://celeste.ink/wiki/Badeline_Boosters)</sup> |
-| berry | <sup>red strawberry, red berry</sup> | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Tech § Berry Mechanics](https://celeste.ink/wiki/Tech#Berry_Mechanics)<br/>**celeste.ink** - [Collectables § Red Strawberries](https://celeste.ink/wiki/Strawberry#Red_Strawberries)</sup> |
-| berry seed | | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Strawberry § Strawberry Seeds](https://celeste.ink/wiki/Strawberry#Strawberry_Seeds)</sup> |
+| berry | <sup>red strawberry, red berry</sup> | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Tech § Berry Mechanics](https://celeste.ink/wiki/Tech#Berry_Mechanics), [Collectables § Red Strawberries](https://celeste.ink/wiki/Strawberry#Red_Strawberries)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Strawberry", "Red Strawberry"</sup> |
+| berry seed | | <sup>**Mapping Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Strawberry § Strawberry Seeds](https://celeste.ink/wiki/Strawberry#Strawberry_Seeds)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Seeded Strawberry"</sup> |
 | [binoculars](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars) | <sup>binos, watchtower, lookout</sup> | <sup>**Mapping Docs** - [Watchtower / Binoculars](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#watchtower--binoculars)<br/>**celeste.ink** - [Binoculars](https://celeste.ink/wiki/Binoculars)</sup> |
 | [binocular clip](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-clips-and-bino-extensions) | <sup>bino clip</sup> | <sup>**celeste.ink** - [Tech § Bino Clip](https://celeste.ink/wiki/Tech#Bino_Clip)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bino Clip"</sup> |
 | [binocular control storage](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Binoculars#bino-control-storage-bcs) | <sup>bino control storage, bcs</sup> | <sup>**celeste.ink** - [Tech § Bino Control Storage](https://celeste.ink/wiki/Tech#Bino_Control_Storage)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bino Control Storage"</sup> |
@@ -48,6 +50,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | cassette block | <sup>rhythm block, beat block</sup> | <sup>**TAS Reference** - [Cassette Blocks](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.woix2rmg2r)<br/>**Mapping Docs** - [Cassette Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#cassette-block)<br/>**celeste.ink** - [Cassette Block](https://celeste.ink/wiki/Cassette_Block)</sup> |
 | cassette boost | <sup>cassoost</sup> | <sup>**celeste.ink** - [Tech § Reform Boost (Cassette Boost)](https://celeste.ink/wiki/Tech#Reform_Boost_(Cassette_Boost))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Cassette Boost"</sup> |
 | cassette raise | <sup>cassaise</sup> | <sup>**celeste.ink** - [Tech § Cassette Raise](https://celeste.ink/wiki/Tech#Cassette_Raise)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Cassette Raise"</sup> |
+| ceiling landing | ceiling jump, ceiling hyper, ceiling super | |
 | ceiling pop | <sup>cpop</sup> | <sup>**celeste.ink** - [Tech § Ceiling Pop (cpop)](https://celeste.ink/wiki/Tech#Ceiling_Pop_(cpop))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Ceiling Pop"</sup> |
 | challenge category | <sup>challenge categories</sup> | <sup>**[Celeste Challenges Discord Server](https://discord.gg/NagmRMQ)**</sup> |
 | climb<br/><sup>[General](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/player-moves#grab) \| [`Player` State](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stclimb-1)</sup> | <sup>grab</sup> | <sup>**TAS Reference** - [Grabbing](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.kknznjnvdc61)</sup> |
@@ -101,52 +104,55 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [dream hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#dream-hypersuper) | <sup>dream hyper, dream super, dyper, dryper, duper, druper</sup> | <sup>**celeste.ink** - [Dream tech § Dream Hypers](https://celeste.ink/wiki/Dream_tech#Dream_Hypers)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Dream Hyper/Super"</sup> |
 | dream jump | | <sup>**celeste.ink** - [Dream tech § Dream Jumps](https://celeste.ink/wiki/Dream_tech#Dream_Jumps)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Dream Jump"</sup> |
 | dream smuggle | | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Dream Smuggle"</sup> |
-| [drift](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#timeactive) | <sup>hazard drift, spinner drift, hazard chromodynamics</sup> | <sup>[**On Hazard Cycles**](https://docs.google.com/document/d/1vjaYgPMqegHzCmgs1baUzxxZWkDI6Ko0)</sup> |
 | dummy fall | <sup>cutscene fall</sup> | |
 | dummy fly | <sup>cutscene fly</sup> | |
 | dust bunny <!-- separate topic bc Collidable works differently than for spinners, which is very relevant for TAS --> | <sup>dustbunny, dust sprite</sup> | <sup>**Mapping Docs** - [Crystal Spinner / Dust Bunny](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#crystal-spinner--dust-bunny)<br/>**celeste.ink** - [Dust Bunnies](https://celeste.ink/wiki/Dust_Bunnies)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Dust Bunny"</sup> |
 | entity | | |
-| extended hyper/super | <sup>extension, extended hyper, extended super, extended wavedash, extended dash, ext hyper, ext super</sup> | <sup>**celeste.ink** - [Tech § Extended Dashes](https://celeste.ink/wiki/Tech#Extended_Dashes)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Extended Super/Hyper"</sup> |
+| entity duplication | | |
+| entity tag | | |
+| extended dash | <sup>extension, extended hyper, extended super, extended wavedash, ext hyper, ext super</sup> | <sup>**celeste.ink** - [Tech § Extended Dashes](https://celeste.ink/wiki/Tech#Extended_Dashes)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Extended Super/Hyper"</sup> |
 | fake heart refill | <sup>remote refill, bluetooth refill, blefill</sup> | |
-| falling block | | |
-| fastfall | <sup>fast fall</sup> | |
-| feather | | |
-| featherboost | <sup>feather boost</sup> | |
-| Featherline | | |
-| feather bounce | | |
-| feather clip | | |
-| feather hitbox preservation | <sup>fhp</sup> | |
-| feather super | <sup>fuper</sup> | |
-| fling bird<br/><sup>[`Player` State](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stflingbird-24)</sup> | | |
-| float imprecision<br/><sup>[Imprecision](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#imprecision) \| [Floats](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#float)</sup> | <sup>IEEE754</sup> | |
-| [ForceMoveX](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-entanglement) | <sup>force move, ForceMoveN</sup> | |
-| freeze frames | | |
-| friction | | |
-| golden berry | <sup>deathless berry</sup> | <sup>**celeste.ink** - [Golden Strawberries](https://celeste.ink/wiki/Golden_Strawberries)</sup> |
-| [ground jump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/player-moves#ground-jump) | | |
-| [grounded ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#grounded-ultras) | <sup>gultra</sup> | |
-| grounded ultra cancel<br/><sup>[General](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#cancelling-the-dash) \| [Using Holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#grounded-ultra-cancel)</sup> | <sup>gultra cancel</sup> | |
-| [grounded wallboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#grounded-wallboost) | <sup>gwoost</sup> | |
-| [half-stamina climb](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#half-stamina-climb-hsc) | <sup>half stamina climb, hsc</sup> | |
-| [hands-free holding](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#hands-free-holding) | <sup>freeze frame ungrab, grabless grab, extra ball tech</sup> | |
+| falling block | | <sup>**Mapping Docs** - [Falling Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#falling-block)</sup> |
+| fastfall | <sup>fast fall</sup> | <sup>**TAS Reference** - [Falling and Fastfalling](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.2qqmnvk46o1r)<br/>**celeste.ink** - [Tech § Fastfalling](https://celeste.ink/wiki/Tech#Fastfalling_(Fastfall))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Fast Fall"</sup> |
+| feather | | <sup>**TAS Reference** - [Feathers](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.7ijew7f24jpc)<br/>**Mapping Docs** - [Feather](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#feather)<br/>**celeste.ink** - [Feather](https://celeste.ink/wiki/Feather)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Feather"</sup> |
+| featherboost | <sup>feather boost</sup> | <sup>**TAS Reference** - [Feathers](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.7ijew7f24jpc)<br/>**celeste.ink** - [Tech § Featherboost](https://celeste.ink/wiki/Tech#Featherboost)</sup> |
+| Featherline | | <sup>[**Original Help Text**](https://github.com/ella-TAS/featherline/blob/main/help.txt)<br/>[**Studio Integration**](https://github.com/SomeoneSom/Featherline_StudioV3)</sup> |
+| feather bounce | <sup>featherbounce, feather bump, featherbump</sup> | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Feather Bounce"</sup> |
+| feather clip | <sup>featherclip</sup> | <sup>**celeste.ink** - [Tech § Feather Clip](https://celeste.ink/wiki/Tech#Feather_Clip)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Feather Clip"</sup> |
+| feather hitbox preservation | <sup>fhp</sup> | <sup>[**Feather Hitbox Preservation Gym**](https://gamebanana.com/mods/517062)<br/>**celeste.ink** - [Tech § Feather Hitbox Preservation](https://celeste.ink/wiki/Tech#Feather_Hitbox_Preservation)</sup> |
+| feather super | <sup>fuper</sup> | <sup>**celeste.ink** - [Tech § Feather Super](https://celeste.ink/wiki/Tech#Feather_Super)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Feather Super"</sup> |
+| fling bird<br/><sup>[`Player` State](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States#stflingbird-24)</sup> | | <sup>**celeste.ink** - [Bird § Appearance in Farewell](https://celeste.ink/wiki/Bird#Appearance_in_Farewell)</sup> |
+| float imprecision<br/><sup>[Imprecision](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#imprecision) \| [Floats](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#float)</sup> | <sup>floating point imprecision, IEEE 754 2019</sup> | <sup>[**Float Exposed**](https://float.exposed/0x3e2aaaab) |
+| [`ForceMoveX`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbhop-Cancel#climbhop-entanglement) | <sup>force move, ForceMoveN</sup> | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "ForceMoveX", "Forced x"</sup> |
+| freeze frames | <sup>ff, `Celeste.Freeze`</sup> | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Freeze Frame"</sup> |
+| friction | | <sup>**TAS Reference** - Horizontal movement [on ground](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.vr60wzpdjz6c), [in the air](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.ibv6w5tfgmde)</sup> |
+| golden berry | <sup>deathless berry</sup> | <sup>**Mapping Docs** - [Golden Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#golden-strawberry)<br/>**celeste.ink** - [Golden Strawberries](https://celeste.ink/wiki/Golden_Strawberries)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Golden Strawberry"</sup> |
+| [ground jump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/player-moves#ground-jump) | | <sup>**TAS Reference** - [Jumping](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.jeb9cokxmea)</sup> |
+| [grounded ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#grounded-ultras) | <sup>gultra</sup> | <sup>**TAS Reference** - [Ultras](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.uek8ozip7134)<br/>**celeste.ink** - [Ultradashes § Grounded Ultras (Gultras)](https://celeste.ink/wiki/Ultradashes#Grounded_Ultras_(Gultras))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Grounded Ultra"</sup> |
+| grounded ultra cancel<br/><sup>[General](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#cancelling-the-dash) \| [Using Holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#grounded-ultra-cancel)</sup> | <sup>gultra cancel</sup> | <sup>**celeste.ink** - [Ultradashes § Grounded Ultra Cancel](https://celeste.ink/wiki/Ultradashes#Grounded_Ultra_Cancel) |
+| [grounded wallboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#grounded-wallboost) | <sup>gwoost</sup> | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Grounded Wallboost"</sup> |
+| [half-stamina climb](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#half-stamina-climb-hsc) | <sup>half stamina climb, hsc</sup> | <sup>**TAS Reference** - [Climbing walls](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.l4zm7dlkrzgd)<br/>**celeste.ink** - [Tech § Half Stamina Climbing](https://celeste.ink/wiki/Tech#Half_Stamina_Climbing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Half Stamina Climb"</sup> |
+| [hands-free holding](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#hands-free-holding) | <sup>freeze frame ungrab, ff ungrab, grabless grab, extra ball tech</sup> | <sup>**celeste.ink** - [Tech § Holdable Dash Smuggle (From bumpers)](https://celeste.ink/wiki/Tech#Holdable_Dash_Smuggle_(From_bumpers))<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Boost Holdable Storage"</sup> |
 | hazard cycles | <sup>spinner cycles, lightning cycles</sup> | |
-| heart | <sup>crystal heart</sup> | |
-| heart gate | <sup>heart door</sup> | |
-| [heart ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#heart-ultra) | <sup>hultra</sup> | |
-| [heavy holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#light-vs-heavy) | | |
-| hiccup | | |
-| [holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement) | <sup>throwable</sup> | |
+| heart | <sup>crystal heart</sup> | <sup>**Mapping Docs** - [Crystal Heart](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#crystal-heart)<br/>**celeste.ink** - [Crystal Heart](https://celeste.ink/wiki/Crystal_Heart)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Crystal Heart"</sup> |
+| heart gate | <sup>heart door</sup> | <sup>**Mapping Docs** - [Heart Door](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#heart-door)<br/>**celeste.ink** - [Heart Door](https://celeste.ink/wiki/Heart_Door)</sup> |
+| [heart ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#heart-ultra) | <sup>hultra</sup> | <sup>**celeste.ink** - [Tech § Heart Ultras](https://celeste.ink/wiki/Tech#Heart_Ultras)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Heart Ultra"</sup> |
+| [heavy holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#light-vs-heavy) | | <sup>**TAS Reference** - [Holdables](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.up886oi5shxn)</sup> |
+| hiccup | | <sup>**celeste.ink** - [Variant Mode § Hiccups](https://celeste.ink/wiki/Variant_Mode#Hiccups)</sup> |
+| [holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement) | <sup>carryable, throwable</sup> | <sup>**TAS Reference** - [Holdables](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.up886oi5shxn)</sup> |
 | [holdable dream hyper](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#holdable-dream-hyper) | <sup>Theo hyper</sup> | |
 | [holdable dream smuggle](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#dream-smuggles) | | |
 | [holdable persistence](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#holdable-persistence) | <sup>holdable duplication, holdable dupe, holdable duping</sup> | |
-| holdable regrab | | |
+| holdable regrab | <sup>holdable lift, holdable hover, throwable hover</sup> | <sup>**celeste.ink** - [Tech § Theo/Jelly Regrabs](https://celeste.ink/wiki/Tech#Theo/Jelly_Regrabs)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Jelly Regrab"</sup> |
 | holdable smuggle | | |
-| [hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#super-and-hyper) | <sup>hyper, super</sup> | |
-| hyper bunnyhop | <sup>hyper bhop, hbhop</sup> | |
+| holdable vator | <sup>jellyvator, Theovator</sup> | <sup>**celeste.ink** - [Vators](https://celeste.ink/wiki/Vators)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Jellyvator"</sup> |
+| [hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#super-and-hyper) | <sup>hyper, hyper dash, hyperdash, super, super dash, superdash, dashjump, dash jump</sup> | <sup>**TAS Reference** - [Supers and Hypers](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.1jqmgqa6rxc1)<br/>**celeste.ink** - [Hyperdashes](https://celeste.ink/wiki/Hyperdashes), [Superdashes](https://celeste.ink/wiki/Superdashes)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Hyper Dash", "Super Dash"</sup> |
+| hyper bunnyhop | <sup>hyper bhop, hbhop</sup> | <sup>**celeste.ink** - [Bunnyhops § Hyper bunnyhop](https://celeste.ink/wiki/Bunnyhops#Hyper_bunnyhop)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Hyper Bunny Hop"</sup> |
 | ice block | | |
 | ice wall | | |
 | iceball | <sup>ice ball</sup> | |
 | [instant delayed ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#instant-delayed-ultra-and-friends) | | |
+| instant hyper/super | <sup>instant hyper, instant super, short hyper, short super</sup> | |
 | inventory | <sup>core inventory, core mode (inaccurate), dash count, Air Dashes</sup> | |
 | Invincibility | <sup>invincible</sup> | |
 | Jadderline | | |
@@ -167,13 +173,13 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | launch boost | <sup>`ExplodeLaunch`, bumper boost, puffer boost, fish boost, foost, explosion boost</sup> | <sup>**celeste.ink** - [Tech § Explosion Boost](https://celeste.ink/wiki/Tech#Explosion_Boost)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Bumper Boost", "Puffer Boost"</sup> |
 | [launch dash redirect](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#launch-dash-redirect) | | |
 | lava barrier | <sup>fire barrier, ice barrier</sup> | |
-| lava hyper/super | <sup>lava hyper, lava super</sup> | |
+| lava landing | <sup>lava ground jump, lava hyper, lava super</sup> | |
 | lava neutral | | |
 | lava walljump | <sup>lava wallkick, lava kick</sup> | |
 | lava wallbounce | | |
 | [light holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#light-vs-heavy) | | |
 | lightning | <sup>electricity</sup> | |
-| liftboost | | |
+| liftboost | <sup>`liftSpeed`, delayed block boost, delayed blockboost, delayed dbb, momentum carry</sup> | |
 | [medboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#medboost) | | |
 | moon block | <sup>FloatySpaceBlock, floaty space block</sup> | |
 | moon spring boost | <sup>spoonboost</sup> | |
@@ -182,7 +188,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [moonboosted hyper/super](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Moonboost#moonboosted-superdemohyper) | <sup>moonboosted hyper, moonboosted super</sup> | |
 | move block | <sup>autoscroller</sup> | |
 | move block reform | | |
-| multiboost | | |
+| multiboost | <sup>double block boost, double blockboost, dbb</sup> | |
 | [neutral](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#neutral) | | |
 | neutral reverse cornerboost | <sup>neutral rcb, nrcb</sup> | |
 | order of operations | <sup>OoO</sup> | |
@@ -200,8 +206,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [retained speed](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#retained-speed) | | |
 | [retention tech](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#related-terminology) | | |
 | [reverse cornerboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#reverse-cornerboost-rcb) | <sup>rcb</sup> | |
-| reverse hyper/super | <sup>reverse hyper, reverse super</sup> | |
-| reverse wavedash | | |
+| reverse dash | <sup>reverse hyper, reverse super, reverse wavedash</sup> | |
 | roboboost | <sup>mb6fbhsphdrcb</sup> | |
 | [roof ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#roof-ultra) | <sup>roofclip, roof clip</sup> | |
 | room | <sup>screen, level</sup> | |
@@ -228,6 +233,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [spiked wallbounce](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Timer-Abuse#spiked-wallbounce) | | |
 | spikes | | |
 | spinner | | |
+| spinner landing | | |
 | spring | | |
 | squish refill | | |
 | stamina | | |
@@ -266,8 +272,9 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | swap block | | |
 | swap block dash grab | | |
 | [Theo crystal](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#instance-specific-behavior) | | |
-| [TimeActive](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#timeactive) | | |
-| TimeActive freeze | <sup>hazard freeze, spinner freeze</sup> | |
+| [`TimeActive`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#timeactive) | | |
+| [`TimeActive` drift](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Rounding-Errors#timeactive) | <sup>hazard drift, spinner drift, hazard chromodynamics</sup> | <sup>[**SPIN Theory Data**](https://github.com/Popax21/SPIN-PA/blob/main/docs/Celeste%20Spinner%20Analysis%20-%20the%20SPIN%20theory.md#appendix-some-data)<br/>[**On Hazard Cycles**](https://docs.google.com/document/d/1vjaYgPMqegHzCmgs1baUzxxZWkDI6Ko0)</sup> |
+| `TimeActive` freeze | <sup>hazard freeze, spinner freeze</sup> | |
 | TimeRate | <sup>time rate, Game Speed, slowdown</sup> | |
 | track platform | <sup>moving platform</sup> | |
 | track spinner | <sup>temple blade, starblade, starfish</sup> | |
@@ -278,7 +285,8 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | [ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras) | | |
 | [ultrahop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#ultrahops) | <sup>ultra hop</sup> | |
 | undemo | <sup>omed</sup> | |
-| wall slide | | <sup>**TAS Reference** - [Wall Sliding](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.1z7mhj4drehq) </sup> |
+| wall landing | <sup>wall coyote, wall hyper, wall super</sup> | |
+| wall slide | <sup>wallslide</sup> | <sup>**TAS Reference** - [Wall Sliding](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.1z7mhj4drehq) </sup> |
 | [wallboost](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Climbjumps---Variations#wallboost) | <sup>wall boost, wb, wboost, woost</sup> | |
 | [wallbounce](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#wallbounce) | <sup>wall bounce, wb, wbounce, wounce, super wall jump, super walljump</sup> | |
 | [walljump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#walljump) | <sup>wall jump, wallkick, wall kick</sup> | |
