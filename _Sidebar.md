@@ -35,9 +35,17 @@
 - [**Timer Abuse**](Timer-Abuse)
 
 ## Entity Interactions
+
+### Vanilla
 - [**Binoculars**](Binoculars)
 - [**Holdable Movement**](Holdable-Movement)
 - [**Moonboost**](Moonboost)
+
+### Communal Helper
+- [**Melvin**](Melvin)
+
+### Frost Helper
+- [**Held Dash Refill**](Held-Dash-Refill)
 
 # Community
 - [**Community Projects**](Community-Projects)
