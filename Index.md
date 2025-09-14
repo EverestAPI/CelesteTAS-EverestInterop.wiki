@@ -293,12 +293,14 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 | Topic | External Resources |
 | --- | --- |
-| "360 Dashing" | <sup>**celeste.ink** - [Variant Mode § 360 Dashing](https://celeste.ink/wiki/Variant_Mode#360_Dashing)</sup> |
-| "[delayed Theo transition](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#delayed-theo-transition)" <br/><sub><i>AKA: Theo transition infinite speed, gsbttuhbwrtsbdrptnddrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdruragia3fwan</i></sub> | |
+| "360 Dashing" | <sup>**celeste.ink** - [Variant Mode § 360 Dashing](https://celeste.ink/wiki/Variant_Mode#360_Dashing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "360 Dashing"</sup> |
+| "[delayed Theo transition](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#delayed-theo-transition)" <br/><sub><i>AKA: "Theo transition infinite speed", "gsbttuhbwrtsbdrptnddrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdruragia3fwan"</i></sub> | |
 | "[double ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#double-ultras)" | |
-| "hiccup" | <sup>**celeste.ink** - [Variant Mode § Hiccups](https://celeste.ink/wiki/Variant_Mode#Hiccups)</sup> |
+| "Hiccups" | <sup>**celeste.ink** - [Variant Mode § Hiccups](https://celeste.ink/wiki/Variant_Mode#Hiccups)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Hiccups"</sup> |
 | "Invincibility" <br/><sub><i>AKA: "invincible"</i></sub> | <sup>**celeste.ink** - [Assist Mode § Invincibility](https://celeste.ink/wiki/Assist_Mode#Invincibility)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Invincibility"</sup> |
-| "[superdash](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash)" <br/><sub><i>AKA: "Super Dashing"</i></sub> | <sup>**celeste.ink** - [Variant Mode § Super Dashing](https://celeste.ink/wiki/Variant_Mode#Super_Dashing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Super Dashing"</sup> |
+| "Low Friction" | <sup>**celeste.ink** - [Variant Mode § Low Friction](https://celeste.ink/wiki/Variant_Mode#Low_Friction)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Low Friction"</sup> |
+| "No Grabbing" <br/><sub><i>AKA: "grabless"</i></sub> | <sup>**celeste.ink** - [Variant Mode § No Grabbing](https://celeste.ink/wiki/Variant_Mode#No_Grabbing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "No Grabbing"</sup> |
+| "[Super Dashing](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash)" <br/><sub><i>AKA: "superdash", "super dash"</i></sub> | <sup>**celeste.ink** - [Variant Mode § Super Dashing](https://celeste.ink/wiki/Variant_Mode#Super_Dashing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Super Dashing"</sup> |
 | "[ultrahop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#ultrahops)" <br/><sub><i>AKA: "ultra hop"</i></sub> | |
 
 ## Engine
@@ -354,5 +356,5 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 | Topic | External Resources |
 | --- | --- |
-| [held dash refill](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Held-Dash-Refill) | |
-| [Melvin](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Melvin) | |
+| "[held dash refill](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Held-Dash-Refill)" | |
+| "[Melvin](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Melvin)" | |
