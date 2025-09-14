@@ -347,3 +347,12 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | Topic | External Resources |
 | --- | --- |
 | "challenge category" <br/><sub><i>AKA: "challenge categories"</i></sub> | <sup>**[Celeste Challenges Discord Server](https://discord.gg/NagmRMQ)**</sup> |
+
+# Modded Index
+
+## Objects and Interactions
+
+| Topic | External Resources |
+| --- | --- |
+| [held dash refill](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Held-Dash-Refill) | |
+| [Melvin](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Melvin) | |
