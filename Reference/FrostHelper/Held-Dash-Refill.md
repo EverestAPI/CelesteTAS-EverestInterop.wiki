@@ -14,16 +14,16 @@ Using it will refill Madeline's dashes, but unlike regular refills, _not_ her st
 
 Once the path reaches it's end or no more dash buttons are held down, Madeline will return to `StNormal` and continue regularly with her movement.
 
-In case Madeline is activly touching the ground, she can perform a regular jump to cancel the movement and return to `StNormal`.
+In case Madeline is actively touching the ground, she can perform a regular jump to cancel the movement and return to `StNormal`.
 
-All other inputs are ignored while travelling with the refill.
+All other inputs are ignored while traveling with the refill.
 
 ## Order of Operations
 
 With a depth of `-100`, the refill will update ***after*** Madeline.
 This means that before any of it's checks are performed, Madeline still updates on her own.
 
-The consequences of that are especially noticable while initiating the held dash or when the path changes the direction of travel.
+The consequences of that are especially noticeable while initiating the held dash or when the path changes the direction of travel.
 
 Because of that, the earliest possible grab of the refill will never show a frame of Madeline actually intersecting with the refill's hitbox as everything happens within a single frame.
 That also means that one might still have to hold a direction on the same frame as the dash starts, to even reach the refill: e.g. `7,R  13,R,X` instead of `7,R  13,X`.
@@ -45,4 +45,4 @@ That also means that one might still have to hold a direction on the same frame 
 Madeline will still move regularly with the speed given by the refill before being snapped back onto the correct path.
 
 This usually isn't a problem, but might cause issues in case an entity checks Madeline's position after she moved but hasn't been snapped back yet.
-For that to happen, the entity's depth would need to be betwen `0` (Madeline) and `-100` (Refill).
+For that to happen, the entity's depth would need to be between `0` (Madeline) and `-100` (Refill).
