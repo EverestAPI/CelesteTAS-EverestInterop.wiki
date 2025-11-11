@@ -4,8 +4,9 @@
 
 The CelesteTAS wiki is and will likely forever remain a work in progress! We'll probably never know everything there is to know about Celeste, and what we do know may be linked non-intuitively, may be lacking information useful in non-TASing contexts, or may not yet be written anywhere on this wiki. The list below is an attempt to alleviate these limitations by providing many synonyms by which a topic may be referred to, links to where they have been written about on this wiki, and external links to other places where they've been written about.
 
-# Common external resources
+<details><summary><b>About External Resources</b></summary>
 
+<a name="common-external-resources"></a>
 - **[Everest Entity Docs](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation)** -- the [**Everest wiki**](https://github.com/EverestAPI/Resources/wiki) page with documentation for nearly every in-level entity in vanilla Celeste. Entries have an abundance of technical information written primarily for mappers and code modders, but often also relevant for TASing and similar applications.
 - **[celeste.ink](https://celeste.ink/wiki/Main_Page)** -- a wiki acknowledged by Celeste's developers. Information seems more relevant to casual play (e.g. plot details, vanilla design decisions), and that focus may make it easier to find specific topics from that wiki's dedicated [tech page](https://celeste.ink/wiki/Tech) or [entity pages](https://celeste.ink/wiki/Entities).
 - **Celeste [TAS Reference](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk/)** -- a somewhat old document with technical information about some entity interactions as well as Madeline's moveset and basic tech. Suggestions are still open and it is still seen as a place for more meticulous descriptions than those typically found on this wiki.
@@ -13,13 +14,29 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 - **Celeste [Dictionary](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/)** -- a document with a similar goal to this page, to provide a place to search for various terms to find topics from a long list. Its authors focus on writing their own short descriptions of each topic rather than linking to external resources.
 - **[Celeste Discord](https://discord.gg/celeste)** - the official Celeste [Discord](https://discord.com/) server, complete with a TASing category where many Celeste TASers communicate. Much of the knowledge now written on this wiki was originally shared there, and some Discord messages are still primary sources of documentation for the topics they discuss.
 
+</details>
+
+<details><summary><b>Search Tips</b></summary>
+
+<a name="search-tips"></a>
+- The list below is designed for use with browsers' "find in page" functionality, which brings up a textbox where you can type a search term and then jump to each instance of matching text in the webpage. On PC, this is typically accessed with the keyboard shortcuts `F3` or `Ctrl F`. On mobile, there's typically a menu accessible near the search bar with an option labelled "Find in Page" or similar.
+- You'll probably want to turn off case sensitivity. It's very hard to keep capitalization consistent -- the general rules so far are that text seen in-game and code symbol names are written with the same capitalization here, and otherwise only acronyms and proper nouns are capitalized.
+- All terms are enclosed in "quotation marks". If you search for something and get a lot of false positives, try putting quotation marks around your search term! For example, `puffer` will match `puffer super` and `puffer launch`, but `"puffer"` will only match the AKA term in the `pufferfish` entry.
+- Each table's entries are sorted alphabetically based on the "primary" term, which is usually the term used for the topic on this wiki.
+  - For topics not yet described on this wiki, the primary term names and listed AKA terms are quite arbitrary for now -- feel free to edit this page and add entries or add/adjust terms for existing entries if you think it's appropriate!
+- If you don't get any matches for a search term with multiple parts, try searching for each part individually. For example, `cassoosted fuper` will not yield any matches, but `cassoost` and `fuper` will.
+  - This wiki typically does not describe particularly intuitive combinations of topics, but there are many non-intuitive combinations and many topics which seem like combinations but actually aren't.
+- If you really can't find something that should be in this index, please say something about it! Many Celeste TASers frequently check the [Celeste Discord](https://discord.gg/celeste) TASing category and will probably be happy to help or discuss making changes.
+
+</details>
+
 # Vanilla Index
 
 ## Objects and Interactions
 
 ### Standard
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "0-frame bunnyhop"<br/><sup>[Using Holdable](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#0-frame-hyper-landing)</sup> <br/><sub><i>AKA: "0 frame bunnyhop", "0f bunnyhop", "0f bhop"</i></sub> | |
 | "1-UP" <br/><sub><i>AKA: "1 up", "1up"</i></sub> | <sup>**celeste.ink** - [Collectables § 1-UP](https://celeste.ink/wiki/Collectables#1-UP)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Strawberry"</sup> |
@@ -192,7 +209,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | "`Player` (Madeline)" <br/><sub><i>AKA: "maddy", "player character"</i></sub> | <sup>**TAS Reference** - [General Movement](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.xk2ll0jx4beq)</sup> |
 | "[`PointBounce`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-Moves#pointbounce)" | |
 | "power box" <br/><sub><i>AKA: "`LightningBreakerBox`", "lightning breaker box"</i></sub> | <sup>**Everest Entity Docs** - [Lightning Breaker Box](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#lightning-breaker-box)</sup> |
-| "pufferfish" <br/><sub><i>AKA: "fish"</i></sub> | <sup>**Everest Entity Docs** - [Pufferfish](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#pufferfish)<br/>**celeste.ink** - [Pufferfish](https://celeste.ink/wiki/Pufferfish)</sup> |
+| "pufferfish" <br/><sub><i>AKA: "puffer", "fish"</i></sub> | <sup>**Everest Entity Docs** - [Pufferfish](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#pufferfish)<br/>**celeste.ink** - [Pufferfish](https://celeste.ink/wiki/Pufferfish)</sup> |
 | "refill (entity)" <br/><sub><i>AKA: "dash refill", "dash crystal", "refill gem"</i></sub> | <sup>**Everest Entity Docs** - [Refill](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#refill)<br/>**celeste.ink** - [Dash Refills](https://celeste.ink/wiki/Dash_Refills)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Refill"</sup> |
 | "refill (`Player` methods)" <br/><sub><i>AKA: "dash refresh"</i></sub> | |
 | "[retained speed](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Retention-Tech#retained-speed)" <br/><sub><i>AKA: "`wallSpeedRetained`", "`wallSpeedRetentionTimer`"</i></sub> | <sup>**TAS Reference** - [Colliding with walls](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.ne3ip9dh4jb3)<br/>**celeste.ink** - [Tech § Cornerboost (cb)](https://celeste.ink/wiki/Tech#Cornerboost_(cb))</sup> |
@@ -285,13 +302,13 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | "wavedash" <br/><sub><i>AKA: "wave dash"</i></sub> | <sup>**celeste.ink** - [Wavedashes](https://celeste.ink/wiki/Wavedashes)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Wavedash"</sup> |
 | "wind" | <sup>**TAS Reference** - [Wind](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.8mqrc05re6e4)<br/>**Everest Entity Docs** - [Wind](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#wind)<br/>**celeste.ink** - [Wind](https://celeste.ink/wiki/Wind)</sup> |
 | "winged berry" <br/><sub><i>AKA: "winged strawberry"</i></sub> | <sup>**Everest Entity Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Collectables § Winged Red Strawberries](https://celeste.ink/wiki/Collectables#Winged_Red_Strawberries)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Strawberry"</sup> |
-| "winged golden berry" <br/><sub><i>AKA: "dashless berry", "dashless golden berry"</i></sub> | <sup>**celeste.ink** - [Forsaken City/Winged Golden Berry](https://celeste.ink/wiki/Forsaken_City/Winged_Gold_Berry)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Golden Strawberry"</sup> |
-| "yump" <br/><sub><i>AKA: slowdown JTA</i></sub> | |
+| "winged golden berry" <br/><sub><i>AKA: "winged golden strawberry", "winged golden", "wg", "dashless berry", "dashless golden berry"</i></sub> | <sup>**celeste.ink** - [Forsaken City/Winged Golden Berry](https://celeste.ink/wiki/Forsaken_City/Winged_Gold_Berry)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Golden Strawberry"</sup> |
+| "yump" <br/><sub><i>AKA: "slowdown JTA"</i></sub> | |
 | "zip mover" <br/><sub><i>AKA: "zipper", "traffic block"</i></sub> | <sup>**Everest Entity Docs** - [Zip Mover / Traffic Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#zip-mover--traffic-block)<br/>**celeste.ink** - [Zip Movers](https://celeste.ink/wiki/Zip_Movers)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Zip Mover"</sup> |
 
 ### Variants
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "360 Dashing" | <sup>**celeste.ink** - [Variant Mode § 360 Dashing](https://celeste.ink/wiki/Variant_Mode#360_Dashing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "360 Dashing"</sup> |
 | "[delayed Theo transition](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#delayed-theo-transition)" <br/><sub><i>AKA: "Theo transition infinite speed", "gsbttuhbwrtsbdrptnddrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdruragia3fwan"</i></sub> | |
@@ -306,7 +323,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 ## Engine
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "actor" | |
 | "analogue input"<br/><sup>[TAS file](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Input-File) \| [`AnalogueMode`](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Commands#analogmode)</sup> <br/><sub><i>AKA: "analog input", "analogue angles", "analog angles"</i></sub> | <sup>[**ConsistencyTracker Analog Info**](https://github.com/viddie/ConsistencyTrackerMod/blob/main/PhysicsLog/AnalogInfo/analog.md)</sup> |
@@ -334,7 +351,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 ## External Utilities
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "Atlas" | <sup>[**Repository README**](https://github.com/jakobhellermann/Atlas?tab=readme-ov-file#atlas)</sup> |
 | "CelesteBruteForcer" <br/><sub><i>AKA: "grab manipulation brute forcer", "grab manip brute forcer"</i></sub> | <sup>[**Repository README**](https://github.com/Malox10/CelesteBruteForcer)</sup> |
@@ -351,7 +368,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 ## Community
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "challenge category" <br/><sub><i>AKA: "challenge categories"</i></sub> | <sup>**[Celeste Challenges Discord Server](https://discord.gg/NagmRMQ)**</sup> |
 
@@ -359,7 +376,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 ## Objects and Interactions
 
-| Topic | External Resources |
+| Topic | [External Resources](#common-external-resources) |
 | --- | --- |
 | "[held dash refill](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Held-Dash-Refill)" | |
 | "[Melvin](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Melvin)" | |
