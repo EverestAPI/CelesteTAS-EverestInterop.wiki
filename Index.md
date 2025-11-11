@@ -150,7 +150,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | "ice block" <br/><sub><i>AKA: "`BounceBlock`"</i></sub> | <sup>**Everest Entity Docs** - [Bounce Block / Core Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#bounce-block--core-block)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Core Block"</sup> |
 | "ice wall" | <sup>**Everest Entity Docs** - [Wall Booster / Ice Wall](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#wall-booster--ice-wall)<br/>**celeste.ink** - [Ice Wall](https://celeste.ink/wiki/Ice_Wall)</sup> |
 | "[instant delayed ultra](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Ultras#instant-delayed-ultra-and-friends)" | <sup>**Celeste Discord** - [Instant Delayed Ultras](https://discord.com/channels/403698615446536203/519281383164739594/730520008626536520)</sup> |
-| "instant hyper/super" <br/><sub><i>AKA: "Instant Super"</sup> |
+| "instant hyper/super" <br/><sub><i>AKA: "instant super"</sup> |
 | "inventory" <br/><sub><i>AKA: "core inventory", "core mode (inaccurate)", "dash count", "Air Dashes"</i></sub> | |
 | "[jelly bump](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#jelly-bump)" | <sup>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Jelly Bump"</sup> |
 | "[jelly ladder](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Holdable-Movement#jelly-ladder)" <br/><sub><i>AKA: "jadder"</i></sub> | <sup>**Celeste Discord** - [Jelly Laddering](https://discord.com/channels/403698615446536203/519281383164739594/1241176610514665584)<br/>**celeste.ink** - [Tech § Holdable Laddering](https://celeste.ink/wiki/Tech#Holdable_Laddering)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Jelly Ladder"</sup> |
@@ -284,7 +284,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | "waterspeeding" <br/><sub><i>AKA: "dashless water"</i></sub> | |
 | "wavedash" <br/><sub><i>AKA: "wave dash"</i></sub> | <sup>**celeste.ink** - [Wavedashes](https://celeste.ink/wiki/Wavedashes)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Wavedash"</sup> |
 | "wind" | <sup>**TAS Reference** - [Wind](https://docs.google.com/document/d/1z4caXIKvoEX-0gK3ApuJaJmDpy8NYAe62Dqt7Xxa9Tk#heading=h.8mqrc05re6e4)<br/>**Everest Entity Docs** - [Wind](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#wind)<br/>**celeste.ink** - [Wind](https://celeste.ink/wiki/Wind)</sup> |
-| "winged berry" <br/><sub><i>AKA: "winged strawberry"</i></sub> | <sup>**Everest Entity Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/><sup>**celeste.ink** - [Collectables § Winged Red Strawberries](https://celeste.ink/wiki/Collectables#Winged_Red_Strawberries)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Strawberry"</sup> |
+| "winged berry" <br/><sub><i>AKA: "winged strawberry"</i></sub> | <sup>**Everest Entity Docs** - [Strawberry](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#strawberry)<br/>**celeste.ink** - [Collectables § Winged Red Strawberries](https://celeste.ink/wiki/Collectables#Winged_Red_Strawberries)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Strawberry"</sup> |
 | "winged golden berry" <br/><sub><i>AKA: "dashless berry", "dashless golden berry"</i></sub> | <sup>**celeste.ink** - [Forsaken City/Winged Golden Berry](https://celeste.ink/wiki/Forsaken_City/Winged_Gold_Berry)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Winged Golden Strawberry"</sup> |
 | "yump" <br/><sub><i>AKA: slowdown JTA</i></sub> | |
 | "zip mover" <br/><sub><i>AKA: "zipper", "traffic block"</i></sub> | <sup>**Everest Entity Docs** - [Zip Mover / Traffic Block](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#zip-mover--traffic-block)<br/>**celeste.ink** - [Zip Movers](https://celeste.ink/wiki/Zip_Movers)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Zip Mover"</sup> |
@@ -299,6 +299,7 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 | "Hiccups" | <sup>**celeste.ink** - [Variant Mode § Hiccups](https://celeste.ink/wiki/Variant_Mode#Hiccups)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Hiccups"</sup> |
 | "Invincibility" <br/><sub><i>AKA: "invincible"</i></sub> | <sup>**celeste.ink** - [Assist Mode § Invincibility](https://celeste.ink/wiki/Assist_Mode#Invincibility)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Invincibility"</sup> |
 | "Low Friction" | <sup>**celeste.ink** - [Variant Mode § Low Friction](https://celeste.ink/wiki/Variant_Mode#Low_Friction)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Low Friction"</sup> |
+| "Mirror Mode" | <sup>**celeste.ink** - [Variant Mode § Mirror Mode](https://celeste.ink/wiki/Variant_Mode#Mirror_Mode)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Mirror Mode"</sup> |
 | "No Grabbing" <br/><sub><i>AKA: "grabless"</i></sub> | <sup>**celeste.ink** - [Variant Mode § No Grabbing](https://celeste.ink/wiki/Variant_Mode#No_Grabbing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "No Grabbing"</sup> |
 | "[Super Dashing](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash)" <br/><sub><i>AKA: "superdash", "super dash"</i></sub> | <sup>**celeste.ink** - [Variant Mode § Super Dashing](https://celeste.ink/wiki/Variant_Mode#Super_Dashing)<br/>[**Dictionary**](https://docs.google.com/document/d/13K5XuV2u54lLdKR_oWLNxE6on4GerDJ4GjHy1sQJfDk/) - "Super Dashing"</sup> |
 | "[ultrahop](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Superdash#ultrahops)" <br/><sub><i>AKA: "ultra hop"</i></sub> | |
@@ -335,14 +336,18 @@ The CelesteTAS wiki is and will likely forever remain a work in progress! We'll 
 
 | Topic | External Resources |
 | --- | --- |
-| "CelesteBruteForcer" <br/><sub><i>AKA: "grab manipulation brute forcer", "grab manip brute forcer"</i></sub> | |
-| "CelesteTAS Improvements Tracker" <br/><sub><i>AKA: "tas improvement bot"</i></sub> | |
+| "Atlas" | <sup>[**Repository README**](https://github.com/jakobhellermann/Atlas?tab=readme-ov-file#atlas)</sup> |
+| "CelesteBruteForcer" <br/><sub><i>AKA: "grab manipulation brute forcer", "grab manip brute forcer"</i></sub> | <sup>[**Repository README**](https://github.com/Malox10/CelesteBruteForcer)</sup> |
+| "CelesteTAS Improvements Tracker" <br/><sub><i>AKA: "tas improvement bot"</i></sub> | <sup>[**TAS Project Pinned Message**](https://github.com/Kataiser/CelesteTAS-Improvements-Tracker/blob/b1d6a8f9e2d1d9bb0b858d4049dd4d5a09ba210f/main.py#L362-L378)<br/>[**TAS Project Setup Help**](https://github.com/Kataiser/CelesteTAS-Improvements-Tracker/blob/b1d6a8f9e2d1d9bb0b858d4049dd4d5a09ba210f/commands.py#L73-L80)</sup> |
+| "Display Message Command" | <sup>[**GameBanana Download**](https://gamebanana.com/mods/421935)</sup> |
 | "Featherline" | <sup>[**Help Text**](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/eb6024e4bca4a90cbe6082b9d8c2645a6d10b35d/Studio/CelesteStudio/Tool/FeatherlineForm.cs#L239)</sup> |
-| "GhostModForTAS" <br/><sub><i>AKA: "ghost mod"</i></sub> | |
+| "GhostModForTAS" <br/><sub><i>AKA: "ghost mod"</i></sub> | <sup>[**GameBanana Download**](https://gamebanana.com/mods/500759)<br/>[**Repository README**](https://github.com/LozenChen/GhostModForTas?tab=readme-ov-file#ghostmodfortas)</sup> |
+| "Input History" | <sup>[**GameBanana Download**](https://gamebanana.com/mods/34273)</sup> |
 | "Jadderline" | |
-| "Radeline (simulator)" <br/><sub><i>AKA: "radeline sim", "brute forcer"</i></sub> | <sup>[**Repository**](https://github.com/Kataiser/radeline?tab=readme-ov-file#simulator-instructions)</sup> |
-| "TASHelper" <br/><sub><i>AKA: "TAS Helper"</i></sub> | <sup>[**GameBanana**](https://gamebanana.com/tools/12383)<br/>[**Repository**](https://github.com/LozenChen/TAS-Helper?tab=readme-ov-file#tas-helper)</sup> |
-| "TASRecorder" <br/><sub><i>AKA: "TAS Recorder", "TAS encoder"</i></sub> | <sup>[**GameBanana**](https://gamebanana.com/tools/14085)<br/>[**Repository**](https://github.com/psyGamer/TASRecorder?tab=readme-ov-file#tasrecorder)</sup> |
+| "Lobby Router" | <sup>[**Repository README**](https://github.com/TheRoboManTAS/Celeste-TAS-lobby-router/blob/main/help.txt)</sup> |
+| "Radeline (simulator)" <br/><sub><i>AKA: "radeline sim", "brute forcer"</i></sub> | <sup>[**Repository README**](https://github.com/Kataiser/radeline?tab=readme-ov-file#simulator-instructions)</sup> |
+| "TASHelper" <br/><sub><i>AKA: "TAS Helper"</i></sub> | <sup>[**GameBanana Download**](https://gamebanana.com/tools/12383)<br/>[**Repository README**](https://github.com/LozenChen/TAS-Helper?tab=readme-ov-file#tas-helper)</sup> |
+| "TASRecorder" <br/><sub><i>AKA: "TAS Recorder", "TAS encoder"</i></sub> | <sup>[**GameBanana Download**](https://gamebanana.com/tools/14085)<br/>[**Repository README**](https://github.com/psyGamer/TASRecorder?tab=readme-ov-file#tasrecorder)</sup> |
 
 ## Community
 
