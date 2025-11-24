@@ -76,7 +76,7 @@ Example:
 
 ### Bino Control Storage (BCS)
 
-When Madeline enters a bino, her state is set to [`StDummy`](Player-States#stdummy-11), which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
+When Madeline enters a bino, her state is set to [`StDummy`](Player-States#stdummy-11), which means that she can no longer move. If it is possible to have Madeline's state be changed after entering the bino, then Madeline will be able to move around again, while still using the bino. The primary advantage of this is that she will still be able to control the camera using the bino. This can cause obstacles such as spinners or lightning to become uncollidable, since they're off-screen, allowing for more direct paths to be taken.
 
 Because Madeline is still using the bino as she is moving, pressing `Jump`, `Dash`, `Confirm`, or `Cancel` will immediately exit the binos. To prevent this, buffering the input is needed. For an example of how to do this, see below:
 
