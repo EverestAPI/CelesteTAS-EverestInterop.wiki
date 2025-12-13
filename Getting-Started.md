@@ -84,7 +84,7 @@ Now to prepare for posting the file, you will want to remove the old movement yo
 
 Then you want to share the TAS file with others.
 > [!note]
-> If you want to post it to the CelesteTAS-Imrpovement tracker bot, you will want to add to your message: the file, and a format like:  
+> If you want to post it to the CelesteTAS-Improvement tracker bot, you will want to add to your message: the file, and a format like:  
 > {the time you saved in frames, like -6f} {level name} {The previous time} -> {The time after your improvement} 
 > as well as a description with what you changed.  
 > Example: -46f D5A (4:46.620(16860) -> 4:45.838(16814))  
