@@ -32,6 +32,7 @@ Certain patters of the defined template will be replaced by real values.
 ### Target Queries
 
 Target queries for the Custom Info are defined inside curly braces (`{ }`). It generally follows the pattern of `{ TypeName.MemberName }`, but also provides additional features.  
+Please refer to the [Target Query documentation](Target-Queries) for all details.  
 The following queries provide some example for possible usages:
 - `{EntityName.member...}`: Find all entities. e.g. `{Strawberry.Position}`
 - `{EntityName[entityId].member...}`: Find the entity with the specified entityId. e.g. `{Strawberry[1:12].Position}` means 1A gold berry. You can get the `entityId` by opening the console and left-clicking on the entity.
@@ -42,13 +43,11 @@ assembly name. Useful to specify the helper. e.g. `{CustomSpinner@FrostTempleHel
 - `{Level.field...}`: Get the value of level field. e.g. `Wind: {Level.Wind}`.
 - `{Session.field...}`: Get the value of session field. e.g. `Room: {Session.Level}`.
 - `{ClassName.staticField.field...}`: Non-entity and non-level types that can get the value of a static field.
-- `{Player.AutoJumpTimer.toFrame()}`: add `toFrame()` to the end can change the float value to frames.
-- `{Player.Speed.toPixelPerFrame()}`: add `toPixelPerFrame()` to the end can change the `float` / `Vector2` speed unit to pixel/frame.
-- `{Player.Position:}` add `:` or `=` to the end will add label before the value. e.g. `{Player.Position:}` is the same as `Player.Position: {Player.Position}`.
 
-> [!TIP]
-> Target queries can also be used with the `get` console command, or as values for the `Set`/`Invoke` commands.  
-> That means you could write something like `Set, Player.StateMachine.State, Player.StNormal` instead of `Set, Player.StateMachine.State, 0`.
+When used inside the Custom Info, the following utilities additionally become available:
+- `{Player.AutoJumpTimer.toFrame()}`: Add `toFrame()` to the end can change the float value to frames.
+- `{Player.Speed.toPixelPerFrame()}`: Add `toPixelPerFrame()` to the end can change the `float` / `Vector2` speed unit to pixel/frame.
+- `{Player.Position:}` Add `:` or `=` to the end will add label before the value. e.g. `{Player.Position:}` is the same as `Player.Position: {Player.Position}`.
 
 ### Query Tables
 
