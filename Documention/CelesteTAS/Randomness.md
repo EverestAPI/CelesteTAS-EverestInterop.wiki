@@ -22,6 +22,7 @@ To solve that issue, this page tries to document all cases of known non-determin
 	- [Generator](#generator)
 - [**Aurora's Helper**](#auroras-helper)
 	- [Random Flag Trigger](#random-flag-trigger)
+- [**Bosses Helper**](#bosses-helper)
 - [**Pandora's Box**](#pandoras-box)
 	- [Tile Glitcher](#tile-glitcher)
 - [**Spekio's Toolbox**](#spekios-toolbox)
@@ -112,6 +113,14 @@ Uses a single random value to determine one of various outcomes, by changing wha
 It uses it's own random instance which is only used for the trigger.
 The most legitimate way to control it is by setting it once at the beginning of the level with `SeedRandom,AurorasHelper_Shared,[Seed]`.
 This is an alias for the `ah_set_seed [seed]` console command.
+
+## Bosses Helper
+
+Shares a random instance per room with a `BossController` to determine random patterns.
+
+It is instantiated on room load and seeded with the floored `Scene.TimeActive` value, which makes it deterministic, but slightly unstable when entering the a second faster or slower.
+The used seed can be controlled with `SeedRandom,BossesHelper_Shared,[Seed]`.
+This is an alias for the `set_boss_seed [seed]` console command.
 
 ## Pandora's Box
 
