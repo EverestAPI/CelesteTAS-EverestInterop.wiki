@@ -52,12 +52,14 @@ The following formats are available:
 - `Set, Player.Position.X, 123.123`
 - `Set, Player.Speed, 325, -52.5`
 - `Set, Player.Ducking, true`
+- `Set, Player.StateMachine.State, Player.StNormal`
 - `Set, Everest.ShowModOptionsInGame, false`
 - `Set, CelesteTAS.CenterCamera, true`
 - `Set, AnarchyCollab2022.LeftButton, Q, W`
 - `Set, ExtendedVariantMode.DashCount, 3`
 
-Allows setting arbitrary values in the game using [target-queries](Info-HUD#target-queries), convenient for easily testing strategies or configuring settings.  
+Allows setting arbitrary values in the game using [Target Queries](Target-Queries), convenient for easily testing strategies or configuring settings.  
+Note that the parameter can be a Target Queries as well!  
 Custom buttons which are used with `P` or [Press](#press) can be bound using `Set` commands.
 
 ### `Invoke`
@@ -67,7 +69,8 @@ Custom buttons which are used with `P` or [Press](#press) can be bound using `Se
 - `Invoke, Level.Pause`
 - `Invoke, Player.Die`
 
-Allows invoking arbitrary methods in the game using [target-queries](Info-HUD#target-queries), convenient for easily testing strategies or configuring settings.
+Allows invoking arbitrary methods in the game using [Target Queries](Target-Queries), convenient for easily testing strategies or configuring settings.  
+Note that the parameter can be a Target Queries as well!
 
 ### `EvalLua`
 **Format:** `EvalLua, Code`  
