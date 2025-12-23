@@ -6,6 +6,7 @@
 - [**Controls**](Controls)
 - [**Commands**](Commands)
 - [**Breakpoints**](Breakpoints)
+- [**Target Queries**](Target-Queries)
 - [**Info HUD**](Info-HUD)
 - [**Randomness**](Randomness)
 
