@@ -272,6 +272,12 @@ This is useful for tools to detect desyncs in the TAS.
 Possible conditions are `Equal`, `NotEqual`, `Contain`, `NotContain`, `StartWith`, `NotStartWith`, `EndWith`, `NotEndWith`.  
 The `Actual` value uses the same syntax as in the [Custom Info Template](Info-HUD#custom-info).
 
+### `RequireDependency`
+**Format:** `RequireDependency, (Mod Name), (Mod Version, ignores version if omitted)`
+
+Requires the specified dependency to be installed, in order to run the TAS.  
+If the dependency isn't installed or too outdated, it'll prompt to user to install / update.
+
 ### `StartRecording`
 **Format:**
 ```
@@ -318,7 +324,13 @@ It is standard practice to place this command on the frame the chapter timer sto
 **Format:** `RealTime: 0:54.150(3249)`, `MidwayRealTime: 0:03.683(221)`
 
 Tracks the real elapsed time of the TAS. This includes freeze frames, menuing, etc. with the only exception being real loading times. Additionally, `1f` is exactly `1/60s` instead of `0.017s`.  
-The regular command is filled in, when the chapter is completed. The `Midway` variant is filled in, when the TAS reaches the command.
+The regular command is filled in, when the TAS ends. The `Midway` variant is filled in, when the TAS reaches the command.
+
+### `ActivatedLobbyWarps`
+**Format:** `ActivatedLobbyWarps: [6, 7]`
+
+Provides a list of CollabUtils 2 Lobby Warps, which were activated by the TAS.  
+The command is automatically filled in, when the TAS ends.
 
 ### `AnalogMode`
 **Format:** `AnalogMode, (Mode)`
