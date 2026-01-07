@@ -186,6 +186,13 @@ Note: where TAS Files or Community is marked "Unorganized", many TASes from the 
     <!-- TAS Files --> <td><a href="https://github.com/Kataiser/Extended-C-Sides-TAS">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
     <!-- Community --> <td><a href="https://discord.gg/a3EYRHRWaw" title="Extended C-Sides TAS">Discord</a><br>#general</td>
   </tr><tr>
+    <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/637482">Crossover Collab</a></td>
+    <!--   Project --> <td title="Info updated 2026-01-07">Standard</td>
+    <!--  Category --> <td>All Maps</td>
+    <!--     Video --> <td></td>
+    <!-- TAS Files --> <td><a href="https://github.com/ella-TAS/ella-TAS/tree/main/Crossover-Collab">GitHub</a><span title="Managed by improvement bot">🤖</span></td>
+    <!-- Community --> <td><a href="https://discord.gg/kyJ7gp4bTf" title="Crossover Collab Community">Discord</a></td>
+  </tr><tr>
     <!--  Map Pack --> <td><a href="https://gamebanana.com/mods/405157">Everlasting Farewell</a></td>
     <!--   Project --> <td title="Info updated 2025-01-21">Standard</td>
     <!--  Category --> <td>Any%</td>
