@@ -95,25 +95,16 @@ Then you want to share the TAS file with others.
 If you just want to watch a TAS of **a single level**, it's usually enough to just download the respective `.tas` file and open it in Studio (`File -> Open File`) or copy-paste it directly into the current file.
 
 If you however want to watch a TAS of **an entire category** that contains overworld or lobby movement, you'll need to make sure to get _all_ the `.tas` files for project.
-If the TAS files are hosted on GitHub, you can usually just hit the big green `Code` button on the page of the project and then `Download ZIP`.
-Then simply un-zip the downloaded archive and open the respective `.tas` for the category with Studio (they usually follow the format `0 - abc.tas` however that is not always the case).
+If the TAS files are hosted on GitHub, you can usually just hit the big green `Code` button on the page of the project and then copy the URL which looks something like `https://github.com/VampireFlower/CelesteTAS.tas`.
+Then in Studio, simply choose `File -> Clone Git Repository...` and paste the previously copied URL into the `Repository URL` field. You can now optionally change the `Target Directory` if you want to store it somewhere else than the suggested default.
 
-> [!note]
-> Just downloading a `.zip` file of the project from GitHub might sometimes not work due to the way the project is structured. In this case you'll want to use something like GitHub Desktop:
-> 
-> 1. Download [GitHub Desktop](https://desktop.github.com/download)
-> 2. Open it an either log into your GitHub account or skip the login
-> 3. Enter any identity. This information doesn't have to be real and isn't relevant if you only want to download a repository
-> 4. Select `Clone a repository from the Internet...` (or select `File -> Clone Repository` if you don't have that option)
-> 5. Switch to the URL tab
-> 6. Copy-paste the URL of the repository from your browser into the selected field (the URL should look like `https://github.com/UserName/ProjectName` with nothing else after that)
-> 7. Clone the repository
-> 8. Remember the file path you cloned it to or select `Repository -> Show in your File Manager...`
-> 9. Open the appropriate category `.tas` file with Studio like described above
+Once it has finished cloning the repository, simply select the categore `.tas` you want to watch from the file picker which should've opened.  
+In case the file picker didn't open for some reason, you'll just have to manually navigate to your previously specified target directory.
 
-Look at the top of the file for comments (any line starting with `# `) indicating special instructions on how to properly run it.
+Now after opening the file, look at the top of the file for comments (any line starting with `# `) indicating special instructions on how to properly run it.
 In case you see a `console load ...` near the top, you've probably got the wrong file.
-If there isn't anything noteworthy, it's usual for projects to require you to prepare a new save file with the `Begin` button being actively selected.
+If you see a `SelectCampaign` command, you should be able to start running the TAS from basically anywhere.
+Otherwise, if there isn't anything noteworthy, it's usual for projects to require you to prepare a new save file with the `Begin` button being actively selected.
 
 Now you're ready to sit back and start the TAS by just pressing `Right Control` by default.
 Use the same hotkey to abort the TAS from continuing further.
