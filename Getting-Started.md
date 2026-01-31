@@ -24,7 +24,7 @@ Feel free to follow the links for a more detailed explanation.
 
 - [`RecordCount: 1`](Commands#RecordCount): A simple statistic which automatically tracks how often you've tweaked the TAS file
 - [`console load 1`](Commands#console-load): Performs the Debug Console command `load 1`. This just means that the A-Side of the level with ID `1` (Forsaken City) should be immediately loaded. For modded levels a unique name is used instead of a numeric ID. It is quite useful as it avoids any menuing and works reliably, no matter where the TAS is started from.
-- `1`: Loading a level always requires a single frame wait, which is why ever `console load` command is followed by it.
+- `1`: Loading a level always requires a single frame wait, which is why every `console load` command is followed by it.
 - `#Start`: Indicates the true start of the TAS. When running a full category it is used to skip over any setup related commands, such as the `console load`. In case other commands are required to bring the level into the same state as if it were loaded from the overworld / lobby, then those should also be placed *before* the `#Start` label.
 - `88`: Levels usually have an intro animation before you have control, such as the jump at the beginning of Forsaken City. The actual amount can vary a lot between different levels. In case the level doesn't have an intro animation (or it couldn't be detected), this might be missing.
 - `#lvl_1`: A **Room Label** which indicates the start of a gameplay room. It should be placed before the first frame of movement in any room. You can simply use the `Insert current Room Name` option in Studio (`Ctrl+R` by default) to insert one quickly.
