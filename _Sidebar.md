@@ -19,6 +19,7 @@
 # TASing Guides
 
 - [**Getting Started**](Getting-Started)
+- [**Style Guide**](Style-Guide)
 
 # TASing Reference
 
