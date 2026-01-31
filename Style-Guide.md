@@ -8,8 +8,8 @@ At the beginning of each room, place a label (comment) with the room's name. The
 
 If a room is entered multiple times, put a number in parentheses after the room name indicating which time it is. Typically, this is zero-indexed, but indexing starting from one is also acceptable as long as it is consistent. For instance:
 
-`#lvl_b_05(0)` for the first time,
-`#lvl_b_05(1)` for the second,
+`#lvl_b_05 (0)` for the first time,
+`#lvl_b_05 (1)` for the second,
 and so forth.
 
 In Celeste Studio, this indexing starts at 0 and is automatically incremented and updated whenever you create a new label using the key binding mentioned above.
