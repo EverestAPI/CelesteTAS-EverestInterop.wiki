@@ -56,7 +56,7 @@ are both considered fine. Which to use is mostly a matter of personal preference
 
 ## Inputs with no effect
 
-As a general rule, avoid adding or removing inputs when changing; this doesn't affect the TAS. This is something that isn't always obvious, especially when beginning to TAS, and learning all of the cases where this can occur takes experience.
+As a general rule, avoid adding or removing inputs when it doesn't affect the TAS. This is something that isn't always obvious, especially when beginning to TAS, and learning all of the cases where this can occur takes experience.
 
 Jumping is a common case for this. Holding jump has no effect with more than 40 downward speed, and holding down to fastfall has no effect with less than 160 downward speed.
 
