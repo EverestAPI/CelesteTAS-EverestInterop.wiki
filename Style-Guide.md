@@ -1,6 +1,6 @@
-## Preambule
+## Preamble
 
-While there isn't necessarily a "right" way to format a TAS file, the community has some established conventions that are a good idea to follow, especially if you intend ever to share your TASto ever share your TAS or work in a collaboration (if you aren't following these conventions, they will usually be one of the first things to be brought up). The Improvement Tracker also enforces a few things used in some projects. The main purpose of these is to make reading TAS files easier.
+While there isn't necessarily a "right" way to format a TAS file, the community has some established conventions that are a good idea to follow, especially if you intend to ever share your TAS or work in a collaboration (if you aren't following these conventions, they will usually be one of the first things to be brought up). The Improvement Tracker also enforces a few things used in some projects. The main purpose of these is to make reading TAS files easier.
 
 ## Room labels
 
