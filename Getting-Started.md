@@ -80,7 +80,7 @@ After you have merged them, you can comment out the old movement upto the point 
 If it does not, you need to see why it does not (is it trying to jump when there is nothing to jump off of, is it dashing, whilst there is still cooldown on the dash, is it buffering actions?) and change your inputs (sometimes the later inputs as well) to make it work.
 If it does run to the end, it will update the [`ChapterTime:`](Commands#ChapterTime) to reflect the time you saved.
 
-Now to prepare for posting the file, you will want to remove the old movement you commented out, remove the breakpoints you placed (control+P) and clean up your movement (check out the style guide)
+Now to prepare for posting the file, you will want to remove the old movement you commented out, remove the breakpoints you placed (control+P) and clean up your movement (check out the [style](Style-Guide) guide)
 
 Then you want to share the TAS file with others.
 > [!note]
