@@ -106,4 +106,4 @@ use:
 ```
   18,R,X
 ```
-For the freeze frames during room transitions, refer to the [Room transitions](#Room-transitions) section of the page.
+For the freeze frames during room transitions, see the [Room transitions](#Room-transitions) section of the page.
