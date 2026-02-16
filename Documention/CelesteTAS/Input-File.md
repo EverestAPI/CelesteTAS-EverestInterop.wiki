@@ -74,11 +74,16 @@ Refer to the [Quick Start Guide](Quick-Start) on how to get everything set up an
 	- Example: `15,R,PE` after binding `Set, CommunalHelper.DeployElytra, E` at the beginning
 	- Allows pressing modded inputs after binding them to a button with a [Set Command](Commands#Set)
 
+> [!NOTE]
+> To keep TAS files easy for other people to work with, only ASCII letters A through Z should be used with the `P` action. If more than 26 custom inputs are needed or input checks hardcoded to certain keys/buttons are needed, please use the [`Press` command](Commands#press) instead.
+>
+> <details><summary><b>Click or tap here for details.</b></summary> Using other characters with the <code>P</code> action is impractical for Studio users because Studio prevents typing anything other than ASCII letters<sup><a href="https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/6045d9ec1e39eadce2632502dbbe7d878cd9203b/Studio/CelesteStudio/Editing/Editor.cs#L1011C122-L1011C145">[1]</a></sup> (which are automatically converted to uppercase<sup><a href="https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/6045d9ec1e39eadce2632502dbbe7d878cd9203b/Studio/CelesteStudio/Editing/Editor.cs#L989">[2]</a></sup>) and renders many other characters in incorrect colors. However, technically, CelesteTAS's parsing will accept any ASCII or extended ASCII character other than <code>,</code> (comma) or <a href="https://learn.microsoft.com/en-us/dotnet/api/system.char.iswhitespace#remarks">whitespace</a>, and CelesteTAS will find the corresponding key if that character's <a href="https://www.ascii-code.com/">code point</a> has a matching member in the <a href="https://docs.monogame.net/api/Microsoft.Xna.Framework.Input.Keys.html"><code>Keys</code></a> enum<sup><a href="https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/6045d9ec1e39eadce2632502dbbe7d878cd9203b/CelesteTAS-EverestInterop/Source/TAS/Input/InputFrame.cs#L49">[3]</a></sup>. (This enum does not have keys corresponding to lowercase letters, so they are again automatically converted to uppercase<sup><a href="https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/6045d9ec1e39eadce2632502dbbe7d878cd9203b/StudioCommunication/ActionLine.cs#L79C60-L79C80">[4]</a></sup>.)</details>
+
 ## Special Inputs
 
-Among regular button inputs, there are also special inputs to improve the TASing experience and make the file more readable:
-Refer to the respective linked page for more detailed information
+The format above describes "action lines". There are also other types of lines to improve the TASing experience and make the file more readable! Refer to the linked pages for more detailed information.
 
 - Comments: Any line starting with `# ` is ignored by the tools and can be used to write out thoughts, suggestions, etc. to other people (or your later self) reading the file.
+- [Breakpoints](Breakpoints): Easy way to quickly get back to the relevant part of the TAS you are currently working on.
 - [Commands](Commands): Perform special actions, either transforming the played inputs or interacting with the game directly.
-- [Breakpoints](Breakpoints): Easy way to quickly get back to the relevant part of the TAS, you currently are working on
+- Labels: Lines starting with `#` (no space immediately after) are considered "labels". These appear like comments, but are expected to be used by certain commands such as [`Read`](Commands#read) or [`Play`](Commands#play), so they will appear in the autocomplete suggestions for those commands.
