@@ -23,6 +23,7 @@ To solve that issue, this page tries to document all cases of known non-determin
 - [**Aurora's Helper**](#auroras-helper)
 	- [Random Flag Trigger](#random-flag-trigger)
 - [**Bosses Helper**](#bosses-helper)
+- [**Crystalline Helper**](#crystalline-helper)
 - [**Pandora's Box**](#pandoras-box)
 	- [Tile Glitcher](#tile-glitcher)
 - [**Spekio's Toolbox**](#spekios-toolbox)
@@ -121,6 +122,14 @@ Shares a random instance per room with a `BossController` to determine random pa
 It is instantiated on room load and seeded with the floored `Scene.TimeActive` value, which makes it deterministic, but slightly unstable when entering the a second faster or slower.
 The used seed can be controlled with `SeedRandom,BossesHelper_Shared,[Seed]`.
 This is an alias for the `set_boss_seed [seed]` console command.
+
+## Crystalline Helper
+
+Uses either the current `FileTime` or `ChapterTime` as a seed for randomness (e.g. in Trigger Triggers).  
+Which one is used can be changed with the `RandomizationType` setting.
+
+While it is deterministic, it is unstable to a precision of 1s (~59f).  
+The used seed can be controlled with `SeedRandom,CrystallineHelper_Timer,[Seed]`.
 
 ## Pandora's Box
 
