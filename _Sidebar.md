@@ -11,6 +11,7 @@
 - [**Randomness**](Randomness)
 
 ## ![](assets/studio_icon.png) [Celeste Studio](Celeste-Studio)
+
 - [**Key Bindings**](Key-Bindings)
 - [**Snippets**](Snippets)
 - [**`.studioconfig.toml`**](Studio-Config)
@@ -24,6 +25,7 @@
 # TASing Reference
 
 ## General Gameplay Techniques
+
 - [**Climbjumps + Variations**](Climbjumps---Variations)
 - [**Ultras**](Ultras)
 - [**Climbhop Cancel**](Climbhop-Cancel)
@@ -31,6 +33,7 @@
 - [**Superdash**](Superdash)
 
 ## Mechanics and Engine Functionality
+
 - [**Player Moves**](Player-Moves)
 - [**Player States**](Player-States)
 - [**Rounding Errors**](Rounding-Errors)
@@ -39,15 +42,20 @@
 ## Entity Interactions
 
 ### Vanilla
+
 - [**Binoculars**](Binoculars)
 - [**Holdable Movement**](Holdable-Movement)
 - [**Moonboost**](Moonboost)
+- [**Seekers**](Seekers)
 
 ### Communal Helper
+
 - [**Melvin**](Melvin)
 
 ### Frost Helper
+
 - [**Held Dash Refill**](Held-Dash-Refill)
 
 # Community
+
 - [**Community Projects**](Community-Projects)
