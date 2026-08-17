@@ -95,7 +95,7 @@ Then you want to share the TAS file with others.
 If you just want to watch a TAS of **a single level**, it's usually enough to just download the respective `.tas` file and open it in Studio (`File -> Open File`) or copy-paste it directly into the current file.
 
 If you however want to watch a TAS of **an entire category** that contains overworld or lobby movement, you'll need to make sure to get _all_ the `.tas` files for project.
-If the TAS files are hosted on GitHub, you can usually just hit the big green `Code` button on the page of the project and then copy the URL which looks something like `https://github.com/VampireFlower/CelesteTAS.tas`.  
+If the TAS files are hosted on GitHub, you can usually just hit the big green `Code` button on the page of the project and then copy the URL which looks something like `https://github.com/VampireFlower/CelesteTAS.git`.  
 Then in Studio, simply choose `File -> Clone Git Repository...` and paste the previously copied URL into the `Repository URL` field. You can now optionally change the `Target Directory` if you want to store it somewhere else than the suggested default.
 
 Once it has finished cloning the repository, simply select the category `.tas` you want to watch from the file picker which should've opened.  
